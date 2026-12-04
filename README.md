@@ -6,6 +6,10 @@ This is a reader for the game Counter:Side. It runs in the web-browser, served o
 
 [Roadmap](./notes/ROADMAP.md) | [ロードマップ](./notes/ROADMAP.JP.md) | [로드맵](./notes/ROADMAP.KR.md) | [項目路線圖](./notes/ROADMAP.TW.md)
 
+### Đọc hội thoại bằng tiếng Việt
+
+Trong màn hình đọc truyện, mở **⚙️ Settings → Language → Tiếng Việt**. Bản máy tính và APK Android đọc bản dịch ngoại tuyến từ các tệp có sẵn trong ứng dụng. Cảnh mở đầu tập 1 được dịch thủ công. Các cảnh còn lại dùng bản dịch máy.
+
 ### Screenshots
 
 #### Story Reader
