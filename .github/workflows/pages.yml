@@ -6,6 +6,7 @@ on:
     paths:
       - .github/workflows/pages.yml
       - scripts/build-pages.mjs
+      - scripts/reader-portraits.mjs
       - scripts/optimize-pages-media.py
       - scripts/pages-runtime.js
       - dist/**
