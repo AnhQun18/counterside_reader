@@ -1,0 +1,58 @@
+name: Deploy Vietnamese Reader web edition
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - .github/workflows/pages.yml
+      - scripts/build-pages.mjs
+      - scripts/optimize-pages-media.py
+      - scripts/pages-runtime.js
+      - dist/**
+      - licenses/**
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: github-pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          sparse-checkout: |
+            dist
+            scripts
+            licenses
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/configure-pages@v5
+      - name: Install media build tools
+        run: python -m pip install Pillow==12.2.0 imageio-ffmpeg==0.6.0
+      - name: Build static Reader
+        run: node --disable-warning=MODULE_TYPELESS_PACKAGE_JSON scripts/build-pages.mjs pages-dist
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: pages-dist
+
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
