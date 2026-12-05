@@ -55,13 +55,13 @@ def encode(relative, options):
 
 
 def convert_music(relative):
-    encode(relative, ['-vn', '-c:a', 'libvorbis', '-ac', '1', '-ar', '24000', '-b:a', '40k'])
+    encode(relative, ['-vn', '-c:a', 'libvorbis', '-ac', '1', '-ar', '24000', '-b:a', '32k'])
 
 
 def convert_comic(path):
     relative = path.relative_to(source)
     with Image.open(path) as image:
-        image.thumbnail((640, image.height), Image.Resampling.LANCZOS)
+        image.thumbnail((560, image.height), Image.Resampling.LANCZOS)
         encoded = BytesIO()
         image.save(encoded, format='WEBP', quality=68, method=2)
     if encoded.tell() >= path.stat().st_size:
