@@ -1,0 +1,2243 @@
+{
+  "ACADEMY_ACT3_EPILOGUE.json": {
+    "n_11": "Hửm? Gì thế? Sao cậu mang nhiều hộp cơm vậy?",
+    "n_14": "Chà! Cậu cứ như nữ chính trong truyện tranh tình cảm ấy!",
+    "n_93": "Cô nói được vậy… chín chắn lắm, Ciel."
+  },
+  "ADMIN_PART1_NODE10_START.json": {
+    "flavortext_ADMIN_PART1_NODE10_START": "Giống như Normalside có mưa và tuyết, nơi này có hiện tượng Doppelganger."
+  },
+  "ADMIN_PART1_NODE12_INTERLUDE.json": {
+    "n_44": "Ừm… Lúc anh bảo sẽ tới Normalside, tôi còn tưởng anh mất trí thật rồi…"
+  },
+  "ADMIN_PART1_NODE2_START.json": {
+    "flavortext_ADMIN_PART1_NODE2_START": "\nChỉ huy Đơn vị Maze, chúng tôi sẽ gửi viện binh ngay khi có thể.\nHãy cố cầm cự. Các anh là tuyến phòng thủ cuối cùng của Normalside.",
+    "n_88": "Dù người đứng đầu Liên minh đang cùng lực lượng còn lại chống chọi với một Thực thể Tha hóa nghi là cấp sáu…",
+    "n_148": "K-không, thưa phó hạm đội trưởng!"
+  },
+  "ADMIN_PART2_NODE2_END.json": {
+    "n_22": "Vị này là… Quản trị viên Tối cao? Tôi cứ tưởng chỉ là truyền thuyết đô thị!"
+  },
+  "ALPHA_ACT1_INTERLUDE1.json": {
+    "n_53": "Cô nhân bản chính mình rồi gây náo loạn ở Ground One, đúng không?"
+  },
+  "ALPHA_ACT1_STAGE3_START.json": {
+    "n_85": "Ừm… Nhưng cô định một mình giải quyết thế nào?"
+  },
+  "ALPHA_ACT2_INTERLUDE2.json": {
+    "n_41": "Con người từng thử nhân bản chính mình vô số lần."
+  },
+  "ALPHA_ACT3_INTERLUDE2.json": {
+    "n_120": "Hả? Cô vừa nói gì?"
+  },
+  "AUTO_EXPORT.json": {
+    "n_2": "Hoan hô.",
+    "n_3": "Thử nối lời thoại.",
+    "n_4": "Đang chạy thử trường hợp lời thoại dài quá hai dòng.",
+    "n_5": "Đây là phần nối thứ hai. Cần xem chữ có nhấp nháy khi hiển thị không.",
+    "n_6": "Viết dài tới 3 dòng để xác định ở độ dài nào thì bắt đầu xảy ra lỗi."
+  },
+  "AVENGER_ACT4_STAGE2_END.json": {
+    "n_25": "Ngài là Hồng y Ecclesia phải không ạ?"
+  },
+  "BORDER_ACT1_INTERLUDE2.json": {
+    "n_45": "Nếu Cổng Avalon là chiếc khóa chặn đường sang Counterside, con tàu dịch chuyển chính là chìa khóa mở nó.",
+    "n_51": "Anh hiểu sai rồi. Chống đám Thực thể Tha hóa ở đây còn chật vật, đâu có lý do gì tự chui vào Counterside."
+  },
+  "BORDER_ACT1_INTERLUDE3.json": {
+    "n_50": "Đội trưởng! Phát hiện một Thực thể Tha hóa lớn đang tiến về phía chúng ta! Ước tính cấp hai!"
+  },
+  "BORDER_ACT1_STAGE2_END.json": {
+    "n_79": "Người liều mạng cứu cô khỏi đám Thực thể Tha hóa đuổi theo không phải tôi. Là đội trưởng Ella."
+  },
+  "BORDER_ACT1_STAGE3_END.json": {
+    "n_133": "Counter bị Tha hóa rồi biến thành Thực thể Tha hóa. Tên gọi chính thức là loại Quỷ."
+  },
+  "BORDER_ACT1_STAGE3_START.json": {
+    "n_130": "Cuối cùng cũng được giã từ thứ nước bẩn thỉu đó rồi!"
+  },
+  "BORDER_ACT2_INTERLUDE2.json": {
+    "n_115": "Hơn nữa, cách đó vô dụng với Thực thể Tha hóa cấp cao."
+  },
+  "BORDER_ACT2_STAGE1_END.json": {
+    "n_28": "Á! Con Thực thể Tha hóa khổng lồ vẫn đuổi theo chúng ta!"
+  },
+  "BORDER_ACT3_STAGE1_END.json": {
+    "n_107": "Không đời nào một Counter hạng S chết vì một viên đạn quèn."
+  },
+  "CHARADE_ACT1_PROLOGUE.json": {
+    "n_8": "Cô là nhân chứng duy nhất của chuyện xảy ra ở nhà hôm đó, thưa cô. ██."
+  },
+  "COLLABO2025_ACT1_EPILOGUE2.json": {
+    "n_29": "Ồ? Cô định ăn cái đó à?"
+  },
+  "COMPLETE_SUPPLEMENT_INTERLUDE2.json": {
+    "n_90": "Đội trưởng còn xuống nước van nài cơ à…? Cũng phải. Có mấy ai một mình hạ được Thực thể Tha hóa cấp ba.",
+    "n_103": "Xin cô Naielle chỉ cho tôi cách để được Đội Fenrir đón nhận như cô với ạ!"
+  },
+  "COMPLETE_SUPPLEMENT_STAGE1_END.json": {
+    "n_76": "Sao, cô định nhờ đến vị Quản trị viên lừng danh trong lời đồn à?"
+  },
+  "COMPLETE_SUPPLEMENT_STAGE2_START.json": {
+    "n_32": "Hả? Sao cô lại quay sang nhìn tôi? Nghe bực thật đấy."
+  },
+  "COMPLETE_SUPPLEMENT_STAGE4_START.json": {
+    "n_7": "Đó không phải Thực thể Tha hóa thông thường! Chạy mau!"
+  },
+  "COUNTERCASE_ADMIN_ARTILLERY_NORMAL_3.json": {
+    "n_147": "Dù chẳng ai nói ra, hình như họ đều thích không khí trong lành ở Normalside."
+  },
+  "COUNTERCASE_ADMIN_GREATSWORD_NORMAL_4.json": {
+    "n_58": "Để tôi nhớ xem… Hình như là lúc tôi trở về Normalside?"
+  },
+  "COUNTERCASE_AMY_NORMAL_5.json": {
+    "n_9": "Sửa đổi ngày: ■■/■■/■■■■"
+  },
+  "COUNTERCASE_ARIUS_NORMAL_4.json": {
+    "n_4": "Đây là một công viên chơi game.\nĐây là lần đầu tiên tôi thực sự đến đây.",
+    "n_5": "Anh nói thật, anh nghĩ tôi đang đùa.",
+    "n_6": "Tôi cũng rất ngạc nhiên khi biết xe buýt.\nThật tuyệt vời khi có thể có được nhiều người trên một chiếc xe. ",
+    "n_8": "Ồ.",
+    "n_9": "Dù sao, Aries, hôm nay là ngày nghỉ, nên bạn nên đi chơi với những gì bạn muốn!",
+    "n_10": ".......",
+    "n_11": "Cô ấy đi đâu?",
+    "n_12": "Aries!",
+    "n_13": "Anh đi đâu rồi?",
+    "n_14": "Tôi không nghe được điện thoại.",
+    "n_15": "Không, anh nói anh ấy là con gái của một người giàu có.",
+    "n_16": "Tôi sẽ không trả cho anh cho đến khi tôi trả tiền!\n<color=#ff3636>Đây là một phần thưởng.</color>",
+    "n_17": "Tôi sẽ cho anh ăn cả ngày và đêm!\n<color=#ff3636>Đây là một phần thưởng.</color>",
+    "n_18": "Xin giúp em, chị gái!\n<color=#ff3636>Đây là một phần thưởng.</color>",
+    "n_19": "Chúa ơi, không được, hãy đưa báo cáo về MIA ngay lập tức!",
+    "n_20": "Nếu bạn thấy một con cừu của Liv Allen với mái tóc đen, xin vui lòng liên hệ với Bảo vệ Cừu Cừu.",
+    "n_21": "Aries!",
+    "n_22": "Anh đã đến rồi, chị gái.",
+    "n_23": "Tôi không thể liên lạc được với anh, tôi đã tìm anh ấy rất lâu.",
+    "n_24": "Đó là... một chiếc xe đạp.\nNhưng điều gì đó mới lạ vẫn còn xuất hiện.",
+    "n_25": "Anh ấy... anh ấy đã...",
+    "n_26": "Nhưng nó cũng rất vui, phải không?",
+    "n_27": "Tôi xin lỗi, tôi muốn đi cùng chị em, vì nếu có gì lạ thì tôi cũng sẽ không biết.",
+    "n_28": "Được rồi, còn nhiều thời gian nữa.\nNào, đi trước khi quá muộn!",
+    "n_29": "- Được rồi."
+  },
+  "COUNTERCASE_ARIUS_NORMAL_5.json": {
+    "n_4": "07:15 giờ chiều.\nPhía Bắc 36 độ 55 phút 44 giây, Phía Tây 39 độ 41 phút 11.5 giây quan sát vùng đất sụp đổ cực đoan trên biển.",
+    "n_5": "07:16 giờ tối.\nTàu thuyền RMS Front Radiance, vượt Đại Tây Dương, bước vào vùng đất bị xâm lược.",
+    "n_6": "07:27 giờ tối.\nQuản lý, nhận báo cáo thảm họa sụp đổ.",
+    "n_7": "07:59 giờ tối.\nĐội tác vụ, đến khu vực hải ngoại.",
+    "n_8": "08:15 giờ tối.\nĐội tác chiến, cơ sở hành khách và các cuộc tìm kiếm bên trong tàu bắt đầu.",
+    "n_9": "08:32 giờ tối.\nTác phẩm tháo dỡ, xâm nhập vào tàu và chuyển đổi.",
+    "n_10": "10h19 tối.\nBảo an an toàn trên tàu. Bắt đầu giải phóng 8 Phòng Phạn cho hành khách.",
+    "n_11": "11h57 tối.\nVăn phòng quản lý, 7 người chết • Trung bình 32 người • Đại học 104 người công bố chính thức.",
+    "n_12": "Những gì tôi vừa xem đây là một tai nạn thiên tai xảy ra 4 tháng trước.",
+    "n_13": "Tôi nhớ, hôm đó là một bài báo trên tin tức.\nKhông có thiệt hại lớn so với khu vực sập.",
+    "n_14": "Người lái nói rằng các hoạt động huấn luyện khẩn cấp như thường lệ đã có hiệu quả.",
+    "n_15": "Họ cũng không chậm trễ cải thiện thiết bị phòng thủ.\nThực tế, những người chết và những người thương mại trung bình là phần lớn là những thủy thủ đã đi vào cuộc phản ứng đầu tiên.",
+    "n_16": "Tôi cũng rất quen thuộc.\n32 phút là đủ thời gian để các loài động vật có thể lôi kéo tàu.",
+    "n_17": "Nhưng nó là một thảm họa nhỏ so với những thảm họa khác, và nó đã nhanh chóng bị lãng quên trong ký ức của mọi người.",
+    "n_18": "Theo một cuộc điều tra của Bộ Thông tin, chủ sở hữu của tàu RMS Front Radian là gia đình Eskudet.",
+    "n_20": "Và tôi có thể nghe những câu chuyện thú vị từ những người trên tàu.",
+    "n_21": "Khi họ đi đến phòng hoảng loạn, họ thấy một cô bé trông giống như học sinh trung học hoặc tiểu học không ngăn chặn loài lìn.",
+    "n_22": "Đây là một tình huống rất khẩn cấp, nhưng tôi không thể xác định được khuôn mặt của cô, nhưng mặc quần áo cho thấy cô không phải là một người thân bình thường.",
+    "n_23": "Có thể là cô gái của Esquide, cô ấy đã tham gia vào hiệp sĩ Jodiac.",
+    "n_24": "Có phải có một đội lính gác trên tàu?",
+    "n_25": "Đúng vậy. Những người lính bảo vệ cũng chết là một con số.",
+    "n_26": "Và họ có thể biết rõ hơn về những phản ứng thực tế, nhưng họ rất khó chịu vì họ thuộc về gia đình Esquide.",
+    "n_27": "Thật kỳ lạ. ███Tôi không nghĩ rằng gia đình đã hợp tác với E sẽ đến đây và gọi là con số, nhưng tại sao họ lại muốn như vậy?",
+    "n_28": "Có thể là bởi chiếc đồng hồ của ông Aries Squid.",
+    "n_29": "Trong khi đó, trong cơ quan quản lý hiện tại, nó được ghi nhận là khả năng chiến đấu, nhưng có một câu nói chung được nói bởi những người sống sót trong các cơ sở y tế.",
+    "n_30": "Tôi muốn chết vì những vết thương nặng nề, nhưng đột nhiên tôi cảm thấy bình tĩnh và nỗi đau đã giảm dần.",
+    "n_31": "Khả năng phục hồi... là Sa'al Sud?\nCó lẽ chúng đã bị hư hỏng trong khi quản lý bị hư hỏng?",
+    "n_32": "Có lẽ gia đình Esquide đã có được nó trước khi thành viên của hội đồng đã từng nói rằng kết thúc là không có dòng dõi. ",
+    "n_34": "Điều này sẽ khiến cho họ tìm kiếm một thời gian và điều tra lại các gia đình tham gia vào việc thành lập Hiệp hội Nhân dân.\nKhông phải gia đình Esquide.",
+    "n_35": "Phải, theo lệnh của anh."
+  },
+  "COUNTERCASE_CINDY_NORMAL_2.json": {
+    "n_14": "Trong thời gian đó, lao động cưỡng bức, bạo lực, ████, ████, ████Và nhiều vụ vi phạm nhân quyền khác đã lan tràn trong tu viện."
+  },
+  "COUNTERCASE_DELTASEVEN_JAKE_NORMAL_3.json": {
+    "n_41": "Chúng tôi buộc phải hạ cánh khẩn cấp vì Thực thể Tha hóa đã lên được máy bay."
+  },
+  "COUNTERCASE_DELTA_KYLE_AP_NORMAL_1.json": {
+    "n_52": "Nào, Sylvia, có chuyện gì thế? Tôi tưởng hôm nay cô nghỉ phép chứ.",
+    "n_61": "Có chuyện gì? Sao cô bối rối thế? Cô đang giấu tôi chuyện gì à?"
+  },
+  "COUNTERCASE_EVELYN_NORMAL_4.json": {
+    "n_1": "CCN No. CSM002M000755-09\nTài liệu dành cho <color=#ffd34c>nhân sự cấp 3</color>\nPhụ lục: Quan sát đối tượng",
+    "n_4": "Chuyện gì thế, bác sĩ thuốc?",
+    "n_5": "Ồ, thưa ông, tôi đã đến rất tốt, vì tôi đã nói về việc không cần phải làm gì đó.",
+    "n_6": "Được rồi, nói cho tôi nghe.",
+    "n_7": "Chúng tôi đã chi tiêu quá nhiều, và chúng tôi đã phá sản.",
+    "n_8": "Vậy thì anh nên cho khách đi.",
+    "n_9": "Tôi nghĩ có cách tốt hơn thế.\nCô ấy đến đây và doanh số của quán cà phê tăng lên.",
+    "n_10": "- Cháu.",
+    "n_11": "Vậy, chúng ta sẽ giảm chi tiêu ở đâu?",
+    "n_12": "Trước tiên, chúng ta phải giảm giá từ giá cả thực phẩm của Pluto.",
+    "n_13": "Đời nào! Trong quán cà phê này, tôi đứng nhất, Pluto đứng nhì.",
+    "n_14": "Nếu bạn biết giá hàng hóa của chúng tôi sẽ tăng lên bao nhiêu, bạn sẽ quay lại phía sau.",
+    "n_15": "Tôi không phải là một kẻ ngốc, tôi không kiểm tra.",
+    "n_16": ".......",
+    "n_17": "Hãy thử cách khác, nếu tiền của bạn là mũ, bạn có thể làm vàng.",
+    "n_18": "Bíp bíp! Không được đâu. Tiền phụ còn nhiều hơn tiền chính mất!",
+    "n_19": "Tôi không nói không thể.",
+    "n_20": "Đó là cách dễ dàng để tạo ra vàng.\nĐây không phải là thế kỷ 15.",
+    "n_21": "Và như tôi đã nói, tôi không phải là một cơ thể an toàn như vậy sao?\nTôi sẽ mô tả một cách cụ thể về việc làm nếp nhăn và nếp nhăn.",
+    "n_22": "Không có gì cả.",
+    "n_23": "Ho Ho, tôi nghĩ tôi sẽ tốt hơn là người không thể xử lý được POS và đặt tiền vào thùng.",
+    "n_24": "Những gì văn minh tự hào là những thứ vô cùng lớn lao.",
+    "n_26": "Đừng quá lo lắng. Mèo không chết vì ít ăn thịt cáp.",
+    "n_27": "Chỉ là một giây thôi."
+  },
+  "COUNTERCASE_EVELYN_NORMAL_5.json": {
+    "n_1": "CCN No. CSM002M000913-76\nTài liệu dành cho <color=#ffd34c>nhân sự cấp 1</color>\nPhụ lục: Lời khai của đối tượng",
+    "n_3": "Nào, đây là quán cafe Strà.",
+    "n_4": "Chỉ là một thời gian dài.",
+    "n_5": "......",
+    "n_6": "Nếu không biết, tôi cũng sẽ quên.",
+    "n_7": "Chuyện gì vậy?",
+    "n_8": "Hãy đặt hàng.",
+    "n_9": "Dù sao, đó là báo chí Pháp.",
+    "n_10": "Anh biết tôi quá rõ.",
+    "n_11": "Cảm ơn, tôi nghĩ là súng có thể bắn.",
+    "n_12": "Hãy quay lại trước khi quá muộn, vì chủ nhà này ghét những người có cái nón.",
+    "n_13": "Anh có nghe tin từ phòng thí nghiệm không?",
+    "n_14": ".......",
+    "n_15": "Tôi đã bỏ qua một bác sĩ ở Đại hội châu Âu.",
+    "n_16": "Nhưng quy mô và ngân sách sẽ giảm hơn trước đây, và chúng tôi sẽ không thấy điều đó xấu.",
+    "n_17": "Giờ tôi đang lấy lại thiết bị cũ và dữ liệu cũ.\nMuốn bắt đầu nghiên cứu lại vào cuối năm sau.",
+    "n_18": "Có ai đó đến đây và nói với tôi rằng tôi sẽ làm việc ngu ngốc đó lần nữa không?",
+    "n_19": "Tất nhiên là vậy. Đây là một công việc lịch sử.\nVà tôi nghĩ rằng chúng ta có thể thay đổi mô hình của thế giới.",
+    "n_20": "Tôi nghĩ rằng nếu tôi nghĩ về phòng thí nghiệm đó, tôi sẽ không có lý do để đưa ra quyết định hợp lý.",
+    "n_21": "Nếu những người trong phòng khám không làm sai lầm đó, họ sẽ thành công.\nVà họ sẽ làm những việc và sự hy sinh cho nhân loại.",
+    "n_22": "Đó là những người cần được giúp đỡ.",
+    "n_23": "Khi tôi đưa nó đi, hãy quay lại vì nó rất tuyệt và tôi sẽ sợ vì các bạn đã bị lật lật trong nhà.",
+    "n_25": "Tôi có thể cho anh một món tráng miệng.",
+    "n_26": "Đó là một loại thuốc. ",
+    "n_27": "Chúng ta phải đi tìm những người tài trợ.\nVì tất cả những dữ liệu còn lại khi nhà nghiên cứu đóng cửa đã được thu hồi.",
+    "n_28": "Tôi nghĩ là chúng ta phải làm chuyện khó chịu.\nAnh cũng không muốn bị nhiễm phổi với người đang sống trong ngày.",
+    "n_29": "Chúng ta sẽ xem nó có ảnh hưởng đến phổi hay không.",
+    "n_30": "Không cần phải gọi là \"đếm số\".",
+    "n_32": "Dekoi, Dekoi, xin anh trả lời!\nTrận chuyển đang xảy ra tại cửa hàng!",
+    "n_33": "......",
+    "n_34": "Và người trả tiền sẽ là anh.\nĐây là Task Force.",
+    "n_35": "Vậy, cửa ra bên trái."
+  },
+  "COUNTERCASE_FENRIR_YOO_MI_NA_NORMAL_2.json": {
+    "n_1": "Trình tự bảo mật AEGIS 8 PBLIT: <color=#ffd34c>ĐÃ KÍCH HOẠT</color>\nNhân tố ADC: <color=#ffd34c>ĐÃ XÁC NHẬN ALPHA</color>\nCCN số FS007M0000-01: <color=#ffd34c>【Phụ lục 001】 Lời khai của người liên quan</color>"
+  },
+  "COUNTERCASE_FIONE_NORMAL_4.json": {
+    "n_1": "CCN No. BDM003M000027-03\nTài liệu dành cho <color=#ffd34c>nhân sự cấp 1</color>\nPhụ lục: Lời khai của đối tượng",
+    "n_3": "Hôm nay, tôi sẽ tham dự buổi tập, không có ngoại lệ.",
+    "n_4": "Tất nhiên, ông cũng có.",
+    "n_7": "Trưởng phòng, xin lỗi, nhưng tôi có một lịch trình chính thức với các nhà hát khác...",
+    "n_8": "Khu thú.",
+    "n_11": "Anh ta nói thế, anh ta nói thế, anh ta nói thế, anh ta không thể nói được.",
+    "n_12": "Này, ai là người đéo đéo?",
+    "n_13": "Và tôi là người thực hiện nhiệm vụ mà tôi được đặt ra.\nAnh có thể giữ cho anh ấy.",
+    "n_14": "Vâng, thả lại đội ác.",
+    "n_15": "Tôi đã bỏ qua việc huấn luyện vì việc làm của các hiệp sĩ, nên hôm nay tôi sẽ bắt đầu với việc chạy bộ nhẹ.",
+    "n_19": "Nếu chạy bộ, nó là một hoạt động chạy nhẹ xung quanh nhà, phải không?\nTôi nghĩ nó sẽ rất thú vị.",
+    "n_22": "Hai người, đột nhiên, anh bị mất màu sắc.",
+    "n_23": "Không, không biết là lần đầu tiên anh làm thế, nhưng tôi nghĩ là...",
+    "n_28": "Tôi chưa từng thấy nhiều loài động vật sinh ra như thế!",
+    "n_29": "Anh đang theo đuổi chúng tôi.",
+    "n_30": "- Được rồi.",
+    "n_33": "Đi qua một khu vực đất sập là một cuộc chạy bộ tuyệt vời!",
+    "n_34": "Bạn đang làm tốt điều đó.",
+    "n_35": "Và thực tế là những gì chúng ta đã trải nghiệm đã chứng minh rằng chúng ta có thể xử lý kỹ năng đếm bằng cách tốt hơn. ███Chỉ mất 5 năm 3 tháng để chứng minh được giả thuyết này trong một vụ tai nạn lớn xảy ra trong năm.",
+    "n_36": "Tôi không phải là một nhân viên đếm, nhưng có một trường hợp bất hạnh trong gia đình tôi, khoảng 130 năm trước, một người phụ nữ đã ngẫu nhiên ký hợp đồng với đồng hồ.",
+    "n_37": "Tôi nghĩ tôi sẽ đủ mạnh rồi!",
+    "n_38": "Hãy để nó nổ ra cho đến khi tôi thắng, Alan.",
+    "n_39": "Chỉ còn 3 km nữa. Hãy nâng Spurt lên.",
+    "n_40": "Đây là một lợi ích!"
+  },
+  "COUNTERCASE_FIONE_NORMAL_5.json": {
+    "n_1": "CCN No. BDM003M000027-03\nTài liệu dành cho <color=#ffd34c>nhân sự cấp 1</color>\nPhụ lục: Lời khai của đối tượng",
+    "n_5": "Tôi vẫn chưa ngủ.",
+    "n_6": "Ông Thầy, chuyện gì xảy ra ở đây?",
+    "n_7": "Vì Liv và Eris đã ngủ và đã đủ để ở một mình.\nHôm nay cả hai đều rất mệt.",
+    "n_8": "......",
+    "n_9": "Cô có vẻ tối, nhưng cô có gì lo lắng không?",
+    "n_10": "Ông nghĩ tôi đang vượt quá mức đó sao?",
+    "n_12": "...những đứa trẻ như vậy không đủ yếu để bị lắc lắc vào sự bốc lộn.",
+    "n_13": "Đừng quá lo lắng.\nAlan là người dễ quên mọi thứ, và anh ta có vẻ thích chạy bộ.",
+    "n_14": "Tôi không phải chỉ làm việc hôm nay.",
+    "n_15": "Tôi biết cuộc sống của các hiệp sĩ là rất khó khăn, nhưng...",
+    "n_16": "Nếu là vua, thì phải làm đúng không?",
+    "n_17": "Nhưng có những trường hợp như Alan, tôi lo lắng rằng tôi không áp đặt quan điểm của mình lên các thành viên khác.",
+    "n_18": "Rồi tôi nghe người ta nói về những người đi chơi.",
+    "n_19": "Một thiên tài của gia đình Lowell, một người mẫu của hiệp sĩ, một người thích hợp trong một vị trí chung.",
+    "n_20": "Đó là những gì ông nói với những con người.",
+    "n_21": "Không, không, tiểu sĩ.\nTôi cũng tự hỏi là ai là người lạ lùng đó. ",
+    "n_22": "...nếu nhìn trực tiếp thì sao?",
+    "n_23": "Những người đi nhà đã từng không được nhìn thấy tốt.",
+    "n_24": "Đội trưởng không phải thiên tài.",
+    "n_25": "Anh ta giỏi hơn cả Aries và Liv khi làm đếm.\nKhông phải là một người có tính chất và tính chất chắc chắn để làm một người hiệp sĩ.",
+    "n_26": "Những giấy tờ đó...",
+    "n_27": "Bọn anh sẽ ăn bánh quy vào tháng tới.",
+    "n_28": "Chỉ cần trung thành với công việc mà ông ấy đã làm.\nNhững gì mọi người nói là một tính cách cố gắng để tạo ra sự hoàn hảo.",
+    "n_29": "......",
+    "n_30": "Vậy... bạn nghĩ điều này cũng ổn chứ?\nVà tôi không biết là chúng ta sẽ có những mối quan hệ sâu sắc hơn.",
+    "n_31": "Đó là cách mà bạn có thể làm cho người dân thất bại, phải không?",
+    "n_32": "Chúng tôi đã thề sẽ thực hiện nhiệm vụ của hiệp sĩ.\nKhông ai biết mình cần gì để thực hiện nhiệm vụ đó.",
+    "n_33": "......",
+    "n_34": "Hãy tin vào các thành viên, chúng ta là những người chiến đấu cùng nhau, không phải giữa giáo viên và giáo viên.\nTôi không hề ngu ngốc để nghĩ tôi không biết tâm trí của một người phụ tá.",
+    "n_38": "Tôi còn rất nhiều đường đi nữa."
+  },
+  "COUNTERCASE_GAEUN_NORMAL_4.json": {
+    "n_201": "Ôm em thật chặt đi, để em cảm nhận vòng tay ấm áp và sự âu yếm của anh… tất cả… ♥",
+    "n_224": "Bây giờ em muốn cảm nhận bàn tay anh… trên khắp người em ♥"
+  },
+  "COUNTERCASE_INGRID_NORMAL_3.json": {
+    "n_155": "Ha ha. Cô sợ có ngày Ingrid thật sự đánh bại mình à?"
+  },
+  "COUNTERCASE_INGRID_NORMAL_4.json": {
+    "n_1": "CCN No. CSM003M000233-75\nTài liệu dành cho <color=#ffd34c>nhân sự cấp 1</color>\nPhụ lục: Phân tích mô-đun ký ức",
+    "n_4": "Cô.",
+    "n_5": "Cô ấy mới 20 tuổi.",
+    "n_6": "Vì chúng ta có thể thấy nó ngay khi nhìn thấy nó.\nCô ấy không thấy là quá sớm sao?",
+    "n_7": "Anh sẽ tắm trong máu của một cô gái.",
+    "n_8": "Có nhiều cách để làm việc khó khăn như vậy, phù thủy nhỏ.",
+    "n_10": "Anh ấy đến trễ giờ học, anh ấy đi ca nhạc với bạn bè.",
+    "n_12": "- Chào.",
+    "n_13": "Ồ, dù sao, tôi đã nói rằng tôi có một vũ khí khác.",
+    "n_14": "Đúng vậy, khi lần đầu tiên tới đây.\nNhưng anh không quan tâm đến chuyện đó sao?",
+    "n_15": ", đúng rồi.",
+    "n_16": "Nhưng giờ thì mọi thứ đã thay đổi.\nAnh ta sẽ không thể thắng được cậu bé này khi anh ta trở thành một phù thủy.",
+    "n_17": ".......",
+    "n_18": "Tôi muốn cho anh thấy khi nào tôi thấy nó.\nNếu có gì, hãy dạy tôi, thưa cô.",
+    "n_19": "Tôi không biết, vì tôi đã xem nó như một thông tin từ nơi làm việc cũ.",
+    "n_20": "Một chiếc đồng hồ thường có một chiếc hộp phụ thuộc vào một chiếc đồng hồ khác.",
+    "n_21": "- Thêm gì?",
+    "n_22": "Có, thường là một hình dạng mạnh xuất hiện sau khi mất một điểm số.",
+    "n_23": "Và cái gậy mà anh mang theo là một trong số đó.",
+    "n_25": "Theo cơ sở dữ liệu của Cơ quan Quản lý, chiếc Watch nguyên bản của cô thuộc loại có thể can thiệp vào thời gian.",
+    "n_26": "Và nó rất hiếm, và nó có rất nhiều nơi để áp dụng.\nNó được chia thành nhiều bộ phận khác nhau, nhưng khả năng của nó vẫn còn ở mức độ nào đó.",
+    "n_27": "Vậy nếu bạn bị thương, bạn sẽ thấy mình nhẹ nhàng hơn bởi sức mạnh của bạn?",
+    "n_28": "Vậy hãy nghĩ xem làm thế nào để bạn có thể sử dụng sức mạnh đó để phù hợp với bạn.\nCô có thể cho ta một manh mối.",
+    "n_29": "Tôi không biết, nhưng có một thứ gì đó đang xảy ra.\nCảm ơn cô!"
+  },
+  "COUNTERCASE_INGRID_NORMAL_5.json": {
+    "n_1": "CCN No. CSM003M001057-65\nTài liệu dành cho <color=#ffd34c>nhân sự cấp 1</color>\nPhụ lục: Phân tích mô-đun ký ức",
+    "n_3": "Anh ấy là Ingrid?",
+    "n_4": "Hãy hỏi tôi tại sao.",
+    "n_5": "Cho dù anh có muốn hỏi về cậu bé này, anh đã sai lầm.",
+    "n_6": "Cô ấy là người thứ hai trong ngành, và cô ấy là một kẻ vô cùng lưỡng lự.\nTôi sẽ nói thật hơn nếu có helium vào đáy.",
+    "n_7": "Nghe này, anh sẽ không thích nói chuyện.",
+    "n_8": "Ông không biết ông là người đàn ông lịch sự, nhưng ông có thể không biết, bởi vì trên sàn này chỉ có một cái vải và có rất nhiều người đã làm xong.",
+    "n_9": "Vậy nên bộ nhớ có thể gây nhầm lẫn.",
+    "n_10": "Anh ấy là Ingrid, cô gái cầm cái cây gậy lớn đó.",
+    "n_11": "Tôi không phải là người đứng cạnh khi chúng ta chiến đấu với những con sâu vật.",
+    "n_13": "Và anh sẽ kiếm thêm vài đồng và sẽ làm cho anh ta thấy mình là một con chó.",
+    "n_15": "- Không, thưa ngài. Tôi xin lỗi, nhưng có rất nhiều thứ đang xảy ra ở đây.",
+    "n_16": "Dù sao, tôi đã từng làm việc với họ khi tôi được mời đến một trại cải tạo ở vùng đất bị tàn phá.",
+    "n_17": "Giờ thì, tôi nghĩ rằng tôi đã không may mắn lắm.",
+    "n_18": "Tôi không biết tiếng Anh, tôi không biết tiếng Anh, tôi không biết làm gì, tôi không biết làm gì, tôi không biết làm gì, tôi không biết làm gì, tôi không biết làm gì, tôi không biết làm gì, tôi không biết làm gì, tôi không biết làm gì, tôi không biết làm gì, tôi không biết làm gì, tôi không biết làm gì, tôi không biết làm gì, tôi không biết làm gì, tôi không biết làm gì, tôi không biết làm gì, tôi không biết làm gì, tôi không biết làm gì, tôi không biết làm gì, tôi không biết làm gì, tôi không biết làm gì, tôi không biết làm gì, tôi không biết làm gì, tôi không biết làm gì.",
+    "n_19": "Lúc đầu, chúng tôi đều ăn kẹo thường xuyên, và sau khi có hai người chết, chúng tôi đã yên lặng.",
+    "n_20": "Trừ cô gái đó.",
+    "n_21": "Tôi nói, \"Thưa ngài, tôi đã ở đây rất lâu, mặc dù tôi đã bị khóc lắm như thế.",
+    "n_22": "Từ khi tôi bắt đầu, tôi cảm thấy rằng chiến đấu là một chuyện được tạo ra bởi những kẻ vô minh không cầm súng.",
+    "n_24": "Nhưng cô gái đó... có vẻ như cô ấy đang lo lắng hơn cả hai người khác.",
+    "n_25": "Khi tôi vào phòng, tôi sẽ không cười khi nào tôi có thể nói với họ.\nKhi loại 2 xuất hiện, người mạnh hơn xuất hiện và bắt được tất cả một mình.",
+    "n_26": "Và tôi cũng có một lớp C.",
+    "n_27": "Tôi muốn cảm thấy một cái gì đó lạ, và cô bé đột nhiên chuyển động nhanh đến mức không thể nhìn thấy.",
+    "n_28": "Thực tế, nếu không, tôi cũng không thể ngồi đây.\nKhi chúng được bao quanh bởi những loài động vật.",
+    "n_29": "Tôi không biết nó có khả năng gì, nhưng nó đã làm một cái lỗ vào mạng lưới bao vây.",
+    "n_30": "Khi tôi trở về, tôi hỏi anh làm gì, và anh trả lời là là anh ta đang đi.",
+    "n_31": "Chắc là tôi đã nhanh chóng đi qua thời gian.",
+    "n_32": "Vậy là cô gái đó không phải là một người chiến đấu, mà là một người có cái đầu hơi bị biến mất.",
+    "n_35": "\nKhông, thật sự..."
+  },
+  "COUNTERCASE_KASUMI_NORMAL_5.json": {
+    "n_27": "Ngày di chuyển, bố mẹ cô ấy nói với ■■■ đến ■■■ các ■■■Gây náo loạn trong làng."
+  },
+  "COUNTERCASE_LAURA_NORMAL_2.json": {
+    "n_71": "Á! Cô lại xuất hiện từ lúc nào vậy?!"
+  },
+  "COUNTERCASE_LAURA_NORMAL_4.json": {
+    "n_1": "CCN No. CSM001L000629-01\nTài liệu dành cho <color=#ffd34c>nhân sự cấp 2</color>\nDữ liệu trích xuất từ mô-đun ký ức",
+    "n_8": "Chào, con trai! Chờ chút!",
+    "n_9": "Chuyện gì vậy?",
+    "n_10": "C-cô… Ý tôi là… Thứ cô dùng khi đám Thực thể Tha hóa tràn tới ấy…",
+    "n_11": "......",
+    "n_12": "Bo, tôi đã thấy rồi.",
+    "n_13": "Nếu anh không tin, anh sẽ tự do.",
+    "n_14": "Xin anh nghe tôi nói!",
+    "n_15": "- Không, không.",
+    "n_16": "Anh bạn thân của anh đã chết?",
+    "n_18": "Hay là gia đình, vợ, con?",
+    "n_19": "Từ khi đến đây, tôi đã gặp những người như anh rất khó chịu.",
+    "n_20": "Hãy nói chuyện với đứa con của mình một lần, xin lỗi bạn bè, và đưa vợ lại.",
+    "n_21": "Đó là...",
+    "n_22": "Các người là những kẻ ngốc nghếch.",
+    "n_23": "Tôi khóc khi nghĩ rằng thế giới có thể giải quyết theo cách họ muốn.",
+    "n_24": "Đó là điều sai lầm sao?",
+    "n_25": "Đúng rồi, con trai, như anh nói, tôi biết anh là kẻ ngốc.\nNhưng anh có thể làm được.",
+    "n_26": "Chúa ơi, con có thể đưa người chết về đây không?",
+    "n_27": "Nếu tôi có thể đưa người chết đến với tôi, làm sao bạn có thể chắc chắn rằng đó là người mà bạn đang tìm kiếm?",
+    "n_28": "Không, nếu không có gì khác với sự thật của bạn thì sao?",
+    "n_29": "Tôi muốn các bạn không làm phiền tôi.",
+    "n_30": "Anh yêu cầu người ta làm điều đó!",
+    "n_31": "Không thể nói được, anh định bắn tôi sao?",
+    "n_32": "Sao con chó chết phải mua đắt thế! Thật khó để trả lời một lần! Thật khó!",
+    "n_33": ".......",
+    "n_34": "Hãy nhớ, cuộc chiến là của anh."
+  },
+  "COUNTERCASE_LAURA_NORMAL_5.json": {
+    "n_1": "CCN No. CSM001L002021-73\nTài liệu dành cho <color=#ffd34c>nhân sự cấp 1</color>\nĐề xuất nâng mức bảo mật cho hồ sơ đối tượng",
+    "n_3": "Tôi sẽ hoàn thành báo cáo này.",
+    "n_4": "Đúng rồi, hôm nay có rất nhiều thứ.",
+    "n_5": "Nhưng... làm sao mà tôi yêu cầu họ điều tra trước đây?\nCó vẻ như tôi không biết gì từ lâu.",
+    "n_6": "████ Có phải là vụ án của ông? ███ Chiến dịch?\nĐó là những thông tin vô nghĩa, và chúng tôi đưa ra kết luận.",
+    "n_7": "Không phải là một cái gì đó.",
+    "n_8": "Chúng tôi đang thu thập thông tin, và chúng tôi sẽ đưa ra trong báo cáo thường xuyên của hội nghị.",
+    "n_9": "Nếu anh ta còn sống, anh ta sẽ có một dấu hiệu...",
+    "n_10": "Có, chúng được tìm thấy tồn tại cho đến vài năm trước.",
+    "n_11": "Người tự sát là người tâm thần, người hành động là người vô danh, nhưng người chịu trách nhiệm là người già.",
+    "n_13": "Vậy là thông tin đã được đưa ra như thế nào?",
+    "n_14": "Tôi đã tìm kiếm nhà ở và khu vực xung quanh trong suốt cuộc thi nhưng kết thúc là vô dụng.",
+    "n_15": "Chúng tôi tìm thấy rằng những tài liệu được lấy ra là rất hỏng, và chỉ còn lại một vài cuốn sách của 3 loại thần bí.",
+    "n_16": "Tôi đang lấy lại và phân tích nó, nhưng người không mong đợi nhiều sẽ ít căng thẳng hơn. ",
+    "n_17": "Thật đáng tiếc, nếu tôi còn sống, tôi muốn giúp đỡ.",
+    "n_18": "Có lẽ là tốt hơn. Tôi rất vui khi bạn đến đây và nói với tôi rằng tôi sẽ giúp đỡ bạn.",
+    "n_19": "Dù là không có người thân, hoặc là người thân xa xôi.",
+    "n_20": "Tôi không muốn tìm ra tất cả các dữ liệu ngẫu nhiên, nhưng tôi chắc chắn là nó đã được giữ lại dưới một hình thức nào đó.",
+    "n_21": "Tôi có thể không nghĩ thế.",
+    "n_22": "Nhưng... đúng là có một người cha mẹ. Không, tôi nghĩ là họ đã sống như một gia đình.",
+    "n_23": "Tên cô là gì?",
+    "n_24": "Nó được gọi là Laura.",
+    "n_25": "Theo lời khai của người dân ở gần đó, nó còn khá nổi tiếng khi nó còn tồn tại.\nHọ gọi hai người là phù thủy.",
+    "n_26": "Nó là một cái gì đó.\nNhưng còn đứa trẻ?",
+    "n_27": "Người dân nói rằng họ đã chứng kiến một vài lần cậu bé gây ra những hiện tượng kỳ quặc. ",
+    "n_28": "Tôi sẽ là một con số.",
+    "n_29": "Và dù thời đại thay đổi, nhận thức vẫn chưa thay đổi.",
+    "n_30": "Nếu không phải là một trong số họ, thì sẽ có một tình huống rất khó khăn, và tôi sẽ ổn.",
+    "n_31": "Và tôi đã cố gắng tìm kiếm nơi đó, vì không rõ ràng.\nCô bé giấu lại những tác phẩm của ông sau khi ông qua đời.",
+    "n_32": "Nếu là Rumpel, thì ít nhất anh sẽ không được ở đâu. ",
+    "n_33": "Tôi biết."
+  },
+  "COUNTERCASE_MINSEO_NORMAL_5.json": {
+    "n_9": "Tên cô ấy là ██Bố, và cô ấy có một thành tích đánh bại █ Những tay chuyên nghiệp trong một cuộc thi giành chiến thắng không chính thức để đứng đầu."
+  },
+  "COUNTERCASE_PRYDWEN_ELIZABETH_NORMAL_5.json": {
+    "n_40": "<color=#ff3636>Thêm</color> tri thức. <color=#ff3636>Thêm</color> thông tin. <color=#ff3636>Thêm</color> sự thật."
+  },
+  "COUNTERCASE_PRYDWEN_ROY_NORMAL_2.json": {
+    "n_64": "Vâng. Ngài Burnett từng cùng chúng tôi giải quyết vài vụ. Chẳng hạn như…"
+  },
+  "COUNTERCASE_PRYDWEN_ROY_NORMAL_5.json": {
+    "n_149": "Không còn gì phải nghi ngờ nữa… Ngươi đúng là hậu duệ của ngài Burnett.",
+    "n_134": "K-không ạ. Vừa mất điện, anh ấy đã nói phải đi tìm cô rồi đi ngay."
+  },
+  "COUNTERCASE_PRYDWEN_RYAN_NORMAL_5.json": {
+    "n_19": "Khi ấy, đối tượng đang phục vụ trong quân đội và được lệnh trấn áp một Thực thể Tha hóa xâm nhập London qua sông Thames."
+  },
+  "COUNTERCASE_PRYDWEN_THADDEUS_NORMAL_3.json": {
+    "n_4": "Sĩ quan điều hành ████. Tôi liên lạc để báo cáo về đối tượng giám sát Thaddeus Morgan.",
+    "n_15": "Chắc anh đã đoán ra. Danh tính Thaddeus Morgan do SIS dựng lên."
+  },
+  "COUNTERCASE_PRYDWEN_THADDEUS_NORMAL_5.json": {
+    "n_10": "Chúng tôi vừa thu được thêm thông tin tình báo về vụ Thaddeus Morgan."
+  },
+  "COUNTERCASE_SEOYOON_NORMAL_1.json": {
+    "n_24": "Cô ấy là đội trưởng của Đội ALT, một đội Counter độc lập."
+  },
+  "COUNTERCASE_SEOYOON_NORMAL_5.json": {
+    "n_1": "Trình tự bảo mật AEGIS 8 PBLIT: <color=#ffd34c>ĐÃ KÍCH HOẠT</color>\nNhân tố ADC: <color=#ffd34c>ĐÃ XÁC NHẬN ALPHA</color>\nCCN số AS001L0059-01: <color=#ffd34c>【Hồ sơ 015】 Đánh giá năng lực</color>"
+  },
+  "COUNTERCASE_SOBIN_NORMAL_2.json": {
+    "n_109": "Sao thế? Cô ghen tị với tình mẹ con như vậy à, tân binh?"
+  },
+  "COUNTERCASE_XIAOLIN_NORMAL_3.json": {
+    "n_36": "Đ-đội trưởng nghe thấy không?! Cô ấy điên thật rồi!"
+  },
+  "COUNTERCASE_XIAOLIN_NORMAL_4.json": {
+    "n_61": "Này! Có giấu bọn tôi thì ít nhất cô cũng phải báo đội trưởng chứ! Sao lại tự ý đi thử thứ đó một mình?!"
+  },
+  "COUNTERCASE_YOOJIN_NORMAL_3.json": {
+    "n_27": "Ha… ha ha… Cô vẫn tràn đầy sức sống như mọi khi. Tôi ghen tị với cô thật đấy, Yoojin…"
+  },
+  "COUNTERCASE_YOOJIN_NORMAL_4.json": {
+    "n_32": "【AT-0287Y】 Nhật ký quan sát IX"
+  },
+  "COUNTERCASE_YUI_NORMAL_1.json": {
+    "n_8": "Đơn vị: Đội Điều tra Cơ động Đặc biệt số 4\nCấp bậc: Thanh tra cấp cao",
+    "n_9": "Vũ trang: Tạo vật chất – kiếm Nhật\nSở trường: May vá",
+    "n_11": "Dự án 4 của Cục Thám tử và đội trưởng của đội đặc nhiệm đặc nhiệm.\nQuân năng chiến đấu là tốt, nhưng thiếu kinh nghiệm luôn bắt đầu."
+  },
+  "COUNTERCASE_YUI_NORMAL_2.json": {
+    "n_1": "CCN Không. TPM002L000071-04\n<color=#ffd34c>Các nhân tố cấp 3</color> Thông tin chấp thuận mở cửa\n+: Video điều tra địa hình",
+    "n_4": "Và rồi, nó là đáng tin cậy.",
+    "n_5": "Và bạn luôn cẩn thận để không bị lôi cuốn khi bạn còn nhỏ, phải không?",
+    "n_6": "Khi có vấn đề, hãy cố gắng giải quyết nó.",
+    "n_7": "Và anh ấy cũng có một vị tương tự như tôi.",
+    "n_8": "Thật tuyệt khi có một cảm giác như cảnh sát, dù không phải là người nội bộ.",
+    "n_9": "Nếu tôi đến phòng kiểm toán, tôi sẽ được đối xử tốt hơn.",
+    "n_10": "Ông sẽ là một cảnh sát tuyệt vời.",
+    "n_11": "Nhưng... thỉnh thoảng, nó cũng có thể làm việc trong một bữa ăn trong nhà.",
+    "n_12": "Và đôi khi chúng ta cố gắng giải quyết vấn đề và phát triển nó.",
+    "n_13": "Và bạn phải tập trung vào việc học tập, bởi vì bạn vẫn là một sinh viên.",
+    "n_14": "Mục tiêu của tôi là để thấy cảnh sát tốt nghiệp trung học một cách vô hại.",
+    "n_15": "Bố nói là \"từ khi ghi lại\" nên không nên ghi lại.",
+    "n_16": "Tôi chỉ muốn xem một lần thôi.\nNếu ngài có thể phỏng vấn, ngài có thể nói với tôi không?"
+  },
+  "COUNTERCASE_YUI_NORMAL_3.json": {
+    "n_1": "CCN Không. TPM002L000073-28\n<color=#ffd34c>Các nhân tố cấp 3</color> Thông tin chấp thuận mở cửa\nThêm: Cải thiện lời khai liên quan",
+    "n_3": "Một phụ nữ 30 tuổi đã chạy trốn đến một thị trấn tỉnh vì bị nhiễm độc chết chóc và đã giết chết 17 người.",
+    "n_4": "Sau đó, trong cuộc điều tra, người phụ nữ này đã chuyển đến Hà Lan vào tháng 7 năm ngoái và đã thực hiện một vụ giết người có kế hoạch trong 3 tháng.",
+    "n_5": "Người phụ nữ này được cho là đã nhắm vào vật dụng và phạm tội, 16 nạn nhân được cho là trung lưu hoặc địa phương.",
+    "n_6": "Đặc biệt là nạn nhân cuối cùng là một bà mẹ trong một gia đình sống cùng với con gái học sinh trung học, người đã chứng kiến vụ tấn công và bị giết ngay sau khi báo cáo với cảnh sát.",
+    "n_7": "Trong khi đó, nghi phạm đã cố gắng chạy trốn trước khi cảnh sát đến và bị báo cáo, nhưng đã bị giết bởi một người kiểm soát không đăng ký.",
+    "n_8": "Sự tranh cãi về việc thiếu phương tiện phản ứng đối với các nhân viên đã được kích động bởi các tổ chức kiểm soát vì vụ việc này, dự kiến sẽ trở lại một đống quan điểm.",
+    "n_11": "Vừa mới thức tỉnh mà đã bắt được con quái vật giết mười bảy người. Ghê thật.",
+    "n_12": "Ai, là anh.",
+    "n_13": "Tôi đến từ Sở Công nghệ để xác định một sinh viên bị bắt vì tội giết người.",
+    "n_14": "Cô ấy đã giết mẹ mình trước mắt tôi.",
+    "n_15": "Em chắc là anh ta đã chết không?",
+    "n_16": "Tôi đang tìm những vết xác để làm xác chết.",
+    "n_17": "Được rồi, cứ làm theo ý mình.",
+    "n_18": "Đó là một vấn đề khó khăn vì chúng ta đang có nhiều bàn tay, học sinh.",
+    "n_20": "Và có một số quan điểm khác nhau, và mỗi khi một bài báo mới xuất hiện, chúng ta sẽ có phản ứng.",
+    "n_21": "Và theo câu trả lời của học sinh, nội dung của bài viết sẽ thay đổi một cách đổi mới.",
+    "n_23": "Hôm nay cũng như hôm nay."
+  },
+  "COUNTERCASE_YUI_NORMAL_4.json": {
+    "n_1": "CCN No. TPM002L000152-79\nTài liệu dành cho <color=#ffd34c>nhân sự cấp 2</color>\nPhụ lục: Quan sát đối tượng",
+    "n_3": "Hótaru-maru.\nLộ súng 136.36cm, khẩu súng có độ cao 100.35cm.",
+    "n_4": "Tên của nó có nguồn gốc từ câu chuyện rằng nó đã bị hư hại trong trận Tattarahama trong thời đại Bắc Triều Tiên, nhưng được thu thập và sửa chữa bởi những con bọ.",
+    "n_6": "- Cái tên đó.",
+    "n_8": "Tôi ngạc nhiên vì nó là một di sản văn hóa.",
+    "n_9": "Này, ai đang đập vào cái đinh?\nĐây là một cuộc tấn công có vẻ không có trật tự nhưng được tính toán kỹ lưỡng.",
+    "n_10": "Ồ, đúng rồi.",
+    "n_11": "- Tôi thấy rất khó chịu khi anh ấy nói với tôi.",
+    "n_12": "Và không phải là thứ đen thật.",
+    "n_14": "Anh nghĩ anh sẽ nói dối tôi với những thứ này?\nHôm nay là lần đầu tiên tôi biết họ có tên giống nhau.",
+    "n_15": "Ông Carr, ông Carr là một di sản văn hóa và là sở thích của mọi người.",
+    "n_16": "Vậy tên của nó là gì?",
+    "n_17": "Đúng rồi, tôi đã đính kèm.",
+    "n_18": "Vâng, nhưng nó vẫn lãng mạn.\nVà ông cũng rất nhạy cảm.",
+    "n_19": "Và đó là đặc quyền của một người trẻ?",
+    "n_23": "Khi còn nhỏ, tôi từng đi thăm mẹ tôi.",
+    "n_24": "Khi tôi đi ngoại ô ở một thành phố nhỏ, tôi thường gặp những con bọ.",
+    "n_25": "Chúng tôi đã định đi đến vườn thú hôm đó, nhưng đột nhiên, mẹ tôi gặp phải một sự cố.",
+    "n_26": "Anh đã chờ đợi một chút, nhưng cuối cùng anh đã về nhà vào tối.",
+    "n_28": "Tôi đã giận dữ và không nói gì, và tôi đột nhiên đi vào rừng.",
+    "n_29": "Và tôi thấy rất nhiều rúc rúc, và nó rất giống như một con biển.",
+    "n_32": "Và nó được gọi là một ngọn rực vì những ký ức đó.",
+    "n_34": "Chúng ta đã nói chuyện lâu hơn, để quay lại công việc, đường đua."
+  },
+  "COUNTERCASE_YUI_NORMAL_5.json": {
+    "n_1": "CCN No. TPM002L000208-05\nTài liệu dành cho <color=#ffd34c>nhân sự cấp 2</color>\nPhụ lục: Quan sát đối tượng",
+    "n_3": "- Đúng rồi.",
+    "n_5": "Em, con mèo này là gì?",
+    "n_6": "Anh ấy mang theo một con cá nhỏ của Tacivana, và anh ấy nói nó sẽ giúp tôi chăm sóc tâm thần.",
+    "n_7": "Một người như một người đứng đầu trung cấp, rất thông minh trong việc này.",
+    "n_8": "Nhìn xem những gì đang xảy ra ở chân này.",
+    "n_9": "Đó là một cách để cho thấy rằng họ sở hữu một khu vực của mình.\nCó nghĩa là cảnh sát đã bắt hắn.",
+    "n_10": "Bạn có thể nghĩ thế giới quá tiêu cực.",
+    "n_11": "Ồ, đây là một cái gì đó.",
+    "n_12": "- Gông Gông. - Gông Gông.",
+    "n_13": "Một con mèo đang ngã chân và ngã chân, đó là một biểu hiện của việc con tàu nhanh chóng ăn.",
+    "n_14": "Tôi cảnh báo anh sẽ giết anh nếu anh không đưa nó ra.",
+    "n_15": "A. Đừng làm thế, cảnh sát.",
+    "n_16": "Tôi là tôi, tôi là cảnh sát.",
+    "n_18": "Ồ, anh bỏ đi.",
+    "n_20": "Tôi nghĩ anh đã nhận ra từ sự sống hoang dã rằng anh không thể bị ném đi.",
+    "n_21": "Có lẽ vì mắt của ông quá sợ?",
+    "n_22": "Tôi, mắt tôi bị sao?",
+    "n_23": "Đó là, cảnh sát, anh vừa nhìn thấy một con mèo.",
+    "n_24": "Tôi nghĩ rằng nếu không có vết thương, tôi sẽ phải bắt và kiểm tra.",
+    "n_26": "Tôi vẫn là một cảnh sát, vì tôi dựa vào những phương pháp tìm kiếm như vậy.",
+    "n_27": "Tôi là một con thú tự nhiên như thế.",
+    "n_28": "Và tôi biết rất rõ về mèo.",
+    "n_29": "Tôi biết nếu tôi lại nói xấu ông ấy một lần nữa, tôi sẽ bị bỏ tù.",
+    "n_30": "Tôi đang có một cuộc họp của đội ngũ, nên làm việc một thời gian.\nĐể con mèo đó biết và dạy dỗ.",
+    "n_31": "Tôi có thể gọi tên gì?",
+    "n_34": "Tôi sẽ đến, nếu có chuyện gì xảy ra, tôi sẽ gọi cho anh.",
+    "n_36": "U-u-u-u."
+  },
+  "COUNTERCASE_YUNA_NORMAL_5.json": {
+    "n_1": "CCN No. CSM004M000251-48\nTài liệu dành cho <color=#ffd34c>nhân sự cấp 1</color>\nPhụ lục: Quan sát đối tượng",
+    "n_4": "- Đọc giờ kết thúc.\nNếu tôi tiến bộ hơn một chút, tôi sẽ trở thành một phù thủy.",
+    "n_5": "- Không.",
+    "n_6": "Tại sao?",
+    "n_7": "Raula không gọi nó là \"đá đá\".",
+    "n_8": "Cô rất ấn tượng, cô có rất nhiều đường phải đi.",
+    "n_9": "Tôi là thầy của anh, nên khen ngợi khi làm tốt, và sửa phạt khi không làm tốt.",
+    "n_10": "Tất nhiên, anh đã phạm sai lầm.",
+    "n_11": "Nhưng... có lẽ nó đã tốt hơn nhiều? ",
+    "n_12": "Vì cái đĩa mà anh đã làm, anh đã không thể ăn được cả một cái thịt cỏ.",
+    "n_13": "Tôi nghĩ rằng bữa ăn của anh ấy tốt hơn của tôi.",
+    "n_14": "ồn ào.",
+    "n_15": "- Không, không.",
+    "n_16": "Nếu bạn không chịu, hãy vượt qua thẩm phán như bạn của bạn trong thời gian khiếu nại.",
+    "n_17": "Như Ingrid?",
+    "n_18": "Có lẽ là tên của nó.",
+    "n_19": "Một con gái học lặn là một vật nặng.\nNhìn vào bạn của anh, anh có thể ăn thịt xỉn với sự khốn khổ như thế.",
+    "n_20": "Không phải là một con cá ngừ, mà là một con cá ngừ.",
+    "n_21": "- Mẹ.",
+    "n_22": "Và tôi sẽ ngừng dạy anh một lúc.",
+    "n_24": "Tôi chưa bao giờ thích nó.",
+    "n_26": "Tôi không nghĩ cô sẽ coi cô ấy là một người sạch sẽ.\nVậy nên đừng nói quá khóc, nghe thật kỹ, ơi.",
+    "n_27": "Màu sắc mạnh mẽ nhất của các phù thủy của chúng ta đang tồn tại.",
+    "n_29": "Đúng vậy, điều quan trọng trong phép thuật là hình ảnh trong tâm trí.\nVậy hình ảnh tốt nhất mà bạn có thể tưởng tượng được sẽ là phép thuật tốt nhất của bạn.",
+    "n_30": "Hãy tưởng tượng rằng bạn đang nói về những gì bạn sợ nhất, đó là sức mạnh của bạn.",
+    "n_31": "- Anh sợ...\nKhi còn nhỏ, tôi nghĩ rằng tiếng chớp ban đêm là điều đáng sợ nhất.",
+    "n_32": "Tôi nghĩ rằng tôi truyền cảm giác đó cho người khác.",
+    "n_33": "Và tôi sẽ nói với anh trước khi...",
+    "n_36": "Mẹ, xin lỗi! Laura! Bỗng nhiên tôi bị vứt bỏ!"
+  },
+  "DEBT_ACT1_STAGE3_START.json": {
+    "n_24": "Ít nhất cô có thể tả người tên «Mone» đó cho bọn tôi được không?"
+  },
+  "DEBT_ACT4_STAGE1_START.json": {
+    "n_63": "Vừa tới đã phản bội bọn tôi rồi à? Cô định giở trò như Credere sao?!"
+  },
+  "DEBT_ACT4_STAGE2_MID.json": {
+    "n_140": "Rốt cuộc cô đứng về phe nào?",
+    "n_150": "Hô hô! Tôi đã sẵn sàng đánh bại con cá mập quỷ quái đó, thuyền trưởng!"
+  },
+  "DJEHUTY_ACT1_STAGE2_START.json": {
+    "n_94": "Thả các Thực thể Tha hóa hung hãn G-1-S7 ra."
+  },
+  "DJEHUTY_ACT1_STAGE3_END.json": {
+    "n_14": "Tôi sống bao năm trong một thế giới đầy Thực thể Tha hóa, mà chưa từng nghe có người điều khiển được chúng như anh."
+  },
+  "DOLL_ACT3_INTERLUDE1.json": {
+    "n_24": "Tôi là ■■■. Từ giờ chúng ta sẽ sống cùng nhau. Làm bạn nhé.",
+    "n_63": "Đã chiết xuất thành công lõi ký ức của đối tượng ■■."
+  },
+  "DOLL_ACT3_INTERLUDE2.json": {
+    "n_64": "■■, cho tôi hỏi câu cuối.",
+    "n_79": "■■, cuối cùng cũng vào được đó rồi."
+  },
+  "DUMMY_003021.json": {
+    "n_1": "Dòng chữ dùng để kiểm tra văn bản 1 dòng.",
+    "n_2": "Dòng chữ dùng để kiểm tra văn bản 2 dòng.\nDòng chữ dùng để kiểm tra văn bản 2 dòng.",
+    "n_3": "Dòng chữ dùng để kiểm tra văn bản 3 dòng.\nDòng chữ dùng để kiểm tra văn bản 3 dòng.\nDòng chữ dùng để kiểm tra văn bản 3 dòng."
+  },
+  "EP10_ACT1_INTERLUDE1.json": {
+    "n_95": "Anh không nhớ mặt hắn sao? Chính hắn đã tấn công công ty mình trong vụ Replacer!",
+    "n_125": "…Trưởng bộ phận, cô vừa gọi người đàn ông đó là bố sao?",
+    "n_118": "Ha ha, đáng tin cậy lắm. Sau này cô có làm hạm trưởng thì tôi cũng chẳng ngạc nhiên.",
+    "n_119": "Đừng đánh trống lảng! Rốt cuộc anh là ai…?!",
+    "n_121": "A, bố! Bố đi đâu nãy giờ vậy?"
+  },
+  "EP10_ACT1_STAGE4_END.json": {
+    "n_31": "C-chuyện gì vậy? Tự dưng đám Thực thể Tha hóa chẳng thèm để ý đến chúng ta nữa!"
+  },
+  "EP10_ACT2_INTERLUDE2.json": {
+    "n_49": "Khoan đã. Bọn Scavenger không đến mà chẳng chuẩn bị gì đâu."
+  },
+  "EP10_ACT2_STAGE2_MID.json": {
+    "n_3": "Nhiều Thực thể Tha hóa thật. Thảo nào không bắt được tín hiệu."
+  },
+  "EP10_ACT2_STAGE4_END.json": {
+    "n_5": "Hướng pháo về phía trước! Đâm thẳng qua đám Thực thể Tha hóa còn sót lại!",
+    "n_22": "Thưa chỉ huy, đám Thực thể Tha hóa đang tìm cách tràn vào khoang chứa. Số lượng tăng nhanh lắm."
+  },
+  "EP10_ACT3_INTERLUDE4.json": {
+    "n_14": "Ha ha. Cô chu đáo thật đấy, Jisoo."
+  },
+  "EP10_ACT3_STAGE1_START.json": {
+    "n_17": "Mục tiêu của chúng ta chẳng phải là phá đường hầm dẫn về Normalside sao?"
+  },
+  "EP10_ACT3_STAGE3_END.json": {
+    "n_18": "Đ-đội trưởng! Cô ấy ở kia!"
+  },
+  "EP11_ACT2_INTERLUDE3.json": {
+    "n_2": "Có Thực thể Tha hóa không tấn công con người sao?",
+    "n_57": "Thưa chỉ huy.",
+    "n_58": "Có chuyện gì? Đã nắm được động tĩnh của họ rồi à?"
+  },
+  "EP11_ACT3_INTERLUDE1.json": {
+    "n_115": "Anh có thể thề rằng khi trở về sẽ không xâm lược Normalside không?",
+    "n_165": "Thưa quý khách, giờ tôi đưa quý khách đến đâu?"
+  },
+  "EP11_ACT3_STAGE1_START.json": {
+    "n_83": "Chẳng phải ngài cũng đã đoán được rồi sao, thưa Hồng y?"
+  },
+  "EP11_ACT3_STAGE3_END.json": {
+    "n_12": "Con Thực thể Tha hóa bám theo tôi biến mất rồi.",
+    "n_42": "Vì tôi từng gặp Thực thể Tha hóa như ngươi rồi.",
+    "n_40": "Ngươi đã lùa đám Thực thể Tha hóa đến tận đây, đúng không?",
+    "n_41": "Sao… ngươi biết?",
+    "n_43": "Tôi là Noelle! Tôi đã mạnh hơn sau khi sống sót qua Gauntlet! Lần này tôi sẽ tự đánh bại ngươi!",
+    "n_44": "Mùi của ngươi… quen lắm."
+  },
+  "EP12_ACT1_INTERLUDE2.json": {
+    "n_97": "Ta sẽ chuyển điểm đến của cô ấy từ Normalside sang một Counterside khác."
+  },
+  "EP12_ACT1_INTERLUDE4.json": {
+    "n_158": "Khác ở chỗ khi bị cuốn vào, thay vì văng lên trời, người ta sẽ chìm xuống tầng sâu hơn của Counterside."
+  },
+  "EP12_ACT1_STAGE2_START.json": {
+    "n_5": "Mật độ tia Tha hóa vẫn tiếp tục tăng. Hãy sẵn sàng đề phòng Thực thể Tha hóa xuất hiện.",
+    "n_37": "Ít ai biết rằng trước Sự cố Quản lý, cô ấy là kỹ thuật viên y tế của Cơ quan Quản lý cũ."
+  },
+  "EP12_ACT2_INTERLUDE9.json": {
+    "n_126": "Bỏ lại mọi người ở phía bên kia của Normalside, rồi nhìn cô ấy chết… Tôi không muốn làm thế nữa."
+  },
+  "EP12_ACT3_INTERLUDE11.json": {
+    "n_157": "Nhưng theo tin nhân viên tôi thu được, Paradox không có cách nào quay về Normalside."
+  },
+  "EP12_ACT4_EPILOGUE3.json": {
+    "n_3": "Ngay khi các vị quay lại tàu, chúng tôi sẽ bắt đầu quá trình trồi lên Normalside."
+  },
+  "EP12_ACT4_STAGE2_MID.json": {
+    "n_113": "Nếu anh gặp tôi ở Normalside, hãy chuyển lời này cho tôi."
+  },
+  "EP13_ACT1_PROLOGUE2.json": {
+    "n_229": "<color=#ffd34c>Terrabrain dạng Monolith, công nghệ cấp 6\nGrand Architecture Provisor – Số ■■■■■■</color>",
+    "n_237": "Ra đây… là lựa chọn của hạm trưởng…",
+    "n_182": "…Hạm trưởng.",
+    "n_183": "Theo lẽ thường, đến lúc này hạm trưởng sẽ kích hoạt Giao thức CoW và chuẩn bị cho thế giới tiếp theo.",
+    "n_202": "Vậy còn hạm trưởng…?",
+    "n_205": "<color=#ff3636>Phát hiện dữ liệu bị lỗi nghiêm trọng.</color>",
+    "n_256": "…Hạm trưởng."
+  },
+  "EP13_ACT1_STAGE2_START.json": {
+    "n_23": "Ồ? Né được lưỡi kiếm của ta những hai lần. Khá lắm."
+  },
+  "EP13_ACT2_STAGE1_START.json": {
+    "n_172": "Cả đội trưởng cũng vậy sao…?",
+    "n_268": "Muốn tham quan Lotus thì cứ để Varuna Tour lo!"
+  },
+  "EP13_ACT4_STAGE3_START.json": {
+    "n_97": "Ký ức… Sephira…? Các Vị Thần Rỗng sẽ biến mất sao…?"
+  },
+  "EP14_ACT2_INTERLUDE8.json": {
+    "n_91": "Vậy cô nghĩ sao, Jisoo?",
+    "n_20": "Ta cũng giống sư phụ cô. Phần lớn ký ức về quá khứ đã mất rồi."
+  },
+  "EP15_ACT2_INTERLUDE9.json": {
+    "n_62": "Ư? Từ lúc nào đã đứng ngay trước mặt tôi…?!"
+  },
+  "EP15_ACT2_STAGE3_END.json": {
+    "n_99": "Cô không cần ép mình quá sức đâu, Jisoo."
+  },
+  "EP15_ACT2_STAGE4_END.json": {
+    "n_35": "Trong ■■■■ ■■, bị điều kiện hóa để ■■■■■ một ■■■■■■■■■ ■■, một con thú■■■ nuốt chửng ■■■■■."
+  },
+  "EP15_ACT3_STAGE6_START.json": {
+    "n_138": "Rồi sao? Cô xuất hiện trước mặt ta chỉ để nói mấy lời đó à?",
+    "n_43": "Tôi không cần sư phụ giúp. Chỉ cần hai thuộc hạ thân tín là đủ rồi."
+  },
+  "EP15_ACT4_INTERLUDE16.json": {
+    "n_61": "Ư… Sao cô trói tôi lại? Cô định làm gì?!",
+    "n_65": "Gì cơ…? Sao cô lại làm chuyện như thế?"
+  },
+  "EP15_ACT4_INTERLUDE17.json": {
+    "n_19": "Sếp đã dốc hết sức để bảo vệ loài người. Em tin chị Rita cũng sẽ nói sếp đã làm tốt."
+  },
+  "EP15_ACT4_STAGE6_START.json": {
+    "n_75": "Cô là chủ nhân của Cây Vàng này sao?"
+  },
+  "EP3_ACT1_STAGE1_START.json": {
+    "n_162": "Đội trưởng nghĩ sao?",
+    "n_8": "Xin lỗi quý khách, phòng nghỉ này chỉ dành cho nhân viên công ty."
+  },
+  "EP3_ACT1_STAGE2_START.json": {
+    "n_24": "Khoan đã! Sao cô lại tự tiện xâm nhập máy tính của tôi?!",
+    "n_9": "Cô nghe cả rồi chứ, đội trưởng Hilde?"
+  },
+  "EP3_ACT2_STAGE1_END.json": {
+    "n_8": "Con định giả vờ không biết với ta đến bao giờ nữa?!"
+  },
+  "EP3_ACT2_STAGE1_START.json": {
+    "n_39": "Ừm… Thảm họa Tha hóa à…"
+  },
+  "EP3_ACT2_STAGE2_START.json": {
+    "n_44": "Sao thế? Sợ mình đến nhầm chỗ à, tân binh?"
+  },
+  "EP3_ACT3_STAGE4_START.json": {
+    "n_23": "Cẩn thận, đội trưởng!",
+    "n_51": "Đ-đội trưởng… G-giờ mình phải làm sao?",
+    "n_92": "Đội trưởng cứ yên tâm, tôi lo phía sau."
+  },
+  "EP3_ACT4_STAGE1_START.json": {
+    "n_55": "Muốn tìm lại đội trưởng… bọn tôi rất cần cô giúp, Sylvia."
+  },
+  "EP3_ACT4_STAGE2_START.json": {
+    "n_106": "Kh-không… Narae… Không!"
+  },
+  "EP4_ACT2_STAGE3_END.json": {
+    "n_11": "Hễ gặp chuyện khó xử là sư phụ lại im thin thít nhỉ."
+  },
+  "EP4_ACT3_INTERLUDE_2.json": {
+    "n_14": "Cô nghe được đến đâu rồi?"
+  },
+  "EP4_ACT3_STAGE1_END.json": {
+    "n_59": "Sức mạnh bị phong ấn rồi nên cảm giác hơi khác mọi khi…"
+  },
+  "EP5_ACT1_STAGE1_END.json": {
+    "n_73": "Mà anh làm gì ở chỗ nguy hiểm thế này? Tôi nghe chuyến trước làm cùng Eddie, anh kiếm được cả một gia tài mà."
+  },
+  "EP5_ACT2_PROLOGUE.json": {
+    "n_98": "Cô…? Sao cô lại ở đây?"
+  },
+  "EP5_ACT2_STAGE2_START.json": {
+    "n_55": "Đường về duy nhất là lên tàu cứu hộ từ Normalside."
+  },
+  "EP5_ACT3_STAGE1_END.json": {
+    "n_125": "Ngay từ đầu, đội cô và đội tôi đã đến đây vì những mục đích khác nhau."
+  },
+  "EP5_ACT3_STAGE3_START.json": {
+    "n_126": "Các người phải giải thích cho rõ. Nếu không…",
+    "n_13": "Lần đầu xuống Counterside, tôi chỉ tổ vướng chân đội trưởng…",
+    "n_20": "Tôi chẳng qua tình cờ vào công ty này rồi được xếp vào Đội Fenrir,",
+    "n_21": "chứ người đáng được gọi là tinh nhuệ là cô, đâu phải tôi.",
+    "n_23": "Sao cô cứ nhất quyết hơn thua với tôi vậy? Tôi thật sự không hiểu.",
+    "n_26": "…Nghe cô nói mà tôi mất hết cả hứng.",
+    "n_27": "Cứ cho là cô nói đúng hết đi…",
+    "n_28": "Vậy thanh kiếm cô đang mang là gì?"
+  },
+  "EP5_ACT3_STAGE4_END.json": {
+    "n_35": "Nhưng các cơ quan tình báo trên thế giới ước tính Replacer Queen nguy hiểm ngang một Thực thể Tha hóa cấp 4.",
+    "n_39": "Theo tôi… đến cả đội trưởng Hilde cũng khó thắng cô ta nếu đối đầu trực diện."
+  },
+  "EP5_ACT3_STAGE4_START.json": {
+    "n_23": "Hửm? Sao cô nhìn tôi?"
+  },
+  "EP5_ACT3_STAGE5_END.json": {
+    "n_59": "Cô nói gì thế, Lin?! Bấy lâu nay chúng ta vẫn đợi ngày được trả thù Replacer cơ mà!",
+    "n_63": "Vì đội trưởng, tôi đã tự tay kết liễu người bạn của ân nhân mình, ngay cả khi hai người ấy vẫn còn cơ hội làm hòa! Cô hiểu không?!"
+  },
+  "EP5_ACT3_STAGE5_START.json": {
+    "n_60": "Kể cả hồi sinh được Replacer Rook, bọn chúng cũng không thể xử lý lượng phép tính song song phức tạp đến mức cần cho quá trình cải tạo cả hành tinh đang diễn ra."
+  },
+  "EP5_ACT4_STAGE2_START.json": {
+    "n_81": "Nhưng cô ấy để lại đồ ở vài chỗ để đánh dấu đường đi."
+  },
+  "EP5_ACT5_INTERLUDE_02.json": {
+    "n_17": "Ồ, cô không cần phải làm thế đâu, Jisoo."
+  },
+  "EP5_ACT5_INTERLUDE_05.json": {
+    "n_43": "Vậy cô là Hilde, đội trưởng của Công ty Coffin.",
+    "n_9": "Chắc vì được người ta tôn là sư phụ nhỉ… Làm cái trò đó cũng hợp với cô đấy."
+  },
+  "EP5_ACT5_STAGE1_END.json": {
+    "n_125": "Chỉ ghép lại cấu trúc nguyên tử thì không thể tái tạo được một con người!"
+  },
+  "EP5_ACT5_STAGE2_END.json": {
+    "n_93": "Tôi nhớ rất rõ con Thực thể Tha hóa này…"
+  },
+  "EP5_ACT5_STAGE2_START.json": {
+    "n_68": "Replacer Knight mạnh lên sau mỗi lần tái tạo… nhưng ý thức của cô ta cũng đang dần biến mất, phải không?"
+  },
+  "EP5_ACT5_STAGE4_START.json": {
+    "n_73": "Nhiệm vụ của ta là thu thập thông tin và hồ sơ còn sót lại ở Counterside để tìm cách đối phó với Thực thể Tha hóa."
+  },
+  "EP5_ACT5_STAGE6_END.json": {
+    "n_79": "À, mọi người đã lên tàu hết rồi. Chúng tôi sẽ đưa họ về Normalside."
+  },
+  "EP6_ACT1_STAGE2_START.json": {
+    "n_106": "Đội trưởng cứ để tôi bắn yểm trợ. Tôi sẽ không cho Thực thể Tha hóa nào đến gần cô.",
+    "n_12": "Đại ca…",
+    "n_64": "Đại ca! Tỉnh lại đi!",
+    "n_15": "Muốn đấu với Thực thể Tha hóa cấp 3, ta cần lực lượng ít nhất ngang một Counter hạng A.",
+    "n_16": "Chưa kể đám Thực thể Tha hóa cấp thấp vây quanh nó… Chỉ với lực lượng của ta thì…"
+  },
+  "EP6_ACT1_STAGE3_START.json": {
+    "n_60": "Tiểu đội 2 và 3, bao vây đám Thực thể Tha hóa. Không để con nào thoát!",
+    "n_56": "Đội trưởng Hilde! Bọn tôi ở đây!"
+  },
+  "EP6_ACT2_STAGE1_END.json": {
+    "n_38": "Thứ thế này mà có ở một công ty TASKFORCE sao?!"
+  },
+  "EP6_ACT3_STAGE4_END.json": {
+    "n_24": "Cô ấy bảo với chút kỹ năng đó, gặp một Thực thể Tha hóa quá sức thì chắc anh đã tự chuốc họa rồi."
+  },
+  "EP6_ACT4_STAGE2_END.json": {
+    "n_61": "Dù quanh đây chẳng thấy một Thực thể Tha hóa nào, Shadow vẫn có thể bất ngờ bò ra từ đống đổ nát."
+  },
+  "EP7_ACT1_STAGE1_END.json": {
+    "n_14": "Đúng rồi! Cậu là học sinh chuyển trường tạm thời mà tớ gặp ở hội thao!"
+  },
+  "EP7_ACT1_STAGE3_END.json": {
+    "n_56": "Nơi ấy từng là đế chế hùng mạnh nhất mà loài người biết đến. Năm liên bang và ba công quốc đều thề thần phục."
+  },
+  "EP7_ACT2_INTERLUDE_01.json": {
+    "n_18": "Cô… là ai?"
+  },
+  "EP7_ACT2_STAGE1_END.json": {
+    "n_10": "Cô nói đúng. Nhờ cô và sư phụ làm tròn vai, tôi cũng chẳng cần tiếp tục trêu chọc đàn em đáng yêu đó nữa."
+  },
+  "EP7_ACT2_STAGE2_END.json": {
+    "n_7": "Sư phụ từng thấy cảnh nào như thế này chưa ạ?"
+  },
+  "EP7_ACT2_STAGE3_START.json": {
+    "n_36": "…Trơ trẽn thật đấy.",
+    "n_4": "Sư phụ thấy chưa? Con nói đúng mà."
+  },
+  "EP7_ACT4_STAGE3_START.json": {
+    "n_51": "Tớ bảo rồi mà! Cậu mạnh nhất Học viện! Thực thể Tha hóa cấp ba chẳng là gì với cậu cả!"
+  },
+  "EP8_ACT1_STAGE3_START.json": {
+    "n_45": "Cô ấy còn nhiều lần nhân bản chính mình."
+  },
+  "EP8_ACT3_STAGE1_END.json": {
+    "n_4": "Nơi ấy từng là đế chế hùng mạnh nhất mà loài người biết đến. Năm liên bang và ba công quốc đều thề thần phục.",
+    "n_9": "Tôi đã mang về lò phản ứng cấp Nova và nhân tố Qliphoth kết tinh của Sói, thưa điện hạ.",
+    "n_10": "Làm tốt lắm, tiểu thư Martinez.",
+    "n_11": "Cứ thế này, cô sẽ sớm chuộc lại tội lỗi của gia tộc mình."
+  },
+  "EP9_ACT2_STAGE4_END.json": {
+    "n_54": "Câm đi, đồ ■■■■■■■!",
+    "n_83": "Tôi đã nói rồi mà. Cô ấy là đầu mối liên lạc rất giỏi."
+  },
+  "EP9_ACT3_STAGE1_START.json": {
+    "n_66": "Nào, mọi người thả lỏng đi. Sao ai cũng nghiêm mặt thế?"
+  },
+  "EP9_ACT4_STAGE3_START.json": {
+    "n_7": "Hướng hai giờ! Thưa chỉ huy, có thêm Thực thể Tha hóa chưa xác định đang lao về phía ta!"
+  },
+  "ESPR2_ACT1_STAGE2_START.json": {
+    "n_45": "Phó chủ tịch? Đúng là phó chủ tịch Hội đấy ư?"
+  },
+  "ESPR2_ACT4_STAGE1_END.json": {
+    "n_9": "Không. Từ khi nhận được tin Kẻ Phàm Ăn đã tiếp xúc với Con Rối Nguyên Bản."
+  },
+  "ESPR2_ACT5_STAGE2_MID.json": {
+    "n_9": "Chuyến đi thế nào, thưa phó chủ tịch? Xem ra chẳng vui vẻ gì nhỉ?"
+  },
+  "ESPR2_ACT5_STAGE2_START.json": {
+    "n_41": "Bắt được cảnh phó chủ tịch Hội mất mặt rồi nhé! Mình sẽ đem treo dưới tầng hầm dinh thự.",
+    "n_126": "Phó chủ tịch! Hình như có động đất!"
+  },
+  "ESPR2_ACT6_STAGE3_END.json": {
+    "n_65": "Cô cần tôi mà, đúng chứ? Cần một người lắng nghe và chăm sóc cô…",
+    "n_56": "Tôi nghe nói phó chủ tịch hay khổ sở vì lạnh."
+  },
+  "ESPR2_ACT7_EPILOGUE3.json": {
+    "n_41": "Tôi chưa thạo lắm. Chỉ từng đứng xem phó chủ tịch Hội lái tàu thôi."
+  },
+  "ESPR2_ACT7_STAGE3_END.json": {
+    "n_70": "Rốt cuộc cô thật sự muốn gì?"
+  },
+  "ESPR_PART1_NODE4_START.json": {
+    "n_34": "<b>Chủ</b> <color=#ff3636>nhân</color> của buổi tiệc <color=#ff3636>đã tới</color><b> rồi</b>."
+  },
+  "ESPR_PART2_NODE5_INTERLUDE.json": {
+    "n_38": "Ồ? Cô định đi cùng tôi tiếp à?"
+  },
+  "FIRST_VISIT_BIRTHDAY5.json": {
+    "n_75": "Để khép lại, chúng tôi xin biểu diễn phiên bản đặc biệt cho bốn người của điệu nhảy <color=#ffd34c>New ♥ Flora ★ Love ★ Love ★ Maid ★ Dance</color>."
+  },
+  "FOOLSDAY_PART1_NODE4_START.json": {
+    "n_22": "Tôi thả con Thực thể Tha hóa ra để thử tuyệt kỹ mới. Không ngờ nó chạy tới tận đây."
+  },
+  "FRONTBAY_ACT1_INTERLUDE1.json": {
+    "n_69": "Nghĩ được cách móc vào gáy Thực thể Tha hóa… Đúng là thuyền trưởng.",
+    "n_37": "Hửm? Thuyền trưởng…?"
+  },
+  "FRONTBAY_ACT1_PROLOGUE.json": {
+    "n_63": "<color=#ffd34c>Cảnh báo còn ghi… con Thực thể Tha hóa này tinh ranh lắm, biết lúc nào nên đánh rồi rút!</color>"
+  },
+  "FRONTBAY_ACT1_STAGE3_START.json": {
+    "n_120": "Dracasia là Counter hạng A. Mấy con Thực thể Tha hóa đó có gì đáng sợ với cô ấy chứ."
+  },
+  "GRONIA_ACT2_INTERLUDE2.json": {
+    "n_2": "Nhà Tưởng niệm Lập quốc Gronia, Tanaberin\nLeah Schneider"
+  },
+  "HARMONY2_ACT2_INTERLUDE3.json": {
+    "n_23": "Trông ngài từng được trọng vọng lắm. Sao lại mắc kẹt trên chuyến tàu này?"
+  },
+  "HARMONY2_ACT2_STAGE1_START.json": {
+    "n_39": "██ chắc cũng đang cố hết sức. Mình không thể để bản thân mất mặt."
+  },
+  "HARMONY2_ACT4_INTERLUDE1.json": {
+    "n_21": "Trông ngài từng được trọng vọng lắm. Sao lại mắc kẹt trên chuyến tàu này?"
+  },
+  "HORIZON_ACT1_INTERLUDE2.json": {
+    "n_147": "Cô định làm vậy tới bao giờ?!"
+  },
+  "HORIZON_ACT2_INTERLUDE1.json": {
+    "n_49": "Hì. Sếp mặc gì cũng đáng yêu hết."
+  },
+  "HORIZON_ACT3_STAGE1_START.json": {
+    "n_58": "Cô chưa nghe câu «có qua có lại mới toại lòng nhau» bao giờ à?"
+  },
+  "HORIZON_ACT4_STAGE1_START.json": {
+    "n_19": "Gì cơ…? C-cô đưa tôi nhiều tiền thế này mà chẳng do dự sao…?",
+    "n_82": "Nếu không muốn bị kiện vì tự tiện xông vào khu vực tư nhân thì…"
+  },
+  "HORIZON_ACT5_STAGE1_START.json": {
+    "n_103": "Cô vẫn chưa hiểu à, Horizon? Tôi và cô đã sống ở hai thế giới khác nhau rồi.",
+    "n_72": "Thưa trưởng bộ phận an ninh, chúng tôi có việc gấp cần báo với giám đốc."
+  },
+  "HORIZON_ACT5_STAGE3_START.json": {
+    "n_38": "Cô là Horizon à?"
+  },
+  "HORIZON_ACT6_EPILOGUE2.json": {
+    "n_171": "Ồ… Cô có hoài bão lớn thật đấy, tiến sĩ Horizon."
+  },
+  "HORIZON_ACT6_STAGE1_START.json": {
+    "n_41": "Ồ? Cô muốn giúp họ không, Horizon?"
+  },
+  "HORIZON_ACT6_STAGE3_START.json": {
+    "n_39": "Ồ, cô tóm tắt đúng trọng tâm mà còn gọn ghẽ nữa. Cô có muốn làm nghiên cứu cho chúng tôi không?"
+  },
+  "INTRO_OMEN_MOVIEPLAY.json": {
+    "n_45": "OMEN_INTRO_MOVIE/STORY_SCPRIPT/ERROR/p30T■■■_NOT_TRUE",
+    "n_46": "OMEN_INTRO_MOVIE/STORY_SCPRIPT/ERROR/p31T■■■_NOT_TRUE",
+    "n_47": "OMEN_INTRO_MOVIE/STORY_SCPRIPT/ERROR/p32T"
+  },
+  "INTRO_OMEN_RAID.json": {
+    "n_29": "<color=#ff3636>Đừng sợ, đứng yên và chứng kiến cách ■■ Hôm nay sẽ giải cứu các người.</color>",
+    "n_30": "<color=#ff3636>■■ sẽ chiến đấu vì anh, nên hãy bình tĩnh.</color>"
+  },
+  "LEGACY_ACT3_INTERLUDE2.json": {
+    "n_40": "Trong Counters Legacy, tôi định thêm chế độ PvP để Counter có thể đấu với nhau, ngoài việc đánh Thực thể Tha hóa."
+  },
+  "LIFETIME_END_NKM_UNIT_C_FREEDOM_AKI.json": {
+    "n_2": "Tôi nghĩ ông sẽ học được rất nhiều điều, vì vậy tôi sẽ học được cách sống và ăn mà không cần phải làm việc!"
+  },
+  "LIFETIME_END_NKM_UNIT_C_FREEDOM_AMY.json": {
+    "n_2": "Tôi nghĩ anh đã nhận ra rồi.",
+    "n_3": " Được rồi, không phải là anh ghét anh, nhưng là anh muốn anh giả vờ như trước đây."
+  },
+  "LIFETIME_END_NKM_UNIT_C_POLICE_SOYEONG.json": {
+    "n_2": "Tôi đã quen với việc gặp ông chủ hơn là với ông chủ, và tôi nghĩ rằng tôi nên kết thúc việc này và vào công ty này sớm hơn."
+  },
+  "LIFETIME_END_NKM_UNIT_C_POLICE_SOYEONG_RACING.json": {
+    "n_2": "Tôi đã quen với việc gặp ông chủ hơn là với ông chủ, và tôi nghĩ rằng tôi nên kết thúc việc này và vào công ty này sớm hơn."
+  },
+  "LIFETIME_END_NKM_UNIT_S_SOF_HOGSBACK.json": {
+    "n_2": "Nếu có chuyện gì xảy ra, tôi sẽ vượt qua, và nếu tôi giao cho bạn bất cứ điều gì, tôi sẽ xử lý nó một cách trọn vẹn, và bạn sẽ tiếp tục đi với hai chân của mình!"
+  },
+  "LIFETIME_START_NKM_UNIT_C_FREEDOM_AKI.json": {
+    "n_5": "Thưa ngài, ngài Shaan.",
+    "n_6": "Vâng, anh ta đã gọi người và đưa họ đi đâu, thật sự...",
+    "n_7": "Ồ, cửa vẫn mở chưa?",
+    "n_8": "Thật sự, những câu nói này là giả thuyết khi bạn chơi bóng đá tốt.",
+    "n_9": "Và tôi sẽ nói một câu rất đơn giản.",
+    "n_11": "Tôi nghĩ là đây là cơ hội để bạn không bỏ lỡ.",
+    "n_12": "Nếu ông là người làm việc, chắc chắn là có một số thứ vô cùng bất hợp pháp đang ẩn trong đó.",
+    "n_15": "Rất vui, Aki Yang.",
+    "n_17": "Cô là người gì?",
+    "n_18": "Ông cũng đang tìm cách phá vỡ quyền lợi của ông chủ?",
+    "n_20": "Không chỉ có một cái gì đó không hợp lý, nhưng cũng không giữ nó ở nơi nguy hiểm như thế.",
+    "n_21": "Ông ấy lừa tôi à?",
+    "n_22": "Tôi chắc là anh ấy đã giấu một danh sách danh sách trong phòng này.",
+    "n_24": "Tôi không biết phải làm gì để làm rõ điều đó.",
+    "n_25": "Trước hết, tôi là chủ của anh.",
+    "n_29": "Ồ, Ồ, Ồ, Ồ, vậy là, nếu người ta biết được, nó sẽ khó khăn vì anh ta muốn giấu nó.",
+    "n_30": "Tôi đã nói với ông ấy. Tôi đã nói với ông ấy một trò đùa.",
+    "n_32": "Tôi không nói gì hết.",
+    "n_33": "Chet...",
+    "n_35": "Tất nhiên, tôi không muốn làm gì để làm cho bạn bất lợi.",
+    "n_36": "Nhân viên có thể có một chút lòng trắc ẩn, phải không?",
+    "n_38": "Ồ, đúng rồi!",
+    "n_39": "Ông Hanh cũng đã lấy lại thông tin của nhân viên một hoặc hai lần để trả tiền cho cuộc họp!",
+    "n_41": "Giờ, tôi sẽ cho anh một lời hứa đời đời.",
+    "n_43": "Ông chủ làm tôi ngạc nhiên là vui không?",
+    "n_45": "Không vui lắm.",
+    "n_46": "Anh sẽ phải ăn quá nhiều để không phải là người lương.",
+    "n_49": "Nhìn lại phản ứng của anh, tôi nghĩ anh đã đề nghị quá mạnh mẽ.",
+    "n_50": "Tất nhiên. Nếu là hợp đồng kết thúc, bạn phải đi nhiều hơn trước đây.",
+    "n_51": "Chuyện đó cách niềm tin của tôi khoảng hai năm ánh sáng đấy. Hừ hừ hừ.",
+    "n_53": "Nếu tôi muốn làm việc này, tôi muốn nói với ông chủ của tôi rằng...",
+    "n_54": "Nếu không muốn, thì không thể.",
+    "n_55": "Tôi sẵn sàng hy sinh mạng sống này cho nhân loại và công ty!",
+    "n_57": "Vậy thì tốt là anh là người thẳng thắn.",
+    "n_58": "Vâng, thưa ông.",
+    "n_59": "Nhưng nếu tôi có thể chơi tang tang trong suốt cuộc đời tôi...",
+    "n_60": "Đúng vậy, nó là quá nhiều!"
+  },
+  "LIFETIME_START_NKM_UNIT_C_FREEDOM_AMY.json": {
+    "n_7": "Không có phản ứng.",
+    "n_11": "Nhưng cái gì đây, hợp đồng kết thúc?",
+    "n_13": "Này, Amy Strickland.",
+    "n_14": "Anh thích nội thất của anh không?",
+    "n_15": "Ồ, Ồ, Ồ, Ồ, Ồ, Ồ, Ồ, Ồ, Ồ, Ồ, Ồ, Ồ, Ồ, Ồ, Ồ, Ồ, Ồ, Ồ, Ồ, Ồ, Ồ, Ồ, Ồ, Ồ, Ồ, Ồ, Ồ, Ồ, Ồ, Ồ, Ồ, Ồ, Ồ, Ồ, Ồ, Ồ, Ồ, Ồ, Ồ, Ồ, Ồ, Ồ, Ồ, Ồ, Ồ, Ồ, Ồ, Ồ, Ồ, Ồ, Ồ, Ồ, Ồ, Ồ, Ồ, Ồ, Ồ, Ồ, Ồ, Ồ, Ồ, Ồ, Ồ, Ồ, Ồ, Ồ, Ồ, Ồ, Ồ, Ồ, Ồ, Ồ, Ồ, Ồ, Ồ.",
+    "n_16": "Thật kỳ lạ, một người chủ của tôi có một cái cao.",
+    "n_18": "Có vẻ như chúng ta chưa nghe thấy tiếng Strickland.",
+    "n_19": "Đó là một giao diện máy tính có tính cách từ xa, được tôi làm cho bản sao.",
+    "n_20": "Đúng là...",
+    "n_21": "Anh ta là tên khó khăn, anh sẽ đập miệng.",
+    "n_23": "Đúng vậy, tôi nghĩ ông chủ của ông cũng không nói với tôi.",
+    "n_25": "Sao tôi không giữ vị trí lãnh đạo của ông Vân Đôn?",
+    "n_27": "Đừng có nghiêm túc như thế.",
+    "n_28": "Đây không phải là nơi để thẩm vấn anh.",
+    "n_29": "Vậy là tất cả đều là trò đùa?",
+    "n_30": "Thưa ông, hãy giữ trọng lượng, và không thể làm được!",
+    "n_32": "Tôi xin lỗi, anh đã nhận anh quá tốt, và tôi không biết điều đó đã làm anh cảm thấy không ổn.",
+    "n_33": "Vậy nên, tôi nói là dũng cảm.",
+    "n_34": "Tôi muốn kết hợp với anh mãi mãi.",
+    "n_36": "- Thì...",
+    "n_37": "Cảm ơn đề nghị của tôi, vì công ty thích các máy tính mạnh hơn.",
+    "n_38": "Có rất nhiều người mạnh mẽ hơn tôi.",
+    "n_39": "Nhưng tại sao anh lại hỏi tôi?",
+    "n_41": "Vậy là anh muốn theo dõi anh trong một thời gian dài?",
+    "n_42": "- Chào!",
+    "n_43": "À... Ồ, đó, đúng không?",
+    "n_44": "Ông chủ cũng rất tuyệt với đôi mắt của mình.",
+    "n_45": "Tôi cũng rất quan tâm đến ông.",
+    "n_47": "Nếu bạn chấp nhận nó một cách dễ dàng, tôi cảm ơn bạn.",
+    "n_48": "Tôi đã chuẩn bị giấy tờ rồi, tôi sẽ kiểm tra."
+  },
+  "LIFETIME_START_NKM_UNIT_C_POLICE_SOYEONG.json": {
+    "n_2": "Sau nhiều lần suy nghĩ, bạn đã nhận ra một điều quan trọng.",
+    "n_3": "Cô ấy là người cần thiết trong số những gì mình sẽ gặp phải.",
+    "n_4": "Và thế là anh quyết định.",
+    "n_5": "Dù thế giới này có kết thúc như thế nào, tôi vẫn sẽ ở cùng cô ấy cho đến tận cùng.",
+    "n_6": "Khi chúng tôi đã hoàn thành chuẩn bị tâm trí và gọi cho phòng của tổng giám đốc, một câu trả lời sẽ sớm đến."
+  },
+  "LIFETIME_START_NKM_UNIT_S_SOF_HOGSBACK.json": {
+    "n_2": "Sau nhiều lần suy nghĩ, bạn đã nhận ra một điều quan trọng.",
+    "n_3": "Tôi đã nghĩ rằng họ là những người cần thiết trong tương lai.",
+    "n_4": "Và thế là anh quyết định.",
+    "n_5": "Dù thế giới này có kết thúc như thế nào, tôi sẽ cùng họ đến tận cùng.",
+    "n_6": "Khi chúng tôi đã hoàn thành chuẩn bị tâm trí và gọi cho phòng của tổng giám đốc, một câu trả lời sẽ sớm đến.",
+    "n_13": "Anh đang nói quá nhiều.",
+    "n_14": "Tôi sẽ cho anh thấy cách đàm phán được.",
+    "n_18": "Ông chủ, nếu ông không cần luật sư, có một luật sư nổi tiếng ở nhà của anh em trai của tôi, đặc biệt là về thuế.",
+    "n_20": "Không, ông có những người không muốn đề nghị như vậy?",
+    "n_21": "Tất nhiên, ba người trong chúng ta có thể chôn cất xương cho công ty này!",
+    "n_22": "Emma! Chúng ta cũng nên hỏi ý kiến!",
+    "n_23": "Không, tôi nghĩ rằng chúng ta sẽ không thể tìm được công việc tốt hơn công ty này."
+  },
+  "MEMORIAL_ACT2_INTERLUDE3.json": {
+    "n_27": "Vật liệu lấy từ Thực thể Tha hóa vừa hạ được là mấu chốt."
+  },
+  "NANAHARA2_ACT2_INTERLUDE2.json": {
+    "n_132": "Chị còn định… một mình gánh hết mọi chuyện đến bao giờ?"
+  },
+  "NANAHARA_ACT1_STAGE3_END.json": {
+    "n_39": "Không, nhảy dù lúc này chỉ tổ làm mồi ngon cho con Thực thể Tha hóa bên ngoài."
+  },
+  "NEVERLAND_ACT2_INTERLUDE2.json": {
+    "n_170": "Hửm? Sigma, cậu có nghe tiếng gì không?"
+  },
+  "OMEN_CHAMBER_INTERLUDE4.json": {
+    "n_33": "Iteration đếm–––––– ■■■■■ Thời gian."
+  },
+  "OMEN_CHAMBER_STAGE6_START.json": {
+    "n_11": "Cá thể cấp chỉ huy không hề di chuyển. Nó chỉ điều Thực thể Tha hóa cấp thấp ra để câu giờ."
+  },
+  "OMEN_CHARADE_INTERLUDE1.json": {
+    "n_138": "Lãnh địa Hội Nghiên cứu Siêu nhiên Eckhart (ESPR), <color=#ffd34c>???</color>\nTu viện Valentinus"
+  },
+  "OMEN_CHARADE_INTERLUDE2.json": {
+    "n_84": "Tôi hỏi cô một câu được không, Jisoo?",
+    "n_98": "Ồ? Vậy món đồ đáng xấu hổ của cô đang bị chôn ở đâu đó à, Jisoo?"
+  },
+  "OMEN_CHARADE_INTERLUDE5.json": {
+    "n_120": "Lãnh địa Hội Nghiên cứu Siêu nhiên Eckhart (ESPR), <color=#ffd34c>???</color>\nTu viện Valentinus"
+  },
+  "OMEN_CHARADE_INTERLUDE6.json": {
+    "n_119": "Có thể suy ra chừng ấy từ thông tin rời rạc mà không cần Jisoo giúp…",
+    "n_13": "...Hạm trưởng."
+  },
+  "OMEN_CHARADE_INTERLUDE7.json": {
+    "n_183": "<color=#ffd34c>Hội Nghiên cứu Siêu nhiên Eckhart (ESPR)</color>\nTrưởng khoa Tôn giáo, Agnes Abigail"
+  },
+  "OMEN_CHARADE_STAGE7_END.json": {
+    "n_132": "<color=#ff3636>Đừng sợ, đứng yên và chứng kiến cách ■■ Hôm nay sẽ giải cứu các người.</color>",
+    "n_133": "<color=#ff3636>■■ sẽ chiến đấu vì anh, nên hãy bình tĩnh.</color>"
+  },
+  "OMEN_FRONTBAY_STAGE3_END.json": {
+    "n_67": "Thuyền trưởng! Phát hiện một Thực thể Tha hóa đang lên bờ!"
+  },
+  "OMEN_FRONTBAY_STAGE5_START.json": {
+    "n_109": "<color=#ff3636>Đừng sợ, đứng yên và chứng kiến cách ■■ Hôm nay sẽ giải cứu các người.</color>",
+    "n_110": "<color=#ff3636>■■ sẽ chiến đấu vì anh, nên hãy bình tĩnh.</color>"
+  },
+  "OMEN_G1_INTERLUDE5.json": {
+    "n_6": "//Đã giải mã_ Nhật ký liên lạc của Thanh tra_"
+  },
+  "OTHER_CROSSROAD_ACT3_STAGE1_END.json": {
+    "n_32": "Nhưng việc của tôi là săn con Thực thể Tha hóa đó."
+  },
+  "OTHER_DELTA_ACT_2_STAGE3_START.json": {
+    "n_51": "Nhanh lên! Con Thực thể Tha hóa đang lao về phía mình!"
+  },
+  "OTHER_DELTA_ACT_3_STAGE2_END.json": {
+    "n_18": "Làm tốt lắm, Jisoo."
+  },
+  "OTHER_DELTA_ACT_3_STAGE2_START.json": {
+    "n_51": "Tôi giao họ cho cô, Jisoo."
+  },
+  "OTHER_DELTA_ACT_3_STAGE3_START.json": {
+    "n_39": "Nhưng thưa chỉ huy, ngay cả ngài cũng không thể một mình đối đầu với Thực thể Tha hóa cấp bốn."
+  },
+  "OTHER_ORCA_ACT_2_STAGE3_START.json": {
+    "n_86": "Này! Thực thể Tha hóa đang tới! Chuẩn bị giao chiến!",
+    "n_53": "Chắc tôi không nên kể với cô chừng ấy chuyện."
+  },
+  "OTHER_ORCA_ACT_3_STAGE1_START.json": {
+    "n_106": "Khả năng thứ nhất là một loài Thực thể Tha hóa chưa từng thấy tình cờ xuất hiện ở đây."
+  },
+  "OTHER_SOF_ACT_2_STAGE3_END.json": {
+    "n_62": "Ít nhất hai tiếng tới, đám Thực thể Tha hóa sẽ lao vào đây như Zhang Wei lao đến hộp đêm sau giờ làm!"
+  },
+  "OTHER_SOF_ACT_3_STAGE2_START.json": {
+    "n_75": "Nó đang dụ toàn bộ Thực thể Tha hóa trên tàu… lẫn cả đám bên ngoài!"
+  },
+  "OTHER_SOF_ACT_4_STAGE2_START.json": {
+    "flavortext_OTHER_SOF_ACT_4_STAGE2_START": "\nCounter đóng vai trò then chốt trong các trận chiến chống Tha hóa.\n\nHọ có thể tự mình đánh bại Thực thể Tha hóa,\nvà tiếp thêm tinh thần cho đồng đội chứng kiến họ chiến đấu."
+  },
+  "POLICE_ACT1_STAGE2_START.json": {
+    "n_33": "Thanh tra cấp cao? Lại còn là quyền đội trưởng sao…?"
+  },
+  "POLICE_ACT1_STAGE3_END.json": {
+    "n_2": "Wow, cũng tuyệt lắm!",
+    "n_3": "Có thể là một nhân lực mà cảnh sát có thể đưa vào vị trí của họ ngay lập tức!",
+    "n_4": "Này, tôi đã nói chuyện với ông.",
+    "n_5": "Các anh đang lộn xộn hơn tôi nghĩ.",
+    "n_6": "Bạn có chuyên về những kẻ xấu không thể thay đổi như vậy, chỉ là những kỹ năng mà bạn đã sử dụng để chống lại tội phạm?",
+    "n_7": "Thật kỳ diệu khi thành phố này không bị phá hủy.",
+    "n_8": "Anh đã từng nói anh là người vô năng, nhưng... có phải anh là người đó không?",
+    "n_9": "- Anh không phải là một nhân viên, phải không?",
+    "n_10": "Không giúp gì cả, vì giờ thì đừng nghĩ đến việc đi đến đó mà làm việc giấy tờ.",
+    "n_11": "Không, nếu đó là lệnh của cảnh sát thì không thể.",
+    "n_12": "Vậy anh sẽ tiến hành kiểm tra địa điểm?",
+    "n_14": "Sao lại cần phải làm thế để đánh một tên tội phạm đột nhập vào một tòa nhà cảnh sát?",
+    "n_16": "Có phải... anh không được đào tạo riêng cho cảnh sát?",
+    "n_17": "......",
+    "n_18": "Tôi chỉ bận rộn với việc làm những kẻ tội phạm!",
+    "n_19": "Ừ, tôi biết. Tôi luôn làm như vậy.",
+    "n_21": "Chúng ta sẽ có quyền giữ lại!",
+    "n_22": "Không ai trong chúng ta sẽ bị tra tấn để làm suy yếu niềm tin của chúng ta!",
+    "n_24": "Các cảnh sát cần phải tìm hiểu thêm, nhưng chỉ có một kẻ khủng bố đã lật lại chiếc bánh mì.",
+    "n_25": "Họ là những người của Hội tiên tri Mazelan.",
+    "n_29": "- Thưa đại tá, ông có suy nghĩ tốt không?",
+    "n_30": "Và gần đây, một tổ chức tên là ELIXAR, một tổ chức sản xuất và bán các loại thuốc đậu dịch bất hợp pháp.",
+    "n_31": "Những kẻ như vậy tấn công cơ quan chính phủ vào ban ngày?",
+    "n_34": "Dù là một tên tội phạm, nhưng tôi nghĩ ông ấy không hề là một kẻ vô tư.",
+    "n_35": "Mục đích của nó là gì?",
+    "n_36": "Có phải anh đang tìm kiếm thứ gì đó ở đây không?"
+  },
+  "POLICE_ACT1_STAGE3_START.json": {
+    "n_2": "Thanh tra Kang Soyeong! Rốt cuộc cô nghĩ gì vậy?!",
+    "n_3": "Bắt một cô bé mà cô lái xe cày nát cả hành lang trường học!",
+    "n_5": "A ha ha, lúc đó gấp quá ạ. Việc khẩn như vậy thì có gì nhanh bằng ô tô đâu?",
+    "n_7": "Cô nhất quyết muốn nhìn tôi mất chức phải không?",
+    "n_9": "Thưa sếp, trường học hư hại thì còn có thể đền tiền…",
+    "n_10": "Nhưng nếu tôi đến muộn mà có người thiệt mạng thì ai gánh nổi trách nhiệm đó ạ?",
+    "n_12": "Cô khá lắm, thanh tra. Giờ còn biết cãi lại rành rọt cơ đấy.",
+    "n_13": "Mà chắc do lúc va chạm nên gáy tôi hơi đau. Cho tôi về sớm được không ạ?",
+    "n_15": "Ừ, xin về sớm à? Cũng được thôi.",
+    "n_16": "Nhưng muốn đi thì viết xong bản tường trình đã. Viết tay hết! Đến khi nào tôi vừa ý thì thôi!",
+    "n_20": "Mình hơi quá tay thật à? Tháng này lại đứng đầu về số bản tường trình cho xem.",
+    "n_21": "Uống chén trà ý dĩ rồi nghĩ xem viết gì vào bản tường trình vậy…",
+    "n_22": "Hửm?",
+    "n_23": "……",
+    "n_25": "Ha ha, chào cô bé xinh xắn.",
+    "n_26": "Chỗ này không vào được đâu. Cô đi lạc à? Nếu muốn trình báo thì qua bên kia nhé.",
+    "n_29": "Đây là Đội Điều tra Cơ động Đặc biệt số 4?",
+    "n_30": "Hửm? Sao cô biết chỗ này?",
+    "n_31": "Rất vui được gặp cô. Tôi là Lee Yumi, thanh tra cấp cao.",
+    "n_32": "Chỗ của tôi ở đâu?",
+    "n_33": "À, chỗ ngồi thì dư cả đống. Cô cứ chọn một bàn trống là được…",
+    "n_34": "Kh-khoan đã! Cô là người mới được điều về Đội 4 á?",
+    "n_35": "Gọi tôi là <color=#ffd34c>thanh tra cấp cao</color>. Đừng gọi là người mới.",
+    "n_36": "Tôi được điều về làm đội trưởng, phụ trách toàn bộ các cuộc điều tra của Đội 4.",
+    "n_38": "Sao thế? Có vấn đề gì à?",
+    "n_39": "A ha ha… Không hẳn. Chỉ là tôi còn chẳng biết hôm nay có người tới.",
+    "n_40": "Phòng Nhân sự của Cục Cảnh sát đâu có báo cho tôi từng việc một. Nhưng vẫn bất ngờ thật.",
+    "n_41": "Với lại… Cô trông trẻ quá, khó tin là thanh tra cấp cao…",
+    "n_42": "Cho tôi mạo muội hỏi, năm nay cô bao nhiêu tuổi ạ?",
+    "n_45": "Hai mươi bảy?",
+    "n_48": "Cô cứ hỏi mấy chuyện vô bổ. Đúng là người không có năng lực…",
+    "n_49": "Ha ha… Nhưng nhìn thế nào cô cũng trẻ quá mức…",
+    "n_50": "À, chẳng lẽ cô là… Counter?",
+    "n_51": "Hừm… Tuy không có năng lực đặc biệt, cô cũng khá tinh ý đấy.",
+    "n_52": "Đúng. Tôi được bổ nhiệm tạm thời qua đợt tuyển đặc cách Counter của Cục Cảnh sát.",
+    "n_53": "……",
+    "n_55": "Sao lại thế được ạ? Tôi là cảnh sát gương mẫu, lúc nào cũng tuyệt đối tuân lệnh cấp trên.",
+    "n_56": "Tôi còn đang lo thiếu người. Được làm việc cùng một Counter thì tốt quá!",
+    "n_57": "Có cô tới, tôi yên tâm hơn hẳn.",
+    "n_59": "Mà tôi muốn chào hỏi các thành viên khác trong đội. Mọi người đâu cả rồi?",
+    "n_60": "Hửm? Cô chưa biết à?",
+    "n_61": "Đội 4 chỉ có hai người, tôi và cô thôi ạ.",
+    "n_65": "Vừa rồi là tiếng gì thế?",
+    "n_67": "Có biến! Có biến!",
+    "n_68": "Một nhóm vũ trang chưa rõ danh tính đang tìm cách xông vào trụ sở Cục Cảnh sát.",
+    "n_69": "Vừa có báo cáo một chiếc xe tải nhỏ màu đen lao qua cổng trụ sở.",
+    "n_70": "Có người định đánh thẳng vào trụ sở cảnh sát à?",
+    "n_72": "Đối phương có vũ khí hạng nặng. Một số tên bị nghi đã dùng Elixir!",
+    "n_73": "Tất cả đơn vị có thể triển khai, lập tức đến hỗ trợ!",
+    "n_78": "Tệ thật. Tình hình gấp lắm rồi, để tôi ra đó.",
+    "n_79": "Còn cô… Hôm nay mới nhậm chức, trước hết cứ lánh vào nơi an toàn…",
+    "n_80": "Cô nói nhảm gì thế, thanh tra?",
+    "n_81": "Tôi đời nào núp sau lưng một người không có năng lực như cô?",
+    "n_82": "Cô cứ đứng xem thôi, đừng vướng chân tôi!",
+    "n_84": "Ờ… Thật ra đó là việc tôi giỏi nhất.",
+    "n_85": "Ha ha, đã là lệnh thì tôi phải nghe chứ nhỉ?",
+    "n_86": "Đội trưởng mới, cố lên nhé!"
+  },
+  "PRIDE_ACT3_INTERLUDE3.json": {
+    "n_12": "Ôi chà. Cô thích đồ ngủ hình thú hơn váy viền ren à?",
+    "n_85": "Ha ha. Cô tinh ý quá, tôi chẳng cần giải thích thêm nữa.",
+    "n_3": "Thưa phu nhân, người có rảnh một lát không ạ?"
+  },
+  "PRIDE_ACT3_STAGE2_END.json": {
+    "n_25": "Tôi bảo là một mình tôi hạ năm con Thực thể Tha hóa, nghe rõ chưa?",
+    "n_41": "Thưa phu nhân, tôi có thể hỏi người một chuyện được không ạ?"
+  },
+  "PRIDE_ACT4_STAGE1_END.json": {
+    "n_8": "Cô nghĩ đây là một trận đấu ư? Tưởng cô ngang hàng với ta sao?",
+    "n_14": "Đoàn trưởng và phó đoàn trưởng còn ra nông nỗi này thì lũ còn lại chẳng đáng bận tâm.",
+    "n_30": "Ngốc thật. Cô tưởng chỉ mình cô đọc được ký ức của các vì sao à?"
+  },
+  "PRIDE_ACT4_STAGE1_START.json": {
+    "n_109": "Ồ? Cô có phản ứng rồi à?"
+  },
+  "PRIDE_ACT5_STAGE2_END.json": {
+    "n_21": "Đoàn trưởng đang giao chiến với Thực thể Tha hóa!"
+  },
+  "PROMISE_ACT1_EPILOGUE.json": {
+    "n_9": "Anh cũng biết Rinae mà… Cô ấy thích <color=#ffd34c>sống tự do</color>…"
+  },
+  "PRYDWEN_ACT1_STAGE1_END.json": {
+    "n_48": "Ha ha ha! Tôi xem cậu làm được gì rồi mới quyết, cậu Burnett.",
+    "n_69": "Sao mặt mũi cau có thế, cậu Burnett?"
+  },
+  "PRYDWEN_ACT1_STAGE2_END.json": {
+    "n_65": "Bài thử đầu tiên cậu làm khá lắm, Burnett."
+  },
+  "PRYDWEN_ACT1_STAGE2_MID.json": {
+    "n_85": "Ha ha ha ha! Thú vị thật! Phải thế chứ! Đúng là người nhà Burnett!"
+  },
+  "PRYDWEN_ACT1_STAGE2_START.json": {
+    "n_116": "Xem ra cậu dậy thì hơi muộn đấy, Burnett.",
+    "n_180": "Ha ha, xin lỗi cậu nhé, Burnett."
+  },
+  "PRYDWEN_ACT2_INTERUDE5.json": {
+    "n_181": "■ Lo lắng. ■■ Không phải chúng ta không được như vậy■■ đi s■■ mỗi ■■Lại là cô ta."
+  },
+  "PRYDWEN_ACT3_INTERUDE2.json": {
+    "n_12": "<color=#ff3636>và</color> kẻ <b>nuốt chửng</b> sẽ <color=#ffd34c>trở thành</color> thứ <color=#ffd34c>bị nuốt chửng</color>."
+  },
+  "PRYDWEN_ACT3_INTERUDE4.json": {
+    "n_221": "Ông ta hứa chuyện đó từ đời nào rồi. Anh thật sự tin lão Burnett vẫn còn sống à?",
+    "n_227": "Cứ cho là có phép màu… và lão khốn Burnett xuất hiện đi."
+  },
+  "PRYDWEN_ACT4_EPILOGUE2.json": {
+    "flavortext_PRYDWEN_ACT4_EPILOGUE2": "\nTôi sẵn lòng tiếp nối huyền thoại ấy.\nAnh đã suýt làm nên chuyện vĩ đại, Thaddeus Morgan. Nhưng người thực hiện được sẽ là tôi."
+  },
+  "PRYDWEN_ACT4_STAGE1_END.json": {
+    "n_49": "Tôi cho bạn■ w■■d, Chi■f. I w■Không ■Xin chào.",
+    "n_58": "Đặc vụ Burnett! Địch đã bớt tấn công.",
+    "n_97": "Tôi xin nói một lời mạo muội… thưa chủ tịch Hội."
+  },
+  "PRYDWEN_ACT4_STAGE1_START.json": {
+    "n_37": "Thực sự g■t trong th■■e!■ur ■■■■ không thể làm được.■Dùng anh■ Đầu!",
+    "n_101": "Ông ấy là đặc vụ giỏi nhất Viện Prydwen, cũng là sư phụ của tôi."
+  },
+  "PRYDWEN_ACT4_STAGE3_START.json": {
+    "n_12": "Chắc đặc vụ Burnett đã đến chỗ Chén Thánh rồi."
+  },
+  "PRYDWEN_ACT4_STAGE4_END.json": {
+    "n_87": "Anh đã suýt làm nên chuyện vĩ đại, Thaddeus Morgan. Nhưng người thực hiện được sẽ là tôi."
+  },
+  "REPLACER_PART1_NODE2_INTERLUDE.json": {
+    "n_34": "Nếu lối đi sập trong lúc con Thực thể Tha hóa vẫn cầm cự, chiến dịch sẽ thất bại."
+  },
+  "SCAVENGER_DIVE47_START.json": {
+    "n_19": "Hả? Cô vừa nói gì?",
+    "n_20": "Không có gì. Ta nên báo cáo việc bất thường với sếp và phó giám đốc."
+  },
+  "SCAVENGER_DIVE48_END.json": {
+    "n_141": "Hay ông nội cô là chủ tịch Alphatrix?"
+  },
+  "SHADE_PART1_NODE4_START.json": {
+    "n_28": "Ư… Cô… là ai ạ?",
+    "n_56": "Đám cho vay nặng lãi khét tiếng đó á? Rốt cuộc sao cô lại làm thế?",
+    "n_116": "Đội trưởng! Nhìn ra ngoài đi! Thực thể Tha hóa đang kéo tới đen đặc!"
+  },
+  "SHADE_PART2_NODE6_END.json": {
+    "n_51": "<color=#ffd34c>Phát hiện đòn tấn công năng lượng cao từ đám Thực thể Tha hóa! Không thể né!</color>"
+  },
+  "SHADE_PART3_NODE2_END.json": {
+    "n_5": "Đội trưởng đột ngột biến thành Thực thể Tha hóa… Em sợ lắm, nhưng vẫn cố hết sức để bảo vệ chị."
+  },
+  "SHADE_PART3_NODE4_START.json": {
+    "n_11": "Tìm được em rồi. Sao cứ đứng thẫn thờ, chị gọi cũng không trả lời?"
+  },
+  "SHADE_PART3_NODE6_START.json": {
+    "n_43": "Nếu đám Thực thể Tha hóa đã bắn hạ con tàu xuất hiện, cô phải đánh lạc hướng chúng."
+  },
+  "SHADE_PART4_NODE2_START.json": {
+    "n_8": "Lại cằn nhằn chị nữa rồi… Chị tự đi được. Em lo cho mình đi."
+  },
+  "SHADE_PART4_NODE6_START.json": {
+    "n_45": "Lang thang khắp Counterside với một nhân cách do người khác chắp vá theo ý họ."
+  },
+  "SIGMA_PART2_NODE11_START.json": {
+    "n_23": "Hửm? Các chị là ai vậy?"
+  },
+  "SPORTS_ACT1_STAGE6_END.json": {
+    "n_15": "Hiểu rồi. Sự quyết tâm của cậu cũng làm tôi muốn thi đấu tới cùng."
+  },
+  "SPRING_ACT1_STAGE1_END.json": {
+    "n_28": "Đúng như đội trưởng nói. Đây là khu Euclid, nơi không có Thực thể Tha hóa."
+  },
+  "SPRING_ACT1_STAGE2_START.json": {
+    "n_20": "Nhất là Seo Yoon. Đã là lớp trưởng thì cậu phải làm gương cho các bạn chứ.",
+    "n_73": "Yoojin, lớp trưởng. Chuyện phạt đi muộn để sau. Cả hai hãy tránh xa chỗ giao chiến."
+  },
+  "SPRING_ACT1_STAGE3_START.json": {
+    "n_136": "Sớm muộn gì cậu và tôi cũng tranh nhau chức lớp trưởng thôi.",
+    "n_160": "Lần này tôi nhường cậu. Lần sau dù phải bỏ hết phép tắc, tôi cũng sẽ đánh bại cậu, lớp trưởng."
+  },
+  "SPRING_ACT1_STAGE4_END.json": {
+    "n_24": "Thực thể Tha hóa… Counter…"
+  },
+  "STREGA_PART1_NODE6_INTERLUDE.json": {
+    "n_18": "Thế à? Cô quên trận thua bẽ mặt năm ngoái nhanh vậy sao?"
+  },
+  "SUMMER2021_ACT3_STAGE1_START.json": {
+    "n_36": "Rồi quản lý nhất định sẽ cho mình làm bán thời gian chính thức. ♬"
+  },
+  "SUMMER2021_ACT3_STAGE3_START.json": {
+    "n_16": "Vậy Mone đã sửa điệu nhảy Flora ★ Love ★ Love ★ Maid ★ thành bản cho ba người.",
+    "n_32": "Nếu mình nhảy Flora ★ Love ★ Love ★ Maid ★ theo bản ba người, cô hầu trưởng có thấy bị bỏ rơi không nhỉ?",
+    "n_17": "Các chị chắc sẽ thuộc động tác nhanh thôi!"
+  },
+  "SUMMER2021_ACT3_STAGE4_START.json": {
+    "n_169": "...Nó nhanh chóng ■■■■■■■■ Ứng dụng mà cô. ■■■■■■ Được giới thiệu.",
+    "n_170": "Có một chút ■■■■■■■■■Nhưng sẽ là... ■■■■ với công ty ■■■■.",
+    "n_171": "... ■■■■ Phó tổng thống. ■■■■■ cô ấy sẽ ra ■■■ và ■■■Nhưng đừng ■■■■■ Về chuyện đó."
+  },
+  "SUMMER_PART1_NODE7_START.json": {
+    "n_50": "K-kia là đám Thực thể Tha hóa lúc nãy! Chẳng phải đã hạ chúng rồi sao?!"
+  },
+  "SWANSONG_ACT2_STAGE1_START.json": {
+    "n_268": "Cô vụng nói dối thật đấy, Jisoo."
+  },
+  "SWANSONG_ACT2_STAGE2_START.json": {
+    "n_108": "Giờ có hứng thú chưa, Faust?"
+  },
+  "SWANSONG_ACT4_INTERLUDE3.json": {
+    "n_110": "Ngài không chán hai chữ «chuộc tội» đó sao?",
+    "n_115": "Rốt cuộc ngài đã tự rời khỏi thực tại, thưa Hồng y."
+  },
+  "TUTORIAL_STAGE_1_START.json": {
+    "n_2": "<color=#ffd34c>Đang nhận diện mã Quản trị viên… </color>",
+    "n_3": "<color=#ffd34c>Hoàn tất.</color>",
+    "n_4": "<color=#ffd34c>Đang đối chiếu dữ liệu sinh trắc… </color>",
+    "n_5": "<color=#ffd34c>Đã xác thực.</color>",
+    "n_6": "<color=#ffd34c>Sai số tọa độ không-thời gian cho phép: 0,842%</color>",
+    "n_7": "<color=#ffd34c>Đã hiệu chỉnh lại.</color>",
+    "n_10": "<color=#ffd34c>Quản trị viên đại diện số 1 của Cơ quan Quản lý Thế giới</color>",
+    "n_11": "<color=#ffd34c>Terrabrain dạng Monolith, công nghệ cấp 6\nGrand Architecture Provisor – Số 166774</color>",
+    "n_14": "<color=#ffd34c>Khởi động.</color>",
+    "n_17": "<color=#ffd34c>Chào mừng trở lại, thưa Quản trị viên.</color>",
+    "n_18": "<color=#ffd34c>Đang thực thi giao thức triển khai Watch – 00001 theo quy trình hồi quy.</color>",
+    "n_22": "Anh thấy trong người thế nào?",
+    "n_23": "Lần nào cũng vậy. Nói chuyện với chính mình thật ngượng.",
+    "n_24": "Chắc cả đời tôi cũng chẳng quen nổi.",
+    "n_25": ".......",
+    "n_26": "Ha ha, nhìn mặt anh là biết anh chẳng hiểu tôi đang nói gì.",
+    "n_27": "Đừng lo, anh bạn.",
+    "n_28": "Cú sốc khi hiệu chỉnh không-thời gian thường khiến người ta mất trí nhớ tạm thời.",
+    "n_29": "Nếu đang xem đoạn ghi hình này, hẳn anh đã nhớ lại mã Quản trị viên.",
+    "n_30": "Những ký ức khác rồi cũng sẽ sớm trở lại.",
+    "n_31": "Để giúp tôi nhớ lại, tôi đã…",
+    "n_32": "…Ý tôi là tôi đã sao lưu tất cả ký ức của anh vào Terrabrain này.",
+    "n_33": "Xem chúng đi, rồi anh sẽ sớm nhớ lại mọi chuyện.",
+    "n_34": "Vậy bắt đầu từ đâu nhỉ…",
+    "n_36": "Có lẽ nên bắt đầu từ ngày đó, ngày mọi nỗ lực của Cơ quan Quản lý thất bại.",
+    "n_63": "Giai đoạn cuối của Chiến dịch <color=#ffd34c>Qliphoth Game</color>\nHạm đội Đột kích số 1 của Cơ quan Quản lý: <color=#ffd34c>FENRIR</color>\nCSE cấp 5",
+    "n_65": "Hạm đội Đột kích số 1 Fenrir của Cơ quan Quản lý đây!",
+    "n_66": "Đơn vị nào còn sống, nghe rõ trả lời!",
+    "n_68": "Nhắc lại! Hạm đội Đột kích số 1 Fenrir của Cơ quan Quản lý đây!",
+    "n_69": "Cần tiếp viện ngay! Đơn vị nào còn sống, nghe rõ trả lời!",
+    "n_74": "Tình hình tệ hết chỗ nói nhỉ?",
+    "n_75": "Hừ! Đám yếu ớt đó có đến cũng chẳng giúp được gì!",
+    "n_76": "Chút khó khăn cỡ này…",
+    "n_77": "Chỉ cần có con và sư phụ thì chẳng đáng kể!",
+    "n_78": "Đúng không ạ, sư phụ?",
+    "n_80": "........",
+    "n_81": "Tình trạng đơn vị thế nào?",
+    "n_84": "Lực lượng còn khả năng chiến đấu chưa tới 60% so với bình thường…",
+    "n_85": "Hệ thống điều khiển hỏa lực của tàu đột kích Gleipnir đã hư hại. Hiện tàu chỉ còn đủ sức yểm trợ.",
+    "n_87": "Khó khăn gì chứ!",
+    "n_88": "Chỉ cần có sư phụ và con, Fenrir lúc nào cũng sung sức, sẵn sàng và mạnh nhất!",
+    "n_89": "Đúng không ạ, sư phụ?",
+    "n_90": "Cô sướng thật. Lúc nào adrenaline cũng dâng trào.",
+    "n_91": "Chắc cả đời chẳng phải lo tụt huyết áp.",
+    "n_92": "Gì cơ? Cậu vừa nói gì đấy?!",
+    "n_94": ".......",
+    "n_95": "Còn cô ấy?",
+    "n_98": "......",
+    "n_99": "......",
+    "n_101": "Cô ấy… thế nào rồi?",
+    "n_104": "Cô ấy… mất liên lạc ngay sau vụ nổ ở đứt gãy chiều không gian.",
+    "n_105": "Dù bây giờ đi cứu cô ấy thì cũng đã…",
+    "n_107": ".......",
+    "n_110": "Xin lỗi, thưa chỉ huy.",
+    "n_111": "Bây giờ chưa phải lúc để lo cho cô ấy.",
+    "n_112": "Qliphoth Game lần này có gì đó rất bất thường.",
+    "n_113": "Cơ quan Quản lý đã đến giới hạn, nhưng bên kia chắc cũng gần cạn sức rồi.",
+    "n_114": "Chúng muốn gì mà cứ tiếp tục cuộc chiến tiêu hao vô nghĩa này chứ…",
+    "n_117": "Thoát khỏi đây rồi tính chuyện khác.",
+    "n_118": "Na Yubin, đề xuất phương án đi.",
+    "n_121": "Trước hết, phải phá hủy toàn bộ Nêm Tha hóa của địch đang gây nhiễu tọa độ dịch chuyển.",
+    "n_122": "Sau đó phải rời khỏi đây ngay để hội quân với lực lượng chủ lực.",
+    "n_124": "Đâu dễ thế. Đám Thực thể Tha hóa còn sống đều tụ tập ở đó.",
+    "n_125": "Đừng lo, đồ nhát gan.",
+    "n_126": "Sư phụ và tôi mà ra tay thì thắng dễ như chơi!",
+    "n_127": "*Thở dài* …Ừ.",
+    "n_129": "Vậy quyết định thế.",
+    "n_130": "Ta sẽ dẫn Fenrir đi phá hủy các Nêm Tha hóa.",
+    "n_131": "Thủy thủ đoàn chuẩn bị dịch chuyển rút lui ngay khi các Nêm Tha hóa bị phá.",
+    "n_132": "Hết!"
+  },
+  "VARUNA_ACT1_INTERUDE2.json": {
+    "n_87": "■■■ ■■■■■ ■■■, Aditya."
+  },
+  "VARUNA_ACT2_STAGE1_END.json": {
+    "n_34": "Vậy thì di chuyển ■■■■■."
+  },
+  "VARUNA_ACT4_EPILOGUE2.json": {
+    "n_5": "Tôi chưa từng thấy con Thực thể Tha hóa nào to đến vậy."
+  },
+  "VATICAN_SUPPLEMENT_STAGE4_END.json": {
+    "n_22": "Tôi rất tiếc vì đã yêu cầu hỗ trợ tác chiến chống người, trong khi đối phương lại là Thực thể Tha hóa."
+  },
+  "WINTERVACATION_ACT1_STAGE2_END.json": {
+    "n_86": "Ý tôi là các cô Counter này đã dẹp hết đám Thực thể Tha hóa rồi."
+  },
+  "XMAS_PART1_NODE3_END.json": {
+    "n_11": "Bản hai người của điệu nhảy Flora ★ Love ★ Love ★ Maid ★ á?",
+    "n_15": "Điệu nhảy Flora ★ Love ★ Love ★ Maid ★ là một trong nhiều tiết mục của Dịch vụ Hầu gái Flora."
+  },
+  "XMAS_PART1_NODE6_INTERLUDE.json": {
+    "n_14": "Mone và tôi đứng sau sân khấu tập điệu nhảy Flora ★ Love ★ Love ★ Maid ★."
+  },
+  "XMAS_PART2_NODE1_START.json": {
+    "n_8": "Đâu có chuyện đó. Cô đánh giá tôi cao quá rồi."
+  },
+  "XMAS_PART2_NODE7_INTERLUDE.json": {
+    "n_122": "Hừ hừ. Khá lắm, đội trưởng ALT."
+  },
+  "YAKSHA_ACT2_INTERUDE3.json": {
+    "n_21": "Tất cả đơn vị giữ nguyên đội hình. Tôi xử lý đám Thực thể Tha hóa đã thoát khỏi khu vực tác chiến.",
+    "n_24": "Không sao. Đám Thực thể Tha hóa sẽ tụ lại ở nhà máy bỏ hoang ngoài ngoại ô."
+  },
+  "YAKSHA_ACT2_STAGE3_END.json": {
+    "n_6": "Bọn tôi sẽ lo đám Thực thể Tha hóa cấp thấp dưới quyền Shadow Doppelganger!"
+  },
+  "YAKSHA_ACT3_STAGE1_END.json": {
+    "n_8": "<color=#ff3636>Nhận tín hiệu. ■■■■-■■001</color>"
+  },
+  "YAKSHA_ACT4_STAGE1_END.json": {
+    "n_36": "Đội trưởng có nghe thấy không ạ?"
+  },
+  "ADMIN_PART1_NODE6_END.json": {
+    "n_37": "Hóa ra nhóm lính đánh thuê đã giúp tôi từng làm việc với công ty cô."
+  },
+  "ALPHA_ACT3_INTERLUDE1.json": {
+    "n_153": "Tôi sẽ để đơn xin thôi việc trên bàn của cô, tiểu thư Jia."
+  },
+  "ALPHA_ACT3_STAGE2_START.json": {
+    "n_94": "Bố thành công rồi đấy! Có đứa cháu gái nghe lời đến thế cơ mà!"
+  },
+  "COLLABO2021_PART2_STAGE3_START.json": {
+    "n_21": "Sao lại nói “cô mà cũng”… T-tôi cũng biết căng thẳng chứ…",
+    "n_20": "Cô mà cũng căng thẳng á?"
+  },
+  "COUNTERCASE_GAEUN_NORMAL_3.json": {
+    "n_45": "Bớt nói nhảm đi! Giữ chặt cô ta cho tôi!"
+  },
+  "COUNTERCASE_ORCA_NORMAL_4.json": {
+    "n_9": "Ban đầu, tôi tưởng là vì cô bé mới thừa kế chiếc Watch chưa lâu…"
+  },
+  "DEBT_ACT1_STAGE2_START.json": {
+    "n_15": "Chính cô là người bắt cóc tôi, vậy mà còn nói thế được à?"
+  },
+  "EP11_ACT3_INTERLUDE3.json": {
+    "n_55": "Tôi không có tư cách trả lời «có» cho câu hỏi đó."
+  },
+  "EP3_ACT2_STAGE3_START.json": {
+    "n_40": "Con chẳng hề oán trách sư phụ.",
+    "n_15": "Sư phụ thấy màn chào đón của con thế nào ạ?",
+    "n_21": "Con chỉ gặp may thôi. Cũng nhờ sư phụ dạy dỗ nghiêm khắc ngày trước cả."
+  },
+  "EP3_ACT3_STAGE1_START.json": {
+    "n_6": "Hừ… Này, bà chị. Tôi vốn chẳng muốn nói đến mức này, nhưng vừa phải thôi.",
+    "n_8": "Cô tưởng tôi không biết cô định giở trò gì à? Cô đang cố kéo dài thời gian.",
+    "n_9": "Nếu là chuyện Replacer thì còn khác. Đội Fenrir đuổi theo gã kỳ quặc kia đâu phải việc của chúng tôi.",
+    "n_10": "Kẻ bắt Replacer Bishop đi lúc cuối ấy. Tên là Na Yubin, nhỉ?",
+    "n_11": "Tôi mới chạm mặt hắn một thoáng, nhưng rõ ràng hắn không dễ đối phó.",
+    "n_12": "Cô nghĩ nếu Fenrir thua hắn hoặc tổn thất nặng, bọn hắn sẽ trở tay đánh trước, đúng không?",
+    "n_13": "Đến lúc đó, chúng tôi buộc phải chiến đấu cùng phe cô để bảo vệ Lost Ship."
+  },
+  "EP3_ACT4_STAGE4_END.json": {
+    "n_21": "Cô vẫn chưa hiểu à? Chẳng có gì thay đổi được chuyện đã xảy ra!",
+    "n_23": "Cô có thể làm em trai tôi sống lại không?",
+    "n_24": "Còn cha tôi? Còn mẹ tôi? Cả hai đều chết vì lần thức tỉnh của cô hôm đó!",
+    "n_25": "Cô có thể trả lại cho tôi dù chỉ một người thân thôi không?!",
+    "n_27": "Không thể, đúng không…? Cô chẳng thể làm được gì cả…",
+    "n_20": "Tôi biết thừa đó không phải lỗi của cô! Tôi biết đến phát chán rồi!"
+  },
+  "EP5_ACT5_STAGE6_START.json": {
+    "n_8": "Những lời cuối của Replacer Bishop… Anh nghĩ cô ấy muốn nói gì?"
+  },
+  "EP9_ACT3_STAGE2_END.json": {
+    "n_60": "Ý cô là chỉ mình Đội ALT đã đánh lui được quân của Kẻ Phàm Ăn… à không, đám địch đó sao?",
+    "n_62": "Hì. Dù là đội trưởng Hilde, cô cũng đang hơi xem thường bọn tôi đấy."
+  },
+  "EP9_ACT3_STAGE4_END.json": {
+    "n_46": "Ta đã đầy thương tích… Không, chính ta là vết thương.",
+    "n_47": "Với cả bản thân ta lẫn những người có liên quan đến ta.",
+    "n_48": "Vậy thì ta cũng sẽ để lại cho ngươi, ký ức của ta về ngày xưa… một vết thương!",
+    "n_49": "Vết thương mang tên diệt vong vĩnh viễn!!",
+    "n_14": "Sư phụ đáng thương của ta… Người sẽ lại bị thương."
+  },
+  "ESPR2_ACT1_INTERLUDE2.json": {
+    "n_44": "Thưa phó chủ tịch, nghĩ ngợi nhiều quá không tốt cho sức khỏe đâu ạ.",
+    "n_5": "X-xin lỗi phó chủ tịch… Tôi thấp quá, với không tới."
+  },
+  "ESPR_PART1_NODE5_INTERLUDE.json": {
+    "n_19": "Chính phu nhân MacCready đã chọn cô Regina kế nhiệm chức chủ tịch Hội."
+  },
+  "EXTRATIME_ALT_CA_SEO_YOON_END.json": {
+    "n_18": "chứ người đáng được gọi là tinh nhuệ là cô, đâu phải tôi."
+  },
+  "FRONTBAY_ACT3_STAGE6_END.json": {
+    "n_56": "Th-thuyền trưởng…?"
+  },
+  "GRONIA_ACT3_STAGE3_START.json": {
+    "n_40": "Sao thế, em gái bé bỏng của chị? Làm chị bị thương rồi mà em vẫn chưa vừa lòng à?",
+    "n_41": "Thôi mè nheo đi. Chị cũng có giới hạn, đâu thể chiều em mãi.",
+    "n_42": "Chị… Em xin lỗi… Em đã không ngăn được chị…",
+    "n_44": "Hừm hừm… Kiệt sức đến nỗi ngã quỵ rồi sao?"
+  },
+  "NANAHARA2_ACT1_STAGE2_START.json": {
+    "n_5": "Này, cố cầm cự thêm chút nữa! Chúng tôi đưa cô đến bệnh viện ngay!"
+  },
+  "NANAHARA2_ACT2_INTERLUDE1.json": {
+    "n_64": "Em là hộ vệ của gia chủ! Điều duy nhất em muốn là…!"
+  },
+  "NANAHARA2_ACT3_STAGE6_START.json": {
+    "n_30": "Ta sẽ mở đường để cô đến được chỗ em gái mình.",
+    "n_31": "Khi có đường, hãy dùng kiếm Kusanagi chém em ấy.",
+    "n_33": "Ngay từ đầu, mục tiêu của chúng là em gái cô.",
+    "n_34": "Chúng định dùng cô bé có thể chịu đựng sức mạnh của Thần Dịch Bệnh làm vật chứa để triệu hồi vị thần cõi âm đang say ngủ."
+  },
+  "OMEN_G1_INTERLUDE6.json": {
+    "n_7": "Cố cầm cự thêm chút nữa! Chúng tôi sắp đưa cô tới bệnh viện rồi!"
+  },
+  "PRIDE_ACT3_INTERLUDE1.json": {
+    "n_133": "Cô biết vậy thì châm chước cho tôi với! Hễ cô Grace biến mất là đoàn trưởng lại mắng bọn tôi té tát!"
+  },
+  "PRIDE_ACT4_INTERLUDE6.json": {
+    "n_88": "Được, tôi rút lại lời chê cô nhạt nhẽo! Hóa ra tiểu thư khác hẳn ông anh nghiêm như tượng của mình."
+  },
+  "SPORTS_ACT1_STAGE1_END.json": {
+    "n_62": "Tôi tình cờ nghe hai người nói chuyện. Xin lỗi nhé.",
+    "n_63": "Tôi chỉ định chọc cô ấy một chút. Không ngờ cô ấy nổi nóng đến vậy.",
+    "n_64": "Cậu là học sinh chuyển trường đến tạm thời à?",
+    "n_65": "*Thở dài* Đâu phải lỗi của cậu. Ai mà kiềm nổi tính cô ấy.",
+    "n_66": "Đã nóng tính lại còn đánh giỏi, nên dùng sức cũng chẳng ngăn được.",
+    "n_70": "Tới lúc hoàn hồn thì đuôi của cả đội tôi đã bị giật hết."
+  },
+  "SPORTS_ACT1_STAGE2_START.json": {
+    "n_24": "À, phải… Cô chỉ chuyển tới đây tạm thời để dự hội thao, đúng chứ?",
+    "n_25": "Thế nghĩa là cô chỉ là Counter hạng xoàng, còn chưa qua đào tạo chính quy ở Học viện.",
+    "n_26": "Chắc đang làm lính đánh thuê quèn cho một công ty bóc lột nào đó chứ gì.",
+    "n_28": "A ha, tự dưng tôi thấy tội cho cô ghê.",
+    "n_29": "Đợi tôi tốt nghiệp đi. Đến lúc đó, cô có ngước lên cũng chẳng trông thấy tôi đâu!"
+  },
+  "EP10_ACT4_INTERLUDE3.json": {
+    "n_27": "Còn sư phụ, con nói trước. Con không định trở thành một kẻ thất bại đâu."
+  },
+  "EP10_ACT4_STAGE1_START.json": {
+    "n_22": "Nhưng thưa đội trưởng, nếu tôi…"
+  },
+  "EP11_ACT1_STAGE1_END.json": {
+    "n_52": "Thưa chỉ huy, Acheron vừa gửi yêu cầu chi viện."
+  },
+  "EP11_ACT1_STAGE4_START.json": {
+    "n_103": "Giám thị đã quyết định sáng suốt ạ.",
+    "n_104": "Nếu kẻ nguy hiểm đó thoát ra, chẳng biết cả Acheron còn gặp họa đến mức nào. Phải có người quyết định thôi ạ.",
+    "n_108": "Phải chi có Hicks ở đây, ít nhất ta còn có thể thử tìm cách cứu cậu ấy…",
+    "n_112": "Ơ… Thưa giám thị?"
+  },
+  "EP11_ACT2_STAGE2_END.json": {
+    "n_52": "Thưa chỉ huy, chúng tôi đã kiểm tra tình trạng toàn bộ máy ức chế Tha hóa trong thành phố theo chỉ thị."
+  },
+  "EP12_ACT2_STAGE2_START.json": {
+    "n_74": "Thưa sĩ quan…! Cứu chúng tôi với!"
+  },
+  "EP12_ACT3_INTERLUDE14.json": {
+    "n_127": "…gìn giữ ký ức của sư phụ, mòn mỏi đợi một người có thể chẳng bao giờ đến, trong chiếc lồng chim nơi mọi thứ vẫn mãi như cũ. Đó là nhiệm vụ cuối cùng của cô ấy."
+  },
+  "EP12_ACT3_STAGE2_END.json": {
+    "n_185": "Chắc họ là sư phụ và đệ tử.",
+    "n_190": "Vậy người hùng đó chính là sư phụ mà mẹ vẫn bảo là rất mạnh!",
+    "n_191": "Ừ, mà chính cô ấy lại ghét bị gọi là sư phụ.",
+    "n_208": "Ta thấy mẹ cháu trò chuyện với sư phụ của cô ấy.",
+    "n_209": "Cháu cũng muốn biết họ nói gì! Lát nữa ông kể cho cháu nghe được không?",
+    "n_235": "Thế đã trả lời được câu hỏi của con chưa?",
+    "n_237": "Vâng. Nghe sư phụ nói vậy, con thấy chắc chắn hơn rồi.",
+    "n_239": "Con vốn tự tin lắm mà. Sao đột nhiên lại cần khẳng định như thế?"
+  },
+  "EP12_ACT3_STAGE3_END.json": {
+    "n_67": "Tôi tưởng bộ trưởng muốn tránh đối đầu trực tiếp với Cơ quan Quản lý?",
+    "n_70": "Tôi đang bị đình chỉ, đâu dám xin gặp trực tiếp bộ trưởng.",
+    "n_77": "Tôi hiểu rồi, thưa bộ trưởng."
+  },
+  "EP12_ACT4_EPILOGUE.json": {
+    "n_124": "Dù đủ quyết đoán để đâm sau lưng Quỷ Vương, Kẻ Đối Nghịch vẫn chỉ là một tân binh chưa dứt được tình thầy trò."
+  },
+  "EP12_ACT4_STAGE3_END.json": {
+    "n_243": "Thưa cô Felix, đây là trung tâm quan sát."
+  },
+  "EP13_ACT1_PROLOGUE1.json": {
+    "n_81": "Vì vậy, tôi xin bày tỏ lòng kính trọng với hạm trưởng.",
+    "n_213": "Chính vì thế tôi mới thắc mắc, thưa hạm trưởng.",
+    "n_78": "…Hạm trưởng.",
+    "n_79": "Đến giờ tôi vẫn chưa thể hiểu được hạm trưởng.",
+    "n_196": "…Hạm trưởng.",
+    "n_197": "Hạm trưởng cũng biết, mọi thứ trong thế giới này đều do luật nhân quả chi phối."
+  },
+  "EP13_ACT1_STAGE3_START.json": {
+    "n_115": "Thưa chỉ huy, hai tiểu đội trinh sát đã vào vị trí theo chỉ thị."
+  },
+  "EP13_ACT2_STAGE2_END.json": {
+    "n_153": "Lâu rồi không gặp, thưa hạm trưởng."
+  },
+  "EP13_ACT3_INTERLUDE1.json": {
+    "n_2": "Lâu rồi không gặp, thưa hạm trưởng.",
+    "n_17": "Tôi rất vui, thưa hạm trưởng.",
+    "n_27": "Hạm trưởng quá khen.",
+    "n_45": "Hạm trưởng cũng biết, việc đó nằm ngoài chuỗi nhân quả đã định.",
+    "n_58": "Kết quả cho thấy hạm trưởng đã lựa chọn đúng.",
+    "n_110": "Hạm trưởng vẫn là một đối thủ khó xem thường.",
+    "n_114": "Cả hai đều sai, thưa hạm trưởng.",
+    "n_154": "Chuyện đó đơn giản thôi, thưa hạm trưởng.",
+    "n_174": "Đúng vậy, thưa hạm trưởng.",
+    "n_18": "Hạm trưởng vẫn gọi tôi bằng cái tên ấy nhỉ.",
+    "n_111": "Nếu nhiễu từ các biến số khiến chuyện này không thể nói thẳng ra, ít nhất hãy cho tôi biết điều kiện để rẽ nhánh.",
+    "n_33": "…Hạm trưởng.",
+    "n_40": "Đúng vậy, thưa hạm trưởng.",
+    "n_71": "Hạm trưởng vẫn khiêm tốn như mọi khi.",
+    "n_79": "Đúng vậy, thưa hạm trưởng.",
+    "n_135": "Hạm trưởng hỏi một câu ngớ ngẩn thật.",
+    "n_147": "Coffin được thiết kế để thực thi giao thức kết thúc không-thời gian. Đó cũng là kế hoạch ban đầu của hạm trưởng.",
+    "n_158": "Vì vậy, hạm trưởng, tôi sẽ chọn hạm trưởng và lấy não ra.",
+    "n_189": "…Hạm trưởng."
+  },
+  "EP14_ACT1_INTERLUDE4.json": {
+    "n_139": "Sư phụ nghe có thấy giọng đó giống giọng mình không?",
+    "n_140": "…Có."
+  },
+  "EP14_ACT2_STAGE2_END.json": {
+    "n_121": "Ai bảo con là người ngoài, sư phụ ngốc?",
+    "n_122": "Dù sao sư phụ nhớ cho kỹ! Người mà chết trước con thì con không tha thứ đâu!",
+    "n_120": "Sao ta có thể trút gánh nặng đó lên người khác được?"
+  },
+  "EP14_ACT2_STAGE3_START.json": {
+    "n_23": "Đừng chau mày nữa, sư phụ. Cứ thế thì chóng già đấy.",
+    "n_24": "Nếu làm con phải lo thì ta xin lỗi."
+  },
+  "EP14_ACT2_STAGE4_START.json": {
+    "n_72": "Sai rồi! Sư phụ phải nói «không» ngay chứ! Sư phụ ngốc!"
+  },
+  "EP14_ACT3_INTERLUDE11.json": {
+    "n_204": "Cô cũng đi đi. Giúp sư phụ của cô ấy."
+  },
+  "EP14_ACT3_INTERLUDE12.json": {
+    "n_83": "Sư phụ muốn trừ con Hổ đó để mưa mực không rơi nữa, đúng không?",
+    "n_108": "Vì vậy, ta đang chế tạo một thiết bị ứng dụng mưa mực, để tự mình trở về quá khứ…"
+  },
+  "EP14_ACT4_STAGE4_END.json": {
+    "n_54": "Cô sợ đến rùng mình như vậy thì chắc sư phụ cô nghiêm lắm nhỉ."
+  },
+  "EP15_ACT2_INTERLUDE11.json": {
+    "n_82": "Từ bé đến giờ, đây là lần đầu con nghe sư phụ khen con như thế."
+  },
+  "EP15_ACT3_STAGE5_END.json": {
+    "n_115": "Thưa đội trưởng, đó là pháo hiệu xanh."
+  },
+  "EP15_ACT3_STAGE6_MID.json": {
+    "n_59": "Lại đây đi, sư phụ khốn kiếp của ta."
+  },
+  "EP15_ACT4_EPILOGUE2.json": {
+    "n_251": "Hạm trưởng, tôi mang vũ khí tới rồi. Cầm lấy."
+  },
+  "EP15_ACT4_INTERLUDE18.json": {
+    "n_210": "Vừa có một cái cây lớn hiện lên trong đầu tôi… Chỉ huy cũng thấy nó à?"
+  },
+  "EP15_ACT4_STAGE3_END.json": {
+    "n_77": "Đừng lo. Cả bọn sát cánh đánh đấm để cứu thế giới còn hợp với mình hơn cảnh được tung hoa chào đón.",
+    "n_78": "Đúng không, hạm trưởng?"
+  },
+  "EP4_ACT1_STAGE1_START.json": {
+    "n_26": "Đội trưởng cứ để dành mấy lời cằn nhằn đó. Tôi về rồi nghe tiếp."
+  },
+  "EP4_ACT2_STAGE4_START.json": {
+    "n_97": "Chuyện hiên ngang xông ra chém lũ phản bội là việc của những Counter như đội trưởng cơ mà."
+  },
+  "EP7_ACT1_INTERLUDE_01.json": {
+    "n_38": "…Tôi hiểu rồi, thưa phó giám đốc."
+  },
+  "EP7_ACT2_STAGE1_START.json": {
+    "n_17": "May mà Sooyeon giờ giỏi làm ăn. Chứ cổ hủ như sư phụ thì khổ."
+  },
+  "EP7_ACT2_STAGE4_END.json": {
+    "n_11": "Con nghĩ sư phụ cũng thấy vậy."
+  },
+  "EP7_ACT2_STAGE4_START.json": {
+    "n_55": "Hì… Đúng là chỉ sư phụ mới nói thế."
+  },
+  "EP7_ACT4_INTERLUDE_01.json": {
+    "n_178": "Và nhắn lại với sư phụ giúp ta…"
+  },
+  "EP7_ACT4_STAGE4_START.json": {
+    "n_54": "Chẳng lẽ sếp cũng cấp đồ tác chiến mới cho anh?"
+  },
+  "EP8_ACT1_INTERLUDE1.json": {
+    "n_34": "Xin lỗi cô, nhưng tôi đang bàn chuyện nghiêm túc với sếp cô."
+  },
+  "EP8_ACT1_STAGE2_END.json": {
+    "n_38": "Anh mạnh hơn cô gái bên Alphatrix thật. Chắc phải để thủ lĩnh ra tay rồi."
+  },
+  "EP9_ACT2_STAGE3_END.json": {
+    "n_30": "Thưa trưởng khoa, đối phương là Delta Seven. Đơn vị đó toàn Counter tinh nhuệ.",
+    "n_59": "Khặc…! <color=#ff3636>Chuẩn</color> Ư…! <color=#ff3636>bị</color> Thưa trưởng khoa… <color=#ff3636>tiệc</color> Khặc…! <color=#ff3636>thánh</color>…!",
+    "n_60": "<color=#ffd34c>Xin lỗi quý khách, xin đừng gọi điện riêng trước khi có thông báo.</color>"
+  },
+  "ACADEMY_ACT1_INTERLUDE1.json": {
+    "n_14": "Cùng là đệ tử một sư phụ, vậy mà gặp mặt nhau cũng khó thật.",
+    "n_12": "Lâu rồi không gặp, sư tỷ.",
+    "n_13": "À, sư muội tới rồi.",
+    "n_15": "Môn chủ Hắc Đông, Daphne, đã qua đời… Đến thắp một nén hương tiễn người là bổn phận của chúng ta.",
+    "n_16": "Sư muội vẫn lạnh nhạt như mọi khi nhỉ.",
+    "n_17": "Người Hắc Đông không để tình riêng xen vào. Muội chỉ làm theo môn quy."
+  },
+  "ACADEMY_ACT1_PROLOGUE.json": {
+    "n_43": "Nhưng sư phụ có thể ra lệnh đó cho tôi đã không còn trên đời."
+  },
+  "ACADEMY_ACT3_STAGE4_START.json": {
+    "n_75": "Lần trước và cả lần trước nữa đều như thế. Tôi chưa từng khiến sư phụ thất vọng."
+  },
+  "ACADEMY_ACT1_STAGE2_END.json": {
+    "n_52": "Chị cứ nói một tiếng là được."
+  },
+  "ADMIN_PART2_NODE5_INTERLUDE.json": {
+    "n_116": "Đủ rồi, cô Lee Sooyeon."
+  },
+  "AVENGER_ACT1_PROLOGUE.json": {
+    "n_118": "Thưa tư tế, đoàn khảo sát vừa trở về từ vùng băng giá phía nam."
+  },
+  "CHARADE2_ACT2_STAGE2_START.json": {
+    "n_237": "Vâng, thưa phó đoàn trưởng!"
+  },
+  "PRIDE_ACT1_STAGE3_START.json": {
+    "n_139": "Vâng, thưa phó đoàn trưởng!"
+  },
+  "COLLABO2025_ACT1_STAGE2_END.json": {
+    "n_39": "Chẳng phải đội trưởng phải ở trên tàu sao?"
+  },
+  "COLLABO2025_ACT1_STAGE2_START.json": {
+    "n_33": "Hết thời gian rồi, đội trưởng mở cửa khoang mau đi!"
+  },
+  "COUNTERCASE_ALPHA_LEEJIN_NORMAL_3.json": {
+    "n_88": "Ơ… trưởng nhóm đang bận ạ?"
+  },
+  "COUNTERCASE_DELTASEVEN_JAKE_NORMAL_1.json": {
+    "n_10": "Thưa trung tá, sao anh biết được một nơi tuyệt thế này?"
+  },
+  "COUNTERCASE_DELTASEVEN_MARIA_NORMAL_2.json": {
+    "n_77": "Quý khách thử nghĩ xem."
+  },
+  "COUNTERCASE_FENRIR_JOO_SHI_YOON_NORMAL_3.json": {
+    "n_5": "Nhắc mới nhớ, Joo Shiyoon được đội trưởng Hilde đưa về, đúng không?"
+  },
+  "COUNTERCASE_HARIM_NORMAL_2.json": {
+    "n_57": "Đây là đội trưởng Yang Harim. Cứ gọi tôi là đội phó Han Sorim."
+  },
+  "COUNTERCASE_INGRID_NORMAL_1.json": {
+    "n_205": "Hì hì… Tôi hiểu ra nhờ những buổi luyện tập với sư phụ.",
+    "n_259": "Ừm… Xem ra sư phụ cũng có nỗi niềm không kể với ai."
+  },
+  "COUNTERCASE_JUNIOR_POLEARM_NORMAL_1.json": {
+    "n_98": "Vâng, em hiểu rồi…"
+  },
+  "COUNTERCASE_PRYDWEN_ELIZABETH_NORMAL_3.json": {
+    "n_11": "Quý khách thấy trà không hợp khẩu vị ạ?",
+    "n_17": "Thưa quý khách… Túi trà đã pha rồi nên chúng tôi khó gói lại cho quý khách mang về."
+  },
+  "COUNTERCASE_PRYDWEN_ELIZABETH_NORMAL_4.json": {
+    "n_67": "Xin lỗi tiểu thư.\nCổ vật ở Khu 3 đang gây rắc rối."
+  },
+  "DEBT_ACT1_INTERUDE2.json": {
+    "n_135": "Có thể lừa được người khác, nhưng đừng hòng qua mắt thuyền trưởng Sigma! Hây!",
+    "n_138": "Ơ… Cô là ai mà tự dưng xuất hiện nói nhăng nói cuội thế…"
+  },
+  "DEBT_ACT1_INTERUDE3.json": {
+    "n_9": "Có thể lừa được người khác, nhưng đừng hòng qua mắt thuyền trưởng Sigma!",
+    "n_12": "Thuyền trưởng ư? Cô là trưởng ban Chiến lược Tương lai của Công ty Coffin mà."
+  },
+  "DEBT_ACT3_STAGE3_END.json": {
+    "n_31": "T-trưởng bộ phận… Mình thi chạy với nhau lần nữa được không ạ?"
+  },
+  "ESPR2_ACT2_INTERLUDE3.json": {
+    "n_70": "Phó chủ tịch đừng buồn quá. Người ra lệnh thanh trừng đâu phải cô…"
+  },
+  "ESPR2_ACT4_STAGE3_END.json": {
+    "n_57": "Vâng, thưa chủ tịch Hội."
+  },
+  "ESPR2_ACT7_STAGE2_START.json": {
+    "n_13": "Hì hì. Trong tất cả các chủ tịch Hội tôi từng gặp, chẳng có ai sánh được với cô."
+  },
+  "EXILER_ACT2_INTERUDE1.json": {
+    "n_67": "Nếu hạm trưởng là tôi chết, mọi hệ thống sẽ bị khóa vĩnh viễn. Toàn bộ trang bị trong kho Aegis cũng sẽ bị phân rã đến cấp phân tử.",
+    "n_66": "Nói đơn giản thì chiến hạm Aegis này có liên kết trực tiếp với tôi.",
+    "n_68": "Liên kết trực tiếp? Phân rã đến cấp phân tử? Rốt cuộc là sao?"
+  },
+  "EXILER_ACT2_STAGE3_END.json": {
+    "n_101": "Tôi là chỉ huy Antonov, hạm trưởng Aegis, chiến hạm dịch chuyển liên chiều duy nhất trên thế giới này."
+  },
+  "FIRST_VISIT_BIRTHDAY3.json": {
+    "n_13": "Vả lại, đoạn phim mừng sinh nhật sếp sao có thể thiếu người quan trọng nhất được, thưa sư phụ?"
+  },
+  "FOOLSDAY_PART1_NODE2_END.json": {
+    "n_4": "Sư phụ thấy sao ạ? Tân binh làm được vậy cũng khá chứ?"
+  },
+  "FOOLSDAY_PART1_NODE2_START.json": {
+    "n_18": "Ủa, đội trưởng cũng ở đây à?"
+  },
+  "FOOLSDAY_PART2_NODE1_START.json": {
+    "n_95": "Chậc, đúng lúc cần thì lớp trưởng lại đi đâu mất rồi?"
+  },
+  "GRONIA_ACT1_STAGE2_END.json": {
+    "n_3": "Chị, đám quân nổi loạn còn sống đang tháo chạy."
+  },
+  "GRONIA_ACT3_INTERLUDE2.json": {
+    "n_17": "Dù đang tìm gì, tôi cũng mong cô tìm được."
+  },
+  "HORIZON_ACT1_INTERLUDE3.json": {
+    "n_29": "Thưa chủ tịch Hội, chỉ cần người cho tôi thêm thời gian, tôi sẽ tìm được vật hiến tế vừa ý người."
+  },
+  "LIFETIME_START_NKM_UNIT_FRONTBAY_C_HARPOON.json": {
+    "n_12": "Thuyền trưởng, lại chỉ gọi mình tôi vào giờ này à?",
+    "n_21": "Thuyền trưởng. Tôi là cướp biển.",
+    "n_26": "Thuyền trưởng cũng biết rồi đấy, tôi muốn trở thành một hải tặc lừng danh.",
+    "n_33": "Cho tôi lên tàu cùng đi, thuyền trưởng."
+  },
+  "MAID_PART1_NODE4_START.json": {
+    "n_8": "Tôi cũng đã pha cà phê cho chủ nhân. Trưởng phòng Quản lý có dùng một tách không ạ?",
+    "n_107": "*Khụ, khụ* Tôi mở được cửa rồi, thưa quản gia trưởng!",
+    "n_9": "Vâng, cho tôi một tách nhé. Tôi tò mò xem hạt cà phê ngon cô kiếm được hôm trước có vị thế nào."
+  },
+  "MAID_PART1_NODE5_END.json": {
+    "n_87": "Vâng! Tôi tới ngay, trưởng nhóm!"
+  },
+  "MAID_PART1_NODE5_START.json": {
+    "n_8": "Không được đâu, thưa quản gia trưởng! Suốt đường tới đây cô đã một mình chiến đấu rồi mà!"
+  },
+  "NANAHARA2_ACT1_INTERLUDE3.json": {
+    "n_118": "<color=#ffd34c>Thề có ngày mình sẽ đè bẹp cái gã sư phụ lùn tịt, khó tính đó</color>…"
+  },
+  "NANAHARA2_ACT1_INTERLUDE5.json": {
+    "n_61": "Nhưng… khi nghe tên cháu, ông chẳng có vẻ gì là ngạc nhiên."
+  },
+  "NANAHARA2_ACT3_STAGE2_END.json": {
+    "n_41": "Tôi sẽ giúp sư phụ và lĩnh hội đến cùng yếu lĩnh kiếm thuật."
+  },
+  "NANAHARA_ACT1_PROLOGUE.json": {
+    "n_79": "Chủ nhiệm câu lạc bộ cung đạo nhắn rằng muốn gặp cậu.",
+    "n_80": "Chủ nhiệm ấy à?"
+  },
+  "NEVERLAND_ACT2_STAGE1_END.json": {
+    "n_18": "Được ăn cả ngã về không! Tới đây, thuyền trưởng Sigma! Tôi sẽ cho cô biết tay!"
+  },
+  "NIGHTMARE_ACT2_INTERLUDE3.json": {
+    "n_13": "Gì cơ…? Vậy việc này không phải do cô Heron làm sao?"
+  },
+  "OMEN_CHAMBER_INTERLUDE9.json": {
+    "n_55": "Nhưng thưa trung tướng, trong thảm họa cấp cao nhất lần trước, thiệt hại do Thực thể Tha hóa gây ra cũng rất ít."
+  },
+  "OMEN_CHARADE_INTERLUDE3.json": {
+    "n_22": "Thưa trưởng khoa Luật, chúng tôi đã khống chế toàn bộ tín đồ đang tìm cách tiến vào Đại Khe Nứt."
+  },
+  "OMEN_FRONTBAY_INTERUDE10.json": {
+    "n_29": "Thuyền trưởng! Đúng như lời thuyền trưởng nói, chúng tôi phát hiện một vật thể khổng lồ bên dưới đảo Macha!",
+    "n_30": "Chỉ chờ lệnh của thuyền trưởng thôi!",
+    "n_64": "Thuyền trưởng, xin ra lệnh.",
+    "n_109": "Ta là thuyền trưởng Avery. Ta sẽ dẫn dắt các ngươi.",
+    "n_112": "Xin lỗi, thuyền trưởng, nhưng tôi vẫn thích kiếm hơn súng…"
+  },
+  "OMEN_FRONTBAY_STAGE5_END.json": {
+    "n_210": "Phó thuyền trưởng đã đi rồi, thuyền trưởng còn cần hoa tiêu làm gì?",
+    "n_30": "Lần đầu tôi thấy thuyền trưởng cuống đến thế đấy.",
+    "n_32": "Thuyền trưởng! Giờ mình chạy đi được không ạ?!",
+    "n_201": "Thuyền trưởng của các cô…?",
+    "n_31": "Hồi bị chuột rút vì kéo tàu mà thuyền trưởng còn chẳng nhăn mặt thế kia.",
+    "n_199": "Xin hãy chăm sóc Avery, thuyền trưởng của chúng tôi."
+  },
+  "OMEN_G1_INTERLUDE3.json": {
+    "n_34": "Người đó là sư phụ của tôi. Người đã dạy tôi cách sống, cũng là gia đình duy nhất của tôi."
+  },
+  "SIGMA_PART2_NODE7_START.json": {
+    "n_44": "Th-thưa đội trưởng?"
+  },
+  "SIGMA_PART2_NODE8_START.json": {
+    "n_23": "Đội trưởng đến rồi ạ!"
+  },
+  "SPORTS_ACT2_STAGE1_START.json": {
+    "n_67": "V-vâng! Bọn em sẽ cố hết sức, thưa tiền bối chuyển trường!"
+  },
+  "SUMMER2021_ACT1_INTERLUDE4.json": {
+    "n_29": "Biết ngay chị tốt bụng mà! Trừ khoản nấu món gì cũng cay thôi!"
+  },
+  "SUMMER2021_ACT3_STAGE5_END.json": {
+    "n_34": "À, thế thì tôi về chỗ sư phụ đây.",
+    "n_44": "Đừng lo. Chỉ cần có tôi và sư phụ, bọn tôi vô địch!"
+  },
+  "SWANSONG_ACT1_PROLOGUE.json": {
+    "n_52": "Thưa chỉ huy, tình hình này cần thêm chỉ thị."
+  },
+  "SWANSONG_ACT2_STAGE3_START.json": {
+    "n_5": "Bọn em đến rồi, chị!"
+  },
+  "VALENTINE_ACT1_STAGE2_START.json": {
+    "n_101": "Đ-đội trưởng, cô vừa làm gì thế?!"
+  },
+  "VALENTINE_ACT3_EPILOUGE.json": {
+    "n_17": "Vậy giờ đội trưởng định làm gì…"
+  },
+  "WHITEREBBIT_SUPPLEMENT_INTERLUDE_02.json": {
+    "n_43": "Ơ… Ánh mắt sư phụ giờ giống hệt Naielle lúc bị thôi miên."
+  },
+  "XMAS_PART1_NODE5_START.json": {
+    "n_101": "Anh Shiyoon! Anh thấy không? Trên trán sếp kìa!"
+  },
+  "XMAS_PART2_NODE2_INTERLUDE.json": {
+    "n_22": "Mà anh Shiyoon đi đâu rồi ạ?"
+  },
+  "YAKSHA_ACT1_INTERUDE2.json": {
+    "n_77": "Nhưng đội trưởng cũng có gia đình mà…!"
+  },
+  "YAKSHA_ACT2_STAGE1_END.json": {
+    "n_73": "Con đặt tên ấy vì kính trọng sư phụ. Con làm tốt chứ ạ?"
+  },
+  "EP2_ACT2_STAGE1_START.json": {
+    "n_138": "Ch-chuyện đó… Vậy thì… Ừm…"
+  },
+  "EP3_ACT2_STAGE2_END.json": {
+    "n_28": "Chúng hư hỏng nặng quá nên khó nói chắc, nhưng có vẻ đều là trang bị từ thời Cơ quan Quản lý cũ.",
+    "n_31": "Trang bị của Cơ quan Quản lý cũ…"
+  },
+  "EP3_ACT2_STAGE4_START.json": {
+    "n_91": "Muốn ra khỏi đây cũng đơn giản thôi.",
+    "n_92": "Hai người cùng làm chủ một thế giới nội tâm, nên ký ức ở đây đang rối loạn.",
+    "n_93": "Chúng chẳng biết mình là ký ức của ai.",
+    "n_94": "Khi chỉ còn một người làm chủ, thế giới này sẽ theo ý chí của cô mà trở về trong tiềm thức.",
+    "n_95": "Lúc đó, cô sẽ tỉnh lại trong <color=#ffd34c>thế giới thực</color>.",
+    "n_96": "Ý cô là…",
+    "n_97": "Nói đơn giản thì cứ đánh bại tôi, cô sẽ thoát khỏi đây.",
+    "n_98": "Còn nếu cô thua, mọi ký ức ở đây sẽ coi tôi là chủ.",
+    "n_99": "Cô sẽ hóa thành một trong những ảo ảnh ở đây và lang thang mãi mãi.",
+    "n_100": "Cô…",
+    "n_101": "Còn do dự gì nữa, Yoo Mina?"
+  },
+  "EP4_ACT2_STAGE1_END.json": {
+    "n_43": "Vì rất có thể kẻ chúng ta sắp phải đối đầu chính là <color=#ffd34c>Replacer Bishop</color>.",
+    "n_44": "Với bọn tôi thì chẳng có gì khác, nhưng chuyện giữa Mina và cô ấy thì khác, đúng không?",
+    "n_45": "Chắc sư phụ đang lo cho cô vì chuyện đó.",
+    "n_47": "Người chết đâu thể sống lại. Chính anh đã nói thế mà."
+  },
+  "EP4_ACT3_STAGE4_END.json": {
+    "n_5": "Đội trưởng giỏi quá! Vừa rồi ngầu thật đấy ạ!",
+    "n_7": "Rõ! Tuân lệnh đội trưởng!"
+  },
+  "EP5_ACT1_PROLOGUE.json": {
+    "n_68": "Quan trọng nhất là họ cho tôi cả đống cổ vật quý của Cơ quan Quản lý cũ. Trước kia tôi làm nghiên cứu viên cấp cao ở đó mà còn chưa từng được thấy những thứ ấy.",
+    "n_96": "Để kích hoạt lõi, họ cần hai thứ. Một nhân tố đặc biệt tạo ra lượng năng lượng khổng lồ và mã điều khiển hệ thống của Cơ quan Quản lý cũ."
+  },
+  "EP5_ACT1_STAGE1_START.json": {
+    "n_29": "Replacer có tai mắt ở khắp nơi, cả trong chính phủ lẫn Cơ quan Quản lý."
+  },
+  "EP5_ACT2_STAGE3_START.json": {
+    "n_41": "Chẳng phải chính phủ và Cơ quan Quản lý đã huy động hết những chiến hạm có thể vượt chiều không gian rồi sao?"
+  },
+  "EP5_ACT3_STAGE2_END.json": {
+    "n_50": "<color=#ffd34c>Thiết bị di sản loại 5 của Cơ quan Quản lý cũ đã kết nối với hệ thống.</color>"
+  },
+  "EP7_ACT2_STAGE2_START.json": {
+    "n_18": "Việc những chiếc Coffin thực chất là các Ark từng là bí mật tuyệt mật ngay cả thời Cơ quan Quản lý cũ.",
+    "n_24": "Đến lúc đó tôi mới biết người ấy chính là <color=#ffd34c>Administrator</color>, người sáng lập Cơ quan Quản lý cũ."
+  },
+  "EP9_5_ACT1_STAGE2_START.json": {
+    "n_18": "Xin lỗi. Chúng tôi đã có chủ nhân để phụng sự, nên e là khó ký hợp đồng độc quyền.",
+    "n_21": "Tôi nghĩ chủ nhân của cô hẳn cũng tốt bụng và dịu dàng như cô, Veronica."
+  },
+  "EP9_5_ACT1_STAGE4_END.json": {
+    "n_69": "Trong số những người <color=#ffd34c>cô có thể cứu</color> có cả chủ nhân của cô."
+  },
+  "EP10_ACT3_INTERLUDE2.json": {
+    "n_93": "…Được thôi, cô nàng đột kích Hải đăng. Có vẻ chúng ta có duyên với nhau thật đấy nhỉ?",
+    "n_94": "Câm miệng… Tại ngươi mà…!",
+    "n_95": "Cô đã kịp chào từ biệt anh chàng đẹp trai kia chưa?"
+  },
+  "EP11_ACT3_INTERLUDE4.json": {
+    "n_32": "Nhưng chẳng bao lâu nữa, chìa khóa sẽ tự tìm tới đây, mở phong ấn cuối cùng và khép lại màn kịch."
+  },
+  "EP11_ACT2_STAGE1_END.json": {
+    "n_126": "Theo tôi. Trong kho vũ khí của Charade có trang bị cho Counter đủ sức đối phó Thực thể Tha hóa cấp 3."
+  },
+  "EP11_ACT2_STAGE4_END.json": {
+    "n_4": "Trời thế này mà lại có tuyết… Có khi ngay từ đầu chuyện đó đã chẳng liên quan gì đến sự xuất hiện của Thực thể Tha hóa."
+  },
+  "EP12_ACT1_INTERLUDE5.json": {
+    "n_114": "Sau Sự cố Quản lý, nơi này chính thức bị đóng cửa. Nó cũng biến mất trong một cơn bão chiều không gian vào khoảng thời gian đó.",
+    "n_112": "Tôi không ngờ trong Counterside lại có tòa nhà lớn thế này.",
+    "n_113": "Trước kia, đây là bệnh viện lớn chuyên tiếp nhận bệnh nhân mắc hội chứng Tha hóa.",
+    "n_119": "Đúng vậy. Sau khi tòa nhà bị bỏ hoang, Phòng Nghiên cứu Veritas vẫn dùng nơi này để làm thí nghiệm."
+  },
+  "EP12_ACT1_INTERLUDE6.json": {
+    "n_7": "Một năm trước Sự cố Quản lý…"
+  },
+  "EP12_ACT2_STAGE1_START.json": {
+    "n_56": "Kể cả xét đến những gì Cơ quan Quản lý cũ từng làm, vẫn còn nhiều điều chưa rõ về vùng Counterside do Cơ quan Quản lý kiểm soát."
+  },
+  "EP13_ACT1_INTERLUDE3.json": {
+    "n_86": "Đó là cách Cơ quan Quản lý cũ thường dùng để xử lý dữ liệu bị lỗi."
+  },
+  "EP13_ACT4_STAGE5_START.json": {
+    "n_143": "Thử thách đã hoàn tất. Thế giới có hạm trưởng lại được gia hạn thêm một lần nữa."
+  },
+  "EP14_ACT4_INTERLUDE14.json": {
+    "n_72": "Tôi chợt nghĩ những giây phút mình đang bỏ phí có thể là điều sau này tôi khao khát lấy lại nhất…",
+    "n_70": "Ngay cả khi tôi chìm trong tuyệt vọng, kim giây vẫn lạnh lùng chạy tiếp.",
+    "n_71": "Cả lúc tôi thở dài vì hối tiếc, tự trách mình ngu ngốc, rồi tức giận đến mức đập bàn…"
+  },
+  "EP14_ACT5_EPILOGUE1.json": {
+    "n_93": "…Những thứ cô chế tạo cũng đáng kinh ngạc chẳng kém công nghệ của Cơ quan Quản lý.",
+    "n_94": "Ha ha, hiếm khi được cô khen đấy! Cô sắp đi đâu à?"
+  },
+  "EP15_ACT1_INTERLUDE4.json": {
+    "n_141": "Cái giếng này là tác phẩm cuối cùng của thiên tài kiệt xuất nhất Cơ quan Quản lý cũ."
+  },
+  "EP15_ACT1_INTERLUDE6.json": {
+    "n_49": "Maestra Nequitia đã gây ra những tội ác không thể tha thứ. Những nhạc công theo cô ta cũng chẳng khá hơn."
+  },
+  "EP15_ACT1_STAGE1_END.json": {
+    "n_150": "Cứ để cô Yanikka đi thế này có được không? Cô ấy làm hỏng cả cửa lẫn bao nhiêu đồ khác.",
+    "n_152": "Không sao. Cứ trừ vào lương tháng sau cô ấy nhận từ Cơ quan Quản lý.",
+    "n_153": "Ha ha, nghĩ lại thì cô ấy cũng đi làm ăn lương nhỉ.",
+    "n_155": "Ta không ngờ cô lại dùng sức mạnh của Sephira để đối diện với vết thương của người khác… Làm tốt lắm."
+  },
+  "EP15_ACT1_STAGE1_START.json": {
+    "n_146": "Chính xác hơn thì điểm đến là ngay sau Sự cố Quản lý, hai mươi năm về trước."
+  },
+  "COUNTERCASE_BAR_GREMORY_NORMAL_1.json": {
+    "n_21": "Của cô đây. Demon Lady, cocktail đặc biệt do chính chủ quán pha."
+  },
+  "COUNTERCASE_DELTASEVEN_JAKE_NORMAL_5.json": {
+    "n_66": "Trung tướng nói gì vậy ạ? Việc này lẽ ra chính tôi phải xin phép được làm."
+  },
+  "COUNTERCASE_DELTASEVEN_KYLE_NORMAL_4.json": {
+    "n_9": "Nếu trung tướng đã nói vậy… tôi hiểu rồi ạ."
+  },
+  "COUNTERCASE_DELTASEVEN_MARIA_NORMAL_3.json": {
+    "n_99": "Thưa đại tá, cấp trên đã lệnh cho chúng ta hội quân. Phải lên đường ngay ạ."
+  },
+  "COUNTERCASE_LEE_YUMI_NORMAL_2.json": {
+    "n_21": "Có lần Soyeong trêu đội trưởng: <color=#ffd34c>«Mới vào nghề cảnh sát thì chắc cô không biết làm việc này đâu nhỉ?»</color>"
+  },
+  "ESPR2_ACT2_STAGE1_START.json": {
+    "n_52": "Thưa phó chủ tịch, tôi vừa nghe tiếng sột soạt trong bụi cây đằng kia."
+  },
+  "ESPR2_ACT3_INTERLUDE2.json": {
+    "n_7": "Phó chủ tịch cứ yên tâm, chính trưởng khoa Tôn giáo đã chỉ chỗ này cho chúng ta."
+  },
+  "ESPR2_ACT4_STAGE2_START.json": {
+    "n_35": "Thưa phó chủ tịch, đó có phải mảnh vỡ của hồ mà Hội đang tìm không ạ?"
+  },
+  "ESPR2_ACT5_STAGE1_END.json": {
+    "n_56": "Phó chủ tịch cẩn thận! Để tôi đỡ cô."
+  },
+  "GRONIA_ACT6_STAGE2_END.json": {
+    "n_31": "Thưa chủ tịch Hội, tia Tha hóa mà chúng tôi đo được đã bắt đầu tập trung về một hướng."
+  },
+  "HORIZON_ACT2_STAGE1_END.json": {
+    "n_35": "Thưa trưởng bộ phận an ninh, chúng tôi đã khống chế hết những người còn lại trong cơ sở."
+  },
+  "LIFETIME_END_NKM_UNIT_JAPAN_C_CHIHIRO_PR.json": {
+    "n_2": "Cảm tạ chủ nhân đã để tâm, nhưng phận tôi tớ như tôi vốn chẳng quen đứng đối diện người thế này."
+  },
+  "LIFETIME_END_NKM_UNIT_JAPAN_S_KUNOICHI.json": {
+    "n_2": "Với một võ sĩ, mệnh lệnh của chủ nhân còn quan trọng hơn cả tính mạng của người. Thế mà tôi từng để tình cảm lấn át, khiến nhiệm vụ đổ bể. Nếu chủ nhân gặp nguy hiểm, tôi sẽ lại trái lệnh. Vì vậy, xin đừng quá tin tưởng tôi."
+  },
+  "LIFETIME_END_NKM_UNIT_MAID_C_SPEAR_PR.json": {
+    "n_2": "Gọi là chủ nhân hay sếp cũng chẳng quan trọng. Quan trọng là tôi muốn ở bên cậu suốt đời. Ư… Tự nói ra mà nổi cả da gà… Dù sao thì cũng hứa rồi đấy! Nhớ nhé! Đã hứa!"
+  },
+  "LIFETIME_START_NKM_UNIT_C_JAPAN_CHIHIRO.json": {
+    "n_12": "Tôi biết từ lâu chủ nhân vẫn có nhiều điều phải lo."
+  },
+  "LIFETIME_START_NKM_UNIT_JAPAN_C_CHIHIRO_PR.json": {
+    "n_12": "Tôi mang trà nóng đến cho chủ nhân đây ạ."
+  },
+  "LIFETIME_START_NKM_UNIT_JAPAN_S_KUNOICHI.json": {
+    "n_12": "Chủ nhân gọi tôi ạ? Nếu người đói, tôi mang bánh dango và trà lên nhé?"
+  },
+  "LIFETIME_START_NKM_UNIT_SHARKS_C_CANNON.json": {
+    "n_16": "Ừm… Thuyền trưởng Dracasia tốt bụng lắm. Có điều tốt bụng quá đôi khi lại thành rắc rối."
+  },
+  "LIFETIME_START_NKM_UNIT_SHARKS_C_CLAW.json": {
+    "n_20": "Được thôi. Đích thân thuyền trưởng Dracasia đây sẽ tận tình chỉ cho cách trị đám thuộc hạ vô dụng ấy."
+  },
+  "OMEN_CHAMBER_INTERLUDE7.json": {
+    "n_149": "Chủ nhân có người quen ở Ban Quản lý Thành phố. Người dặn chúng ta đến hỗ trợ họ."
+  },
+  "OMEN_CHARADE_INTERLUDE4.json": {
+    "n_187": "Tôi xin lỗi, thưa trưởng khoa.",
+    "n_195": "Thưa trưởng khoa, chúng tôi đang truy tìm mẫu vật đã mất kiểm soát…"
+  },
+  "OMEN_CHARADE_STAGE3_END.json": {
+    "n_51": "Ư… Thưa trưởng khoa Luật! Ngay bây giờ…!"
+  },
+  "OMEN_CHARADE_STAGE3_START.json": {
+    "n_178": "Trưởng khoa Luật, cẩn thận…!"
+  },
+  "OMEN_FRONTBAY_INTERUDE3.json": {
+    "n_61": "Khoan đã, thuyền trưởng!",
+    "n_80": "Thuyền trưởng, chúng ta cùng một đội mà.",
+    "n_85": "Thuyền trưởng, mạng sống ấy đâu chỉ có ý nghĩa với một mình anh."
+  },
+  "OMEN_FRONTBAY_INTERUDE6.json": {
+    "n_77": "Trông thuyền trưởng mệt rã rời rồi.",
+    "n_86": "Cảm ơn lời khen, thuyền trưởng."
+  },
+  "OMEN_FRONTBAY_INTERUDE9.json": {
+    "n_121": "Khoan đã, thuyền trưởng!",
+    "n_140": "Thuyền trưởng, chúng ta cùng một đội mà.",
+    "n_145": "Thuyền trưởng, mạng sống ấy đâu chỉ có ý nghĩa với một mình anh."
+  },
+  "OMEN_FRONTBAY_STAGE1_END.json": {
+    "n_4": "Cảm ơn thuyền trưởng ạ."
+  },
+  "OMEN_FRONTBAY_STAGE1_START.json": {
+    "n_85": "Em xin lỗi, thuyền trưởng!!!"
+  },
+  "OMEN_FRONTBAY_STAGE4_START.json": {
+    "n_82": "Thấy chưa? Thế nên tôi mới bảo đánh ngất thuyền trưởng trước.",
+    "n_86": "Xin lỗi, thuyền trưởng.",
+    "n_95": "Xin lỗi, thuyền trưởng."
+  },
+  "PRIDE_ACT3_INTERLUDE4.json": {
+    "n_53": "Thưa phu nhân, tôi đã sẵn sàng."
+  },
+  "PRIDE_ACT3_STAGE2_START.json": {
+    "n_22": "Thưa phu nhân, người có rảnh một lát không ạ?"
+  },
+  "EP9_ACT4_INTERLUDE2.json": {
+    "n_42": "Quái vật… Thứ đó còn đáng sợ hơn bất cứ con quái vật nào…",
+    "n_43": "Quái vật gì chứ? Cô nói gì vậy? Tỉnh lại đi! Này!",
+    "n_47": "…Cô gái ấy tinh ý thật.",
+    "n_48": "Nếu bọn họ làm phiền thêm chút nữa, có khi chủ nhân đã đổi ý rồi.",
+    "n_49": "Suýt chút nữa thôi.",
+    "n_50": "Nhưng lúc này, kẻ khiến ta bực mình đâu phải mấy đứa nhỏ đó.",
+    "n_52": "Thế nên lần này ta mới rộng lượng cho qua."
+  }
+}

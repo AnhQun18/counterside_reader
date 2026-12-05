@@ -1,140 +1,65 @@
 # Counter:Side Story Reader
-This is a reader for the game Counter:Side. It runs in the web-browser, served on your local machine. Supports Windows, Linux, Mac, and Android.  
-카운터사이드 리더기입니다. 로컬 환경의 웹 브라우저에서 구동되며, Windows, Linux, Mac 및 Android를 지원합니다.  
-カウンターサイドのリーダー（閲覧機）です。ローカルマシンのウェブブラウザ上で動作します。Windows, Linux, Mac, Android に対応しています。  
-這是《未來戰》的閱覽器。於本地端瀏覽器運行，支援 Windows、Linux、Mac 及 Android 系統。 
 
-[Roadmap](./notes/ROADMAP.md) | [ロードマップ](./notes/ROADMAP.JP.md) | [로드맵](./notes/ROADMAP.KR.md) | [項目路線圖](./notes/ROADMAP.TW.md)
+[Tiếng Việt](#tiếng-việt) · [English](#english)
 
-### Đọc hội thoại bằng tiếng Việt
+## Tiếng Việt
 
-Trong màn hình đọc truyện, mở **⚙️ Settings → Language → Tiếng Việt**. Bản máy tính và APK Android đọc bản dịch ngoại tuyến từ các tệp có sẵn trong ứng dụng. Cảnh mở đầu tập 1 được dịch thủ công. Các cảnh còn lại dùng bản dịch máy.
+Đây là bản fork tiếng Việt của Counter:Side Story Reader do **myrhhcaiah** phát triển. Reader chạy trong trình duyệt trên Windows, macOS và Linux, hoặc dưới dạng ứng dụng Android. [Repo gốc trên GitHub](https://github.com/myrhhcaiah/counterside_reader)
 
-### Screenshots
+### Bản fork bổ sung gì?
 
-#### Story Reader
-<table>
-  <tr>
-    <td>
-      <a href="images/reader.webp"><img src="images/reader.webp" width="400" alt="Reader"></a>
-    </td>
-    <td>
-      <a href="images/mobile_reader.webp"><img src="images/mobile_reader.webp" height="400" alt="Reader"></a>
-    </td>
-  </tr>
-</table>
+- Thêm **Tiếng Việt** vào mục **Settings → Language** và đặt làm ngôn ngữ hội thoại mặc định khi mở Reader lần đầu. Reader ghi nhớ ngôn ngữ bạn chọn.
+- Tích hợp bản dịch hội thoại tiếng Việt để đọc ngoại tuyến trên máy tính và Android. Phạm vi gồm EP 1–15, cả EP 9.5 và các ngoại truyện, hồ sơ nhân vật, sự kiện có kịch bản trong Reader.
+- Hiệu đính bản dịch theo lời gốc, chú trọng xưng hô, vai vế và cảm xúc trong từng cảnh. Bản dịch kết hợp các đoạn dịch thủ công với bản dịch máy được kiểm tra tự động và hiệu đính thủ công ở những chỗ cần chỉnh. [Quy ước xưng hô và ghi chú hiệu đính](./notes/VIETNAMESE-CHARACTERS.md)
 
-#### Story Browser
-<table>
-  <tr>
-    <td>
-      <a href="images/browser.webp"><img src="images/browser.webp" width="400" alt="Story Browser"></a>
-    </td>
-    <td>
-      <a href="images/mobile_browser.webp"><img src="images/mobile_browser.webp" height="400" alt="Story Browser"></a>
-    </td>
-  </tr>
-</table>
+### Cách mở Reader
 
-#### Model Viewer
-<table>
-  <tr>
-    <td>
-      <a href="images/viewer.webp"><img src="images/viewer.webp" width="400" alt="Model Viewer"></a>
-    </td>
-    <td>
-      <a href="images/viewer.webp"><img src="images/mobile_viewer.webp" height="400" alt="Model Viewer"></a>
-    </td>
-  </tr>
-</table>
+Trên GitHub, chọn **Code → Download ZIP** từ repo fork này rồi giải nén.
 
-## Installation
+- **Windows** — Chạy [LaunchReaderWindows.bat](./LaunchReaderWindows.bat) và giữ cửa sổ lệnh mở trong lúc đọc. Reader mở ở `http://localhost:9128`.
+- **macOS** — Trong thư mục vừa giải nén, chạy `chmod +x LaunchReaderMacOS.command` rồi chạy `./LaunchReaderMacOS.command`.
+- **Linux** — Trong thư mục vừa giải nén, chạy `chmod +x LaunchReaderLinux.sh` rồi chạy `./LaunchReaderLinux.sh`.
+- **Android** — Cài APK được đóng gói từ bản fork này để có sẵn thoại tiếng Việt. Sau khi build, tệp nằm ở `android/app/build/outputs/apk/debug/app-debug.apk`. APK mà myrhhcaiah giới thiệu thuộc bản Reader gốc. [Hướng dẫn đóng gói trong workflow của repo](./.github/workflows/build.yml) · [README của tác giả gốc](https://github.com/myrhhcaiah/counterside_reader#installation)
 
-**Android** users can download an **APK(~4gb)** from the link below.  
-**Android** 사용자는 아래 링크에서 **APK(~4gb)를** 다운로드할 수 있습니다.  
-**Android** 用戶可以從下方連結下載 **APK(~4gb)**.  
-**Android** ユーザーは、以下のリンクから **APK(~4gb)** をダウンロードできます.  
-[![Android Download](https://img.shields.io/badge/Download-Android%20APK-brightgreen?logo=android&logoColor=white)](https://dl.myrhhcaiah.uk/app-debug.apk)
+### Ghi công và giấy phép
 
-For Windows, Linux, and Mac, download the folder by clicking **"Code"** -> **"Download ZIP"** and follow the instructions below.  
-Windows, Linux, Mac 사용자는 **"Code"** -> **"Download ZIP"** 을 클릭하여 폴더를 다운로드한 후 아래의 지침을 따르세요.  
-Windows、Linux 和 Mac 用戶，請點擊 **"Code"** -> **"Download ZIP"** 下載資料夾，並按照下方的說明進行操作。  
-Windows、Linux、Mac のユーザーは、**"Code"** -> **"Download ZIP"** をクリックしてフォルダをダウンロードし、以下の指示に従ってください。 
+- **Reader gốc và dữ liệu nguồn** — myrhhcaiah phát triển Reader và cung cấp dữ liệu mà bản fork sử dụng. [Dự án gốc](https://github.com/myrhhcaiah/counterside_reader)
+- **Nội dung game** — Cốt truyện, nhân vật, hình ảnh, âm thanh và dữ liệu gốc của Counter:Side thuộc Studiobside. [Thông tin từ Studiobside](https://www.counterside.com/terms/item/ct/en/chk/terms)
+- **Thành phần đi kèm** — [Máy chủ miniserve](https://github.com/svenstaro/miniserve) dùng [giấy phép MIT](./licenses/MINISERVE-LICENSE.txt). [Giấy phép Spine WebGL](./licenses/SPINEWEBGL-LICENSE.txt) đi kèm bộ hiển thị mô hình.
 
-![Download the zip](download.png)
+## English
 
-On Windows, you can just:
-1. Double-click the `LaunchReader.bat` file.
-2. If a Windows Defender/Firewall popup appears, click "Allow Access" (this is just allowing the local server to talk to your own browser).
-3. The browser should open automatically to `http://localhost:9128`.
-Note: Keep the command prompt window open while you are using the reader. Closing it will stop the server.
+This repository is a Vietnamese localization fork of Counter:Side Story Reader, originally developed by **myrhhcaiah**. The Reader runs in a browser on Windows, macOS, and Linux, and as an Android app. [Original GitHub repository](https://github.com/myrhhcaiah/counterside_reader)
 
-On macOS & Linux, you can similarly click LaunchReaderMacOS.command or LaunchReaderLinux.sh,
-BUTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTTT  
-You need to give the files permission to run first:
-1. Open Terminal
-2. Type `chmod +x ` (make sure there is a space at the end).
-3. Drag the `LaunchReader.command` (Mac) or `LaunchReader.sh` (Linux) file into the terminal window. It should look like:
-    `chmod +x /path/to/LaunchReader.command`
-4. Press *Enter*.
+### What this fork adds
 
----
+- Adds **Vietnamese** under **Settings → Language** and makes it the default dialogue language on first launch. The Reader remembers your selection.
+- Bundles Vietnamese dialogue for offline reading on desktop and Android. It covers Episodes 1–15, including Episode 9.5, plus the side stories, character records, and events with scripts available in the Reader.
+- Edits the translation against the source dialogue, focusing on forms of address, rank, relationships, and tone in each scene. The localization combines manually translated passages with machine-translated dialogue checked by automated tools and edited where needed. [Character and translation notes in Vietnamese](./notes/VIETNAMESE-CHARACTERS.md)
 
-# 카운터사이드 스토리 리더 (Counter:Side Story Reader)
+### Getting started
 
-**Windows 사용자:**
-1. `LaunchReader.bat` 파일을 더블 클릭하세요.
-2. Windows Defender/방화벽 팝업이 나타나면 "액세스 허용"을 클릭하세요 (로컬 서버가 브라우저와 통신하기 위해 필요합니다).
-3. 브라우저가 `http://localhost:9128` 주소로 자동 실행됩니다.
-**참고:** 리더를 사용하는 동안에는 명령 프롬프트(검은 창)를 닫지 마세요. 창을 닫으면 서버가 중단됩니다.
+On GitHub, select **Code → Download ZIP** from this fork and extract it.
 
-**macOS 및 Linux 사용자:**
-`LaunchReaderMacOS.command` 또는 `LaunchReaderLinux.sh`를 실행하면 되지만, **먼저 실행 권한을 부여해야 합니다:**
-1. 터미널(Terminal)을 엽니다.
-2. `chmod +x `를 입력합니다 (마지막에 공백 한 칸을 반드시 넣으세요).
-3. `LaunchReader.command` (Mac) 또는 `LaunchReader.sh` (Linux) 파일을 터미널 창으로 드래그합니다. 다음과 같이 표시됩니다:
-   `chmod +x /파일/경로/LaunchReader.command`
-4. *Enter* 키를 누릅니다.
+- **Windows** — Run [LaunchReaderWindows.bat](./LaunchReaderWindows.bat) and keep the command window open while reading. The Reader opens at `http://localhost:9128`.
+- **macOS** — From the extracted folder, run `chmod +x LaunchReaderMacOS.command`, then run `./LaunchReaderMacOS.command`.
+- **Linux** — From the extracted folder, run `chmod +x LaunchReaderLinux.sh`, then run `./LaunchReaderLinux.sh`.
+- **Android** — Install an APK built from this fork to get the bundled Vietnamese dialogue. The build produces `android/app/build/outputs/apk/debug/app-debug.apk`. The APK linked by myrhhcaiah is for the original Reader. [Build workflow](./.github/workflows/build.yml) · [Original installation instructions](https://github.com/myrhhcaiah/counterside_reader#installation)
 
----
+### Credits and licenses
 
-# 異界事務所 劇情閱讀器 (Counter:Side Story Reader)
+- **Original Reader and source data** — myrhhcaiah developed the Reader and supplied the source data used by this fork. [Upstream project](https://github.com/myrhhcaiah/counterside_reader)
+- **Game content** — Counter:Side’s original story, characters, artwork, audio, and data belong to Studiobside. [Studiobside’s terms](https://www.counterside.com/terms/item/ct/en/chk/terms)
+- **Bundled components** — The [miniserve web server](https://github.com/svenstaro/miniserve) is distributed under the [MIT License](./licenses/MINISERVE-LICENSE.txt). The model viewer includes the [Spine WebGL license](./licenses/SPINEWEBGL-LICENSE.txt).
 
-**Windows 用戶：**
-1. 雙擊執行 `LaunchReader.bat`。
-2. 如果彈出 Windows Defender/防火牆提示，請點擊「允許存取」（這只是為了讓本機伺服器與您的瀏覽器進行連線）。
-3. 瀏覽器將會自動開啟至 `http://localhost:9128`。
-**注意：** 使用閱讀器時請保持命令提示字元視窗開啟。關閉視窗將會停止伺服器運作。
+## Ảnh chụp màn hình / Screenshots
 
-**macOS 與 Linux 用戶：**
-您可以點擊 `LaunchReaderMacOS.command` 或 `LaunchReaderLinux.sh`，**但在此之前您必須先賦予檔案執行權限：**
-1. 開啟終端機 (Terminal)。
-2. 輸入 `chmod +x `（請確保最後有一個空白字元）。
-3. 將 `LaunchReader.command` (Mac) 或 `LaunchReader.sh` (Linux) 檔案拖入終端機視窗。路徑會顯示如下：
-   `chmod +x /檔案/路徑/LaunchReader.command`
-4. 按下 *Enter* 鍵。
+| Tính năng / Feature | Máy tính / Desktop | Điện thoại / Mobile |
+| --- | --- | --- |
+| Đọc truyện / Story Reader | [![Story Reader on desktop](./images/reader.webp)](./images/reader.webp) | [![Story Reader on mobile](./images/mobile_reader.webp)](./images/mobile_reader.webp) |
+| Danh mục truyện / Story Browser | [![Story Browser on desktop](./images/browser.webp)](./images/browser.webp) | [![Story Browser on mobile](./images/mobile_browser.webp)](./images/mobile_browser.webp) |
+| Xem mô hình / Model Viewer | [![Model Viewer on desktop](./images/viewer.webp)](./images/viewer.webp) | [![Model Viewer on mobile](./images/mobile_viewer.webp)](./images/mobile_viewer.webp) |
 
----
+## Lộ trình của tác giả gốc / Upstream roadmap
 
-# カウンターサイド ストーリーリーダー (Counter:Side Story Reader)
-
-**Windowsの場合:**
-1. `LaunchReader.bat` ファイルをダブルクリックしてください。
-2. Windows Defenderやファイアウォールの警告が表示された場合は、「アクセスを許可する」をクリックしてください（ローカルサーバーとブラウザを通信させるために必要です）。
-3. ブラウザが自動的に開き、`http://localhost:9128` にアクセスします。
-**注意:** リーダーを使用している間は、コマンドプロンプトの画面を閉じないでください。閉じるとサーバーが停止します。
-
-**macOSおよびLinuxの場合:**
-`LaunchReaderMacOS.command` または `LaunchReaderLinux.sh` を使用しますが、**実行前にファイルに権限を与える必要があります:**
-1. ターミナル (Terminal) を開きます。
-2. `chmod +x ` と入力します（最後に必ずスペースを入れてください）。
-3. `LaunchReader.command` (Mac) または `LaunchReader.sh` (Linux) ファイルをターミナルウィンドウにドラッグ＆ドロップします。以下のように表示されます：
-   `chmod +x /ファイルの/パス/LaunchReader.command`
-4. *Enter* キーを押します。
-
-
-## Credits & Licenses
-
-- **Counterside Story Reader**: Created by myrhhcaiah.
-- **Game Content**: All assets and data are property of Studiobside.
-- **Web Server**: This distribution includes [miniserve](https://github.com/svenstaro/miniserve), licensed under the MIT License. See `licenses/MINISERVE-LICENSE.txt` for details.
+[English](./notes/ROADMAP.md) · [日本語](./notes/ROADMAP.JP.md) · [한국어](./notes/ROADMAP.KR.md) · [繁體中文](./notes/ROADMAP.TW.md)
