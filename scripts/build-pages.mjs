@@ -14,6 +14,20 @@ const restoredBackgrounds = {
     'story_l2d/ab_ui_nkm_ui_cutscen_bg_mainstream_003031/AB_UI_NKM_UI_CUTSCEN_BG_MAINSTREAM_003031_BG.png',
 };
 
+// Some game prefabs select a skin or a separate rig from a shared portrait bundle.
+const portraitVariants = {
+  NKM_NPC_HUNTER_ELITE: { model: 'NKM_UNIT_BORDER_S_HUNTER', skin: 'elite' },
+  NKM_NPC_FRONTBAY_PIRATE_GREEN: { skin: 'SKIN_1' },
+  NKM_NPC_FRONTBAY_PIRATE_YELLOW: { model: 'NKM_NPC_FRONTBAY_PIRATE_GREEN', skin: 'SKIN_2' },
+  NKM_NPC_FRONTBAY_PIRATE_BLACK: { model: 'NKM_NPC_FRONTBAY_PIRATE_GREEN', skin: 'SKIN_3' },
+  NKM_NPC_CHILD_ARMOR_GUN: { model: 'NKM_NPC_CHILD_ARMOR', skin: 'default' },
+  NKM_NPC_MOONLIGHT_LUDWIG_WOLF: { model: 'NKM_NPC_MOONLIGHT_LUDWIG', skin: 'ONLY_UNIT', hiddenSlots: ['back_clip'] },
+  NKM_NPC_BORDER_HORSE: { model: 'NKM_UNIT_BORDER_SA_HORSE', part: '_BG', skin: 'default', fitBounds: 0.94 },
+  NKM_NPC_DAIN_PUPPY: { model: 'OPR_DAIN', part: '_BG', fitBounds: 0.60 },
+  NKM_NPC_GEASS_SEITEN: { model: 'NKM_UNIT_GEASS_MA_SEITEN', part: '_BG', fitBounds: 0.94 },
+  NKM_UNIT_FALLEN_CA_ROSARIA_OFF_HALO: { model: 'NKM_UNIT_FALLEN_CA_ROSARIA', hiddenSlots: ['halo', 'halo1', 'halo2'] },
+};
+
 function recoverPortraits(characters) {
   // These scene IDs have matching named or anonymous profiles with an available portrait.
   const aliases = {
@@ -76,6 +90,21 @@ const scriptModules = [...reader.matchAll(/"\.\/scripts\/([^\"]+)":\(\)=>X\(\(\)
 if (!scriptModules.length) throw new Error('No Reader scene modules were found');
 const { characters, story, music, login } = readReaderData(reader);
 const portraits = recoverPortraits(characters);
+const portraitSettings = {};
+for (const [variant, { model = variant, part = '', skin, hiddenSlots, fitBounds }] of Object.entries(portraitVariants)) {
+  if (!story[model]) throw new Error('Missing portrait rig: ' + model);
+  const file = story[model] + part;
+  const skeleton = JSON.parse(await readFile(join(assets, 'story_l2d', file + '.json'), 'utf8'));
+  if (skin && !Object.hasOwn(skeleton.skins ?? {}, skin)) throw new Error('Missing portrait skin: ' + variant + ' / ' + skin);
+  for (const slot of hiddenSlots ?? []) {
+    if (!skeleton.slots.some(({ name }) => name === slot) ||
+        Object.values(skeleton.animations ?? {}).some(animation => animation.slots?.[slot]?.attachment)) {
+      throw new Error('Cannot hide portrait attachment: ' + variant + ' / ' + slot);
+    }
+  }
+  story[variant] = file;
+  portraitSettings[variant] = { skin, hiddenSlots, fitBounds };
+}
 for (const model of Object.values(portraits)) {
   if (!story[model]) throw new Error('Missing recovered portrait: ' + model);
 }
@@ -116,7 +145,21 @@ webReader = replaceOne(webReader,
 webReader = replaceOne(webReader,
   'function A(e){return d[e.replace(/_NULL/g,``).replace(/_QM/g,``)]?.m_PrefabStr||null}',
   'const pagesPortraits=' + JSON.stringify(portraits) +
+  ';const pagesPortraitSettings=' + JSON.stringify(portraitSettings) +
   ';function A(e){let t=e.replace(/_NULL/g,``).replace(/_QM/g,``);return pagesPortraits[t]??d[t]?.m_PrefabStr??null}');
+webReader = replaceOne(webReader, 'let i=m.get(t),a=new r.AtlasAttachmentLoader(i),o=new r.SkeletonJson(a),l=m.get(e)',
+  'let atlas=m.get(t),a=new r.AtlasAttachmentLoader(atlas),o=new r.SkeletonJson(a),l=m.get(e)');
+webReader = replaceOne(webReader, 'let v=o.readSkeletonData(h);if(g=new r.Skeleton(v),',
+  'let hiddenSlots=pagesPortraitSettings[i]?.hiddenSlots;if(hiddenSlots)h={...h,slots:h.slots.map(slot=>hiddenSlots.includes(slot.name)?{...slot,attachment:null}:slot)};let v=o.readSkeletonData(h);if(g=new r.Skeleton(v),');
+webReader = replaceOne(webReader,
+  'if(g=new r.Skeleton(v),u.current=v,d.current=g,v.skins.some(e=>e.name===`ONLY_UNIT`))g.setSkinByName(`ONLY_UNIT`);',
+  'g=new r.Skeleton(v),u.current=v,d.current=g;let skin=pagesPortraitSettings[i]?.skin;if(skin)g.setSkinByName(skin);else if(v.skins.some(e=>e.name===`ONLY_UNIT`))g.setSkinByName(`ONLY_UNIT`);');
+webReader = replaceOne(webReader, 'face:e.face,hologram:e.hologram,prefab:s},o.json',
+  'face:e.face,hologram:e.hologram,prefab:s},o.json+s');
+webReader = replaceOne(webReader, 'f.current={centerX:s,bottomY:e.y,height:o}',
+  'f.current=pagesPortraitSettings[i]?.fitBounds?{centerX:e.x+t.x/2,bottomY:e.y,height:t.y,width:t.x}:{centerX:s,bottomY:e.y,height:o}');
+webReader = replaceOne(webReader, 'let s=e.height/1.5499999999999998/a.height;h.camera.position.x=e.centerX;let c=e.bottomY+a.height*s/2;c+=a.height*s*.7,h.camera.position.y=c,h.camera.zoom=s,',
+  'let fit=pagesPortraitSettings[i]?.fitBounds,s=fit?Math.max(e.width/(a.width*fit),e.height/(a.height*fit)):e.height/1.5499999999999998/a.height;h.camera.position.x=e.centerX;h.camera.position.y=e.bottomY+a.height*s*(fit?.54:1.2),h.camera.zoom=s,');
 webReader = replaceOne(webReader, 'let t=g[e];return t?', 'let t=g[e.trim()];return t?');
 webReader = replaceOne(webReader, 's=!!e.bg_animation,c=null,u=null,d=!1;s?(c=C(e.bg)',
   's=!!e.bg_animation||e.bg==="MAINSTREAM_NEW_02",c=null,u=null,d=!1;s?(c=C(e.bg_animation?e.bg:' +
