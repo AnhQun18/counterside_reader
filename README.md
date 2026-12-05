@@ -19,7 +19,9 @@ Trên GitHub, chọn **Code → Download ZIP** từ repo fork này rồi giải 
 - **Windows** — Chạy [LaunchReaderWindows.bat](./LaunchReaderWindows.bat) và giữ cửa sổ lệnh mở trong lúc đọc. Reader mở ở `http://localhost:9128`.
 - **macOS** — Trong thư mục vừa giải nén, chạy `chmod +x LaunchReaderMacOS.command` rồi chạy `./LaunchReaderMacOS.command`.
 - **Linux** — Trong thư mục vừa giải nén, chạy `chmod +x LaunchReaderLinux.sh` rồi chạy `./LaunchReaderLinux.sh`.
-- **Android** — Cài APK được đóng gói từ bản fork này để có sẵn thoại tiếng Việt. Sau khi build, tệp nằm ở `android/app/build/outputs/apk/debug/app-debug.apk`. APK mà myrhhcaiah giới thiệu thuộc bản Reader gốc. [Hướng dẫn đóng gói trong workflow của repo](./.github/workflows/build.yml) · [README của tác giả gốc](https://github.com/myrhhcaiah/counterside_reader#installation)
+- **Android** — Cài APK tiếng Việt v1.0.0 (3,90 GiB). Mở liên kết Google Drive, chọn **Tải xuống**, rồi cài tệp APK trên Android. [Tải APK tiếng Việt](https://drive.google.com/file/d/1Er06LojsiM6SnPfa3twSdHky5OYhpzKZ/view) · [Ghi chú phát hành](https://github.com/AnhQun18/counterside_reader/releases/tag/v1.0.0-vi)
+
+Nếu tự đóng gói Android, bạn sẽ tìm thấy tệp ở `android/app/build/outputs/apk/debug/app-debug.apk`. [Workflow đóng gói APK](./.github/workflows/build.yml)
 
 ### Ghi công và giấy phép
 
@@ -44,7 +46,9 @@ On GitHub, select **Code → Download ZIP** from this fork and extract it.
 - **Windows** — Run [LaunchReaderWindows.bat](./LaunchReaderWindows.bat) and keep the command window open while reading. The Reader opens at `http://localhost:9128`.
 - **macOS** — From the extracted folder, run `chmod +x LaunchReaderMacOS.command`, then run `./LaunchReaderMacOS.command`.
 - **Linux** — From the extracted folder, run `chmod +x LaunchReaderLinux.sh`, then run `./LaunchReaderLinux.sh`.
-- **Android** — Install an APK built from this fork to get the bundled Vietnamese dialogue. The build produces `android/app/build/outputs/apk/debug/app-debug.apk`. The APK linked by myrhhcaiah is for the original Reader. [Build workflow](./.github/workflows/build.yml) · [Original installation instructions](https://github.com/myrhhcaiah/counterside_reader#installation)
+- **Android** — Install the Vietnamese v1.0.0 APK (3.90 GiB). Open the Google Drive link, select **Download**, then install the APK on Android. [Download the Vietnamese APK](https://drive.google.com/file/d/1Er06LojsiM6SnPfa3twSdHky5OYhpzKZ/view) · [Release notes](https://github.com/AnhQun18/counterside_reader/releases/tag/v1.0.0-vi)
+
+If you build the Android app locally, the APK is saved to `android/app/build/outputs/apk/debug/app-debug.apk`. [APK build workflow](./.github/workflows/build.yml)
 
 ### Credits and licenses
 
