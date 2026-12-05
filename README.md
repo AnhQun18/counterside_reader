@@ -21,7 +21,7 @@
 - **Windows** — Chạy [LaunchReaderWindows.bat](./LaunchReaderWindows.bat) và giữ cửa sổ lệnh mở trong lúc đọc. Reader mở ở `http://localhost:9128`.
 - **macOS** — Trong thư mục vừa giải nén, chạy `chmod +x LaunchReaderMacOS.command` rồi chạy `./LaunchReaderMacOS.command`.
 - **Linux** — Trong thư mục vừa giải nén, chạy `chmod +x LaunchReaderLinux.sh` rồi chạy `./LaunchReaderLinux.sh`.
-- **Android** — Cài APK tiếng Việt v1.0.2 (khoảng 3,9 GiB). Mở liên kết Google Drive, chọn **Tải xuống**, rồi cài tệp APK trên Android. [Tải APK v1.0.2 tiếng Việt](https://drive.google.com/file/d/1sNZkAx6JYzHG2MRNlS_1NLG0V6j8k0hC/view?usp=sharing)
+- **Android** — Cài APK tiếng Việt v1.0.2 (khoảng 3,9 GiB). Mở liên kết Google Drive, chọn **Tải xuống**, rồi cài tệp APK trên Android. [Tải APK v1.0.2 tiếng Việt](https://drive.google.com/file/d/1sNZkAx6JYzHG2MRNlS_1NLG0V6j8k0hC/view?usp=sharing) · [GitHub Release v1.0.2-vi](https://github.com/AnhQun18/counterside_reader/releases/tag/v1.0.2-vi)
 
 Nếu tự đóng gói Android, bạn sẽ tìm thấy tệp ở `android/app/build/outputs/apk/debug/app-debug.apk`. [Workflow đóng gói APK](./.github/workflows/build.yml)
 
@@ -50,7 +50,7 @@ For offline desktop use, select **Code → Download ZIP** from this fork and ext
 - **Windows** — Run [LaunchReaderWindows.bat](./LaunchReaderWindows.bat) and keep the command window open while reading. The Reader opens at `http://localhost:9128`.
 - **macOS** — From the extracted folder, run `chmod +x LaunchReaderMacOS.command`, then run `./LaunchReaderMacOS.command`.
 - **Linux** — From the extracted folder, run `chmod +x LaunchReaderLinux.sh`, then run `./LaunchReaderLinux.sh`.
-- **Android** — Install the Vietnamese v1.0.2 APK (about 3.9 GiB). Open the Google Drive link, select **Download**, then install the APK on Android. [Download the Vietnamese v1.0.2 APK](https://drive.google.com/file/d/1sNZkAx6JYzHG2MRNlS_1NLG0V6j8k0hC/view?usp=sharing)
+- **Android** — Install the Vietnamese v1.0.2 APK (about 3.9 GiB). Open the Google Drive link, select **Download**, then install the APK on Android. [Download the Vietnamese v1.0.2 APK](https://drive.google.com/file/d/1sNZkAx6JYzHG2MRNlS_1NLG0V6j8k0hC/view?usp=sharing) · [GitHub Release v1.0.2-vi](https://github.com/AnhQun18/counterside_reader/releases/tag/v1.0.2-vi)
 
 If you build the Android app locally, the APK is saved to `android/app/build/outputs/apk/debug/app-debug.apk`. [APK build workflow](./.github/workflows/build.yml)
 
