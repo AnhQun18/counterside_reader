@@ -1,4 +1,5 @@
 import { spawnSync } from 'node:child_process';
+import { createHash } from 'node:crypto';
 import { cp, mkdir, readFile, readdir, stat, writeFile } from 'node:fs/promises';
 import { join, resolve } from 'node:path';
 import { fileURLToPath, pathToFileURL } from 'node:url';
@@ -7,6 +8,40 @@ import { runInNewContext } from 'node:vm';
 const root = fileURLToPath(new URL('../', import.meta.url));
 const dist = join(root, 'dist');
 const assets = join(dist, 'assets');
+const openingBackground = 'AB_UI_NKM_UI_CUTSCEN_BG_MAINSTREAM_NEW_02';
+const restoredBackgrounds = {
+  'bg/ab_ui_nkm_ui_cutscen_bg_mainstream_003031/AB_UI_NKM_UI_CUTSCEN_BG_MAINSTREAM_003031_BG.webp':
+    'story_l2d/ab_ui_nkm_ui_cutscen_bg_mainstream_003031/AB_UI_NKM_UI_CUTSCEN_BG_MAINSTREAM_003031_BG.png',
+};
+
+function recoverPortraits(characters) {
+  // These scene IDs have matching named or anonymous profiles with an available portrait.
+  const aliases = {
+    YUMA_WOLF: 'YUMA_WOLF_QM',
+    DAUGHTER_EXTRA: 'DAUGHTER_EXTRA_QM',
+    ADMIN_COFFIN: 'ADMIN_COFFIN_QM',
+    ASHA_VARUNA_NPC: 'ASHA_VARUNA_NPC_QM',
+    MORS_SHADOW_GIRL: 'MORS_SHADOW_GIRL_QM',
+    MORS_SHADOW_ANAP: 'MORS_SHADOW_ANAP_QM',
+    AGENT_GRONIA_WHITE: 'AGENT_GRONIA_WHITE_QM',
+    DASH_ANAP: 'DASH_ANAP_QM',
+    MINSEO_FREEDOM: 'MINSEO_FREEDOM_QM',
+    SHADOW_EXILER_NPC: 'SHADOW_EXILER_NPC_QM',
+    MARIA_EXILER_NPC: 'MARIA_EXILER_NPC_QM',
+    MONTAGNE_ADMIN: 'MONTAGNE_ADMIN_QM',
+    VIOLET_LEGACY: 'VIOLET_LEGACY_QM',
+    STAR_LEGACY: 'STAR_LEGACY_QM',
+    HERO_LEGACY: 'HERO_LEGACY_QM',
+    CULTIST_NPC: 'CULTIST_NPC_QM',
+    EMBER_OMEN_NPC: 'EMBER_OMEN_NPC_QM',
+    RIPPER_SWANSONG_NPC: 'RIPPER_SWANSONG_NPC_QM',
+  };
+  return {
+    ...Object.fromEntries(Object.entries(aliases).map(([id, alias]) => [id, characters[alias].m_PrefabStr])),
+    NKM_NPC_PAST_HILDE_SILHOUETTE: 'NKM_NPC_PAST_HILDE_SILHOUETTE',
+    NAYUBIN_CA_SILHOUETTE: 'NKM_UNIT_C_SIXWING_NA_YUBIN_SILHOUETTE',
+  };
+}
 const arg = process.argv[2];
 if (!arg) throw new Error('Usage: node scripts/build-pages.mjs <new-output-directory>');
 const output = resolve(arg);
@@ -34,17 +69,22 @@ function replaceOne(source, before, after) {
 const scriptModules = [...reader.matchAll(/"\.\/scripts\/([^\"]+)":\(\)=>X\(\(\)=>import\(\x60\.\/([^\x60]+)\x60\)/g)];
 if (!scriptModules.length) throw new Error('No Reader scene modules were found');
 const { characters, story, music, login } = readReaderData(reader);
+const portraits = recoverPortraits(characters);
+for (const model of Object.values(portraits)) {
+  if (!story[model]) throw new Error('Missing recovered portrait: ' + model);
+}
 const usedModels = new Set();
 const usedMusic = new Set();
 for (const [, , file] of scriptModules) {
   const { default: nodes } = await import(pathToFileURL(join(assets, file)));
   for (const { stage } of nodes) {
     if (stage?.bg_animation && story[stage.bg]) usedModels.add(stage.bg);
+    if (stage?.bg === 'MAINSTREAM_NEW_02') usedModels.add(openingBackground);
     if (music[stage?.bgm]) usedMusic.add(`bgm/${music[stage.bgm].replaceAll('\\', '/')}`);
     for (const slot of Object.values(stage?.slots ?? {})) {
       if (!slot?.char_id) continue;
       const id = slot.char_id.replace(/_NULL/g, '').replace(/_QM/g, '');
-      const model = characters[id]?.m_PrefabStr;
+      const model = portraits[id] ?? characters[id]?.m_PrefabStr;
       if (story[model]) usedModels.add(model);
     }
   }
@@ -64,11 +104,32 @@ webReader = replaceOne(webReader, 'currentBgm:Ne?.bgm,volume:i', 'currentBgm:i>0
 webReader = replaceOne(webReader, 'sfxBehavior:`AUTOPLAY`,voiceVolume', 'sfxBehavior:`OFF`,voiceVolume');
 webReader = replaceOne(webReader, 'src:`./assets/intro.mp4`,style:', 'src:`./assets/intro.mp4`,muted:!0,style:');
 
+webReader = replaceOne(webReader,
+  'function S(e){let t=d[e.replace(/_NULL/g,``).replace(/_QM/g,``)]?.m_PrefabStr;',
+  'function S(e){let t=A(e);');
+webReader = replaceOne(webReader,
+  'function A(e){return d[e.replace(/_NULL/g,``).replace(/_QM/g,``)]?.m_PrefabStr||null}',
+  'const pagesPortraits=' + JSON.stringify(portraits) +
+  ';function A(e){let t=e.replace(/_NULL/g,``).replace(/_QM/g,``);return pagesPortraits[t]??d[t]?.m_PrefabStr??null}');
+webReader = replaceOne(webReader, 'let t=g[e];return t?', 'let t=g[e.trim()];return t?');
+webReader = replaceOne(webReader, 's=!!e.bg_animation,c=null,u=null,d=!1;s?(c=C(e.bg)',
+  's=!!e.bg_animation||e.bg==="MAINSTREAM_NEW_02",c=null,u=null,d=!1;s?(c=C(e.bg_animation?e.bg:' +
+  JSON.stringify(openingBackground) + ')');
+webReader = replaceOne(webReader, 'animName:e.bg_animation.name,loop:e.bg_animation.loop!==!1',
+  'animName:e.bg_animation?.name,loop:!!e.bg_animation&&e.bg_animation.loop!==!1');
+webReader = replaceOne(webReader, 'if(e)return e.replace(`UNIT_`,``)',
+  'if(e){let t=e.replace(`UNIT_`,``);return t===`SUSPRIRSE`||t===`SURRPSIE`?`SURPRISE`:t===`unit_laugh`?`LAUGH`:t}');
+webReader = replaceOne(webReader, 's.current&&cancelAnimationFrame(s.current),c.current=null,u.current=null,d.current=null',
+  's.current&&cancelAnimationFrame(s.current),m.dispose(),h.dispose(),c.current=null,u.current=null,d.current=null');
+webReader = replaceOne(webReader, 'o.current&&cancelAnimationFrame(o.current),s.current=null,c.current=null,u.current=null',
+  'o.current&&cancelAnimationFrame(o.current),m.dispose(),h.dispose(),s.current=null,c.current=null,u.current=null');
+
 await mkdir(output);
 await mkdir(join(output, 'assets'));
 const desktopShell = ['favicon.svg', 'icons.svg', 'icons', 'spine-webgl.js'];
 await Promise.all(desktopShell.map(file => cp(join(dist, file), join(output, file), { recursive: true })));
-const webEntry = entry.replace(/\.js$/, '-pages.js');
+const revision = createHash('sha256').update(webReader).digest('hex').slice(0, 12);
+const webEntry = entry.replace(/\.js$/, '-pages-' + revision + '.js');
 const shellFiles = (await readdir(assets)).filter(file => file !== entry && /\.(?:js|css)$/.test(file));
 const unchangedMedia = ['bg', 'vi', 'voice_sfx', 'loading_EN', 'loading_KR', 'loading_JPN', 'loading_TWN'];
 await Promise.all([...shellFiles, ...unchangedMedia].map(file =>
@@ -87,7 +148,7 @@ await writeFile(join(output, '.nojekyll'), '');
 
 const optimize = spawnSync(process.env.PYTHON || 'python', [
   join(root, 'scripts', 'optimize-pages-media.py'), assets, join(output, 'assets'),
-], { input: JSON.stringify({ models: modelFiles, music: [...usedMusic].sort() }), stdio: ['pipe', 'inherit', 'inherit'] });
+], { input: JSON.stringify({ models: modelFiles, music: [...usedMusic].sort(), restoredBackgrounds }), stdio: ['pipe', 'inherit', 'inherit'] });
 if (optimize.error) throw optimize.error;
 if (optimize.status !== 0) process.exit(optimize.status ?? 1);
 

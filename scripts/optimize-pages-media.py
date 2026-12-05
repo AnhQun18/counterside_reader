@@ -16,7 +16,8 @@ source, output = map(Path, sys.argv[1:])
 manifest = json.load(sys.stdin)
 ffmpeg = get_ffmpeg_exe()
 workers = min(os.cpu_count() or 2, 6)
-inputs = ['intro.mp4', *manifest['music']]
+backgrounds = manifest['restoredBackgrounds']
+inputs = ['intro.mp4', *manifest['music'], *backgrounds.values()]
 for model in manifest['models']:
     inputs.extend([model + '.json', model + '.atlas'])
 for relative in inputs:
@@ -77,6 +78,12 @@ def convert_comic(path):
     else:
         write(relative, encoded.getvalue())
 
+
+for destination, original in backgrounds.items():
+    with Image.open(source / original) as image:
+        encoded = BytesIO()
+        image.save(encoded, format='WEBP', lossless=True, exact=True)
+    write(destination, encoded.getvalue())
 
 encode('intro.mp4', [
     '-vf', r'scale=min(720\,iw):-2,fps=24', '-c:v', 'libx264', '-crf', '28', '-preset', 'fast',
