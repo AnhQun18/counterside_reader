@@ -61,12 +61,9 @@ def convert_music(relative):
 def convert_comic(path):
     relative = path.relative_to(source)
     with Image.open(path) as image:
-        if image.width <= 960:
-            write(relative, path.read_bytes())
-            return
-        image.thumbnail((960, image.height), Image.Resampling.LANCZOS)
+        image.thumbnail((640, image.height), Image.Resampling.LANCZOS)
         encoded = BytesIO()
-        image.save(encoded, format='WEBP', quality=77, method=3)
+        image.save(encoded, format='WEBP', quality=68, method=2)
     if encoded.tell() >= path.stat().st_size:
         target = output / relative
         target.parent.mkdir(parents=True, exist_ok=True)
