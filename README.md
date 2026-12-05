@@ -14,7 +14,7 @@
 
 ### Cách mở Reader
 
-- **Web trên điện thoại và máy tính** — Mở Reader trong trình duyệt. Ảnh nền và hoạt ảnh tự hiện theo cảnh. Video mở đầu tự phát ở chế độ tắt tiếng và có nút bỏ qua. [Đọc truyện trên GitHub Pages](https://anhqun18.github.io/counterside_reader/)
+- **Web trên điện thoại và máy tính** — Mở Reader trong trình duyệt. Ảnh nền và hoạt ảnh tự hiện theo cảnh. Video mở đầu tự phát ở chế độ tắt tiếng và có nút bỏ qua. [Đọc truyện trên GitHub Pages](https://anhqun18.github.io/counterside_reader/) · [Danh sách cảnh còn thiếu chân dung](./notes/PAGES-PORTRAIT-COVERAGE.md)
 
 Để dùng bản máy tính ngoại tuyến, chọn **Code → Download ZIP** từ repo fork này rồi giải nén.
 
@@ -43,7 +43,7 @@ This repository is a Vietnamese localization fork of Counter:Side Story Reader, 
 
 ### Getting started
 
-- **Web on mobile and desktop** — Open the Reader in your browser. Backgrounds and animations appear automatically as you read. The opening video plays muted and can be skipped. [Read on GitHub Pages](https://anhqun18.github.io/counterside_reader/)
+- **Web on mobile and desktop** — Open the Reader in your browser. Backgrounds and animations appear automatically as you read. The opening video plays muted and can be skipped. [Read on GitHub Pages](https://anhqun18.github.io/counterside_reader/) · [Scenes with missing portraits (Vietnamese)](./notes/PAGES-PORTRAIT-COVERAGE.md)
 
 For offline desktop use, select **Code → Download ZIP** from this fork and extract it.
 

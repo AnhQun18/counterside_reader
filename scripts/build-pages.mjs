@@ -35,11 +35,17 @@ function recoverPortraits(characters) {
     CULTIST_NPC: 'CULTIST_NPC_QM',
     EMBER_OMEN_NPC: 'EMBER_OMEN_NPC_QM',
     RIPPER_SWANSONG_NPC: 'RIPPER_SWANSONG_NPC_QM',
+    OFFICER_ADMIN_PATH: 'OFFICER_ADMIN_PATH_QM',
+    CLIENT_EXTRA_SUPPLEMENT: 'CLIENT_EXTRA_SUPPLEMENT_QM',
+    SHAHSA_DOLL: 'SHASHA_DOLL',
   };
   return {
     ...Object.fromEntries(Object.entries(aliases).map(([id, alias]) => [id, characters[alias].m_PrefabStr])),
     NKM_NPC_PAST_HILDE_SILHOUETTE: 'NKM_NPC_PAST_HILDE_SILHOUETTE',
     NAYUBIN_CA_SILHOUETTE: 'NKM_UNIT_C_SIXWING_NA_YUBIN_SILHOUETTE',
+    // The source asset table stores these two scene cut-ins under CUTIN_ keys.
+    FOOLSDAY_KYLE_CONTEST_SKILL: 'CUTIN_NKM_UNIT_DELTA_CA_KYLE_AP_CONTEST',
+    LUCIA_OMEN_CUTIN: 'CUTIN_NKM_UNIT_ESPR_CA_BLUE',
   };
 }
 const arg = process.argv[2];
