@@ -14,7 +14,9 @@
 
 ### Cách mở Reader
 
-Trên GitHub, chọn **Code → Download ZIP** từ repo fork này rồi giải nén.
+- **Web trên điện thoại và máy tính** — Mở Reader trong trình duyệt. Ảnh nền và hoạt ảnh tự hiện theo cảnh. Video mở đầu tự phát ở chế độ tắt tiếng và có nút bỏ qua. [Đọc truyện trên GitHub Pages](https://anhqun18.github.io/counterside_reader/)
+
+Để dùng bản máy tính ngoại tuyến, chọn **Code → Download ZIP** từ repo fork này rồi giải nén.
 
 - **Windows** — Chạy [LaunchReaderWindows.bat](./LaunchReaderWindows.bat) và giữ cửa sổ lệnh mở trong lúc đọc. Reader mở ở `http://localhost:9128`.
 - **macOS** — Trong thư mục vừa giải nén, chạy `chmod +x LaunchReaderMacOS.command` rồi chạy `./LaunchReaderMacOS.command`.
@@ -41,7 +43,9 @@ This repository is a Vietnamese localization fork of Counter:Side Story Reader, 
 
 ### Getting started
 
-On GitHub, select **Code → Download ZIP** from this fork and extract it.
+- **Web on mobile and desktop** — Open the Reader in your browser. Backgrounds and animations appear automatically as you read. The opening video plays muted and can be skipped. [Read on GitHub Pages](https://anhqun18.github.io/counterside_reader/)
+
+For offline desktop use, select **Code → Download ZIP** from this fork and extract it.
 
 - **Windows** — Run [LaunchReaderWindows.bat](./LaunchReaderWindows.bat) and keep the command window open while reading. The Reader opens at `http://localhost:9128`.
 - **macOS** — From the extracted folder, run `chmod +x LaunchReaderMacOS.command`, then run `./LaunchReaderMacOS.command`.
