@@ -40,7 +40,7 @@ for (const [, , file] of scriptModules) {
   const { default: nodes } = await import(pathToFileURL(join(assets, file)));
   for (const { stage } of nodes) {
     if (stage?.bg_animation && story[stage.bg]) usedModels.add(stage.bg);
-    if (music[stage?.bgm]) usedMusic.add(music[stage.bgm].replaceAll('\\', '/'));
+    if (music[stage?.bgm]) usedMusic.add(`bgm/${music[stage.bgm].replaceAll('\\', '/')}`);
     for (const slot of Object.values(stage?.slots ?? {})) {
       if (!slot?.char_id) continue;
       const id = slot.char_id.replace(/_NULL/g, '').replace(/_QM/g, '');

@@ -16,6 +16,12 @@ source, output = map(Path, sys.argv[1:])
 manifest = json.load(sys.stdin)
 ffmpeg = get_ffmpeg_exe()
 workers = min(os.cpu_count() or 2, 6)
+inputs = ['intro.mp4', *manifest['music']]
+for model in manifest['models']:
+    inputs.extend([model + '.json', model + '.atlas'])
+for relative in inputs:
+    if not (source / relative).is_file():
+        raise FileNotFoundError(source / relative)
 
 
 def write(relative, content):
